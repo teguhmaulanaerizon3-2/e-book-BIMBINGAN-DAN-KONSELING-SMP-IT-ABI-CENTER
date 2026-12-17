@@ -1,0 +1,567 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Pertemuan 5 — Mengenal Diri Sendiri: Kekuatan, Potensi, dan Cita-cita Santri | Buku BK</title>
+<style>
+  :root{
+    --green:#0b6e4f; --dark:#06342a; --gold:#e0a82e; --cream:#faf6ef;
+    --ink:#22302c; --muted:#5c6f68; --line:#e5ded2; --red:#b3402f;
+  }
+  *{margin:0;padding:0;box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{font-family:'Segoe UI',system-ui,-apple-system,sans-serif;color:var(--ink);background:var(--cream);line-height:1.75}
+  a{color:var(--green);text-decoration:none}
+  .wrap{max-width:1000px;margin:0 auto;padding:0 22px}
+
+  header{position:sticky;top:0;z-index:50;background:var(--dark);box-shadow:0 2px 14px rgba(0,0,0,.25)}
+  .nav{display:flex;justify-content:space-between;align-items:center;padding:12px 22px;max-width:1000px;margin:0 auto;flex-wrap:wrap;gap:8px}
+  .brand{color:#fff;font-weight:700}
+  .brand span{color:var(--gold)}
+  nav ul{display:flex;gap:16px;list-style:none;flex-wrap:wrap}
+  nav a{color:#dfe9e4;font-size:.9rem}
+  nav a:hover{color:var(--gold)}
+
+  .hero{background:linear-gradient(135deg,var(--dark),var(--green));color:#fff;padding:56px 0 64px;text-align:center}
+  .hero .badge{display:inline-block;background:var(--gold);color:#2b2100;font-weight:700;padding:6px 18px;border-radius:999px;letter-spacing:1.5px;font-size:.8rem;text-transform:uppercase;margin-bottom:16px}
+  .hero h1{font-size:2.1rem;line-height:1.25;margin-bottom:10px}
+  .hero p{max-width:720px;margin:0 auto 24px;color:#cfe3d8}
+  .btn{display:inline-block;padding:12px 24px;border-radius:10px;font-weight:600;margin:6px;transition:.25s;cursor:pointer;border:none;font-size:.95rem}
+  .btn-gold{background:var(--gold);color:#2b2100}
+  .btn-gold:hover{transform:translateY(-3px);box-shadow:0 8px 20px rgba(224,168,46,.4)}
+  .btn-ghost{border:2px solid rgba(255,255,255,.55);color:#fff;background:transparent}
+  .btn-ghost:hover{background:rgba(255,255,255,.12)}
+  .btn-green{background:var(--green);color:#fff}
+  .btn-green:hover{transform:translateY(-3px);box-shadow:0 8px 20px rgba(11,110,79,.35)}
+  .btn-outline{border:2px solid var(--green);color:var(--green);background:#fff}
+  .btn-outline:hover{background:var(--green);color:#fff}
+  .btn-dark{background:var(--dark);color:#fff}
+  .btn-dark:hover{transform:translateY(-3px)}
+  .btn-red{background:var(--red);color:#fff}
+  .btn-red:hover{transform:translateY(-3px)}
+
+  section.content{padding:48px 0}
+  h2.sec{color:var(--dark);font-size:1.6rem;border-left:6px solid var(--gold);padding-left:14px;margin-bottom:18px}
+  h3{color:var(--green);font-size:1.25rem;margin:28px 0 12px}
+  h4{color:var(--dark);margin:18px 0 8px}
+  p{margin-bottom:14px}
+  ul.plain{margin:0 0 14px 22px}
+  ul.plain li{margin-bottom:6px}
+
+  table{width:100%;border-collapse:collapse;margin:18px 0;background:#fff;font-size:.92rem}
+  th{background:var(--dark);color:var(--gold);padding:11px 14px;text-align:left}
+  td{padding:11px 14px;border-bottom:1px solid var(--line);vertical-align:top}
+  tr:nth-child(even) td{background:#f6f1e7}
+  .table-scroll{overflow-x:auto}
+
+  .box{border-radius:14px;padding:22px;margin:22px 0}
+  .box h4{margin-top:0}
+  .key{background:#eaf4ee;border:1px solid var(--green)}
+  .case{background:#fff8e8;border:1px solid var(--gold)}
+  .reflect{background:#f0e9f7;border:1px solid #7b5ea7}
+  .tips{background:#e8f1f5;border:1px solid #4a89a8}
+  .warn{background:#fdecea;border:1px solid var(--red)}
+  .dalil{background:#06342a;color:#fff;border-left:6px solid var(--gold)}
+  .dalil .ar{font-size:1.45rem;text-align:right;font-family:'Traditional Arabic','Amiri',serif;line-height:2;margin:10px 0;color:var(--gold)}
+  .dalil .tr{font-style:italic;color:#cfe3d8}
+  .dalil .src{font-size:.85rem;color:var(--gold);margin-top:8px}
+
+  .video{background:#fff;border:2px dashed var(--line);border-radius:14px;padding:26px;text-align:center;margin:24px 0}
+  .video .ph{background:var(--dark);color:#fff;border-radius:10px;padding:44px 20px;margin-bottom:12px;font-size:1.05rem}
+  .video .ph span{font-size:2.2rem;display:block;margin-bottom:8px}
+
+  .pager{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;margin:34px 0}
+
+  #uji{background:#f1ead9}
+  .quiz-card{background:#fff;border-radius:18px;box-shadow:0 10px 30px rgba(6,52,42,.12);padding:30px;margin-top:26px}
+  .quiz-head{background:var(--dark);color:#fff;border-radius:14px 14px 0 0;padding:20px 26px;margin:-30px -30px 22px}
+  .quiz-head h2{color:var(--gold);font-size:1.4rem}
+  .quiz-head p{margin:4px 0 0;font-size:.9rem;color:#cfe3d8}
+  .warnline{background:#fdecea;border:1px solid var(--red);color:var(--red);padding:10px 16px;border-radius:10px;font-size:.9rem;margin:14px 0}
+  fieldset{border:1px solid var(--line);border-radius:12px;padding:18px;margin:18px 0}
+  legend{font-weight:700;color:var(--dark);padding:0 10px}
+  .grid2{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+  label.f{display:block;font-weight:600;font-size:.88rem;margin-bottom:4px;color:var(--dark)}
+  input.t,select.t,textarea.t{width:100%;padding:10px 12px;border:1px solid var(--line);border-radius:8px;font:inherit;background:#fdfbf7}
+  input.t:focus,select.t:focus,textarea.t:focus{outline:2px solid var(--green);border-color:transparent}
+  textarea.t{min-height:90px;resize:vertical}
+  .q{border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:14px 0;background:#fdfbf7}
+  .q .qt{font-weight:600;margin-bottom:10px}
+  .q .opt{display:block;padding:8px 12px;border-radius:8px;cursor:pointer;transition:.15s}
+  .q .opt:hover{background:#eaf4ee}
+  .q .opt input{margin-right:8px;accent-color:var(--green)}
+  .q .opt.correct{background:#e2f3e8;border:1px solid var(--green)}
+  .q .opt.wrong{background:#fdecea;border:1px solid var(--red)}
+  .q .fb{display:none;margin-top:8px;font-size:.85rem;font-weight:600}
+  .q.done .fb{display:block}
+  .q.done .opt{pointer-events:none;opacity:.92}
+
+  .result{display:none;text-align:center;margin-top:26px}
+  .score-circle{width:150px;height:150px;border-radius:50%;margin:0 auto 12px;display:flex;flex-direction:column;justify-content:center;align-items:center;background:conic-gradient(#ddd 0);font-size:2.2rem;font-weight:800;color:var(--dark)}
+  .score-circle small{font-size:.72rem;font-weight:600;color:var(--muted)}
+  .result .detail{font-weight:600;color:var(--muted)}
+  .status{margin:14px auto;max-width:560px;padding:12px 16px;border-radius:10px;font-weight:600;display:none}
+  .status.ok{display:block;background:#e2f3e8;color:var(--green);border:1px solid var(--green)}
+  .status.err{display:block;background:#fdecea;color:var(--red);border:1px solid var(--red)}
+  .actions{display:flex;flex-wrap:wrap;justify-content:center;gap:8px;margin-top:18px}
+
+  footer{background:var(--dark);color:#cfe3d8;text-align:center;padding:28px 22px;font-size:.9rem}
+  footer a{color:var(--gold)}
+  @media(max-width:700px){.grid2{grid-template-columns:1fr}.hero h1{font-size:1.5rem}}
+  @media print{header,.hero,.pager,#cta-print,.actions{display:none!important}}
+</style>
+</head>
+<body id="top">
+
+<header>
+  <div class="nav">
+    <div class="brand">📘 Buku BK <span>ABI Center</span></div>
+    <nav><ul>
+      <li><a href="index.html">Beranda</a></li>
+      <li><a href="index.html#about">Tentang</a></li>
+      <li><a href="index.html#toc">Daftar Bab</a></li>
+      <li><a href="index.html#author">Penulis</a></li>
+      <li><a href="mailto:teguhmaulana32@gmail.com">Penulis</a></li>
+    </ul></nav>
+  </div>
+</header>
+
+<div class="hero">
+  <div class="wrap">
+    <span class="badge">Bab 3 • Pertemuan 5</span>
+    <h1>Mengenal Diri Sendiri:<br>Kekuatan, Potensi, dan Cita-cita Santri</h1>
+    <p>Topik: <b>Menjadi Santri yang Mandiri.</b> Memahami konsep diri (self-concept), mengenali kecerdasan majemuk (multiple intelligences), memetakan kekuatan & kelemahan, serta merumuskan cita-cita yang selaras dengan fitrah dan ridha Allah.</p>
+    <a class="btn btn-outline" style="border-color:#fff;color:#fff" href="index.html">← Kembali ke Daftar Bab</a>
+    <a class="btn btn-gold" href="#sub1">📖 Mulai Membaca</a>
+    <a class="btn btn-ghost" href="6.html">Pertemuan 6 →</a>
+  </div>
+</div>
+
+<section class="content"><div class="wrap">
+
+<h2 class="sec">Pendahuluan</h2>
+<p>Seorang santri yang sukses di pesantren bukan hanya yang hafal banyak kitab, tetapi yang <b>mengenal dirinya sendiri</b>. Ia tahu kelebihan dan kekurangannya, memahami cara belajar yang paling cocok untuknya, dan memiliki cita-cita yang jelas — bukan cita-cita yang dipaksakan orang tua atau teman, melainkan cita-cita yang lahir dari <i>fitrah</i> dan <i>passion</i> dirinya sendiri.</p>
+<p>Pertemuan kelima ini membuka Bab 3 tentang <b>kemandirian santri</b>. Mengapa mengenal diri sendiri menjadi fondasi kemandirian? Karena santri yang tidak mengenal dirinya akan mudah <i>terombang-ambing</i>: ikut-ikutan teman, memilih jurusan karena "kata orang bagus", atau menyerah ketika menghadapi kesulitan karena tidak tahu <i>mengapa</i> ia harus bertahan. Sebaliknya, santri yang mengenal dirinya akan memiliki <b>compass internal</b> — kompas batin yang menuntunnya mengambil keputusan, memilih jalan, dan bangkit dari kegagalan.</p>
+<p>Dalam kerangka <b>ASCA (American School Counselor Association)</b>, pertemuan ini berada pada domain <i>Social-Emotional</i> dengan kompetensi utama <b>M1.1: pemahaman positif tentang diri sendiri</b> dan <b>M1.2: menghubungkan usaha dengan hasil</b> — khususnya perilaku <b>M1.1.B1: mengidentifikasi kekuatan pribadi</b>, <b>M1.1.B2: menerima kelemahan sebagai area pertumbuhan</b>, dan <b>M1.2.B2: menetapkan tujuan jangka panjang yang selaras dengan nilai diri</b>.</p>
+
+<div class="video">
+  <div class="ph"><span>▶️</span>Video: Mengapa Mengenal Diri Sendiri adalah Kunci Sukses Santri?</div>
+  <p>Simak penjelasan tentang pentingnya self-awareness dalam perjalanan menuntut ilmu di pesantren.<br><small><i>Sumber: Youtube / Kanal BK SMP IT ABI Center — (ganti dengan embed video Anda)</i></small></p>
+</div>
+
+<div class="box key">
+  <h4>🔑 Konsep Kunci</h4>
+  <p><b>Self-Concept (Konsep Diri):</b> gambaran mental tentang diri sendiri — siapa saya, apa kemampuan saya, apa nilai saya (Rogers, 1959).</p>
+  <p><b>Multiple Intelligences (Kecerdasan Majemuk):</b> teori Howard Gardner (1983) bahwa kecerdasan tidak tunggal, melainkan 8+ jenis — setiap orang punya profil unik.</p>
+  <p><b>Johari Window:</b> model Luft & Ingham (1955) untuk mengenal diri melalui 4 kuadran: area terbuka, area buta, area tersembunyi, area tidak diketahui.</p>
+  <p><b>Identity vs Role Confusion (Erikson):</b> tahap perkembangan remaja (12–18 tahun) di mana tugas utamanya adalah membentuk identitas diri yang koheren.</p>
+  <p><b>Fitrah:</b> potensi bawaan yang diberikan Allah kepada setiap manusia — mengenal fitrah = mengenal "pabrik" diri sendiri.</p>
+</div>
+
+<div class="box case">
+  <h4>📖 Studi Kasus 1: "Santri yang Bingung Pilih Jurusan"</h4>
+  <p>Hamza, santri kelas IX, bingung memilih jurusan SMA/MA. Ayahnya ingin ia masuk IPA agar jadi dokter. Temannya masuk IPS karena "lebih gampang". Hamza sendiri suka menggambar dan menulis, tapi ia ragu apakah itu "masa depan". Ia akhirnya ikut teman masuk IPS, tetapi tidak bahagia. Nilainya pas-pasan, dan ia merasa "hidup tidak punya arah".</p>
+  <p><b>Penyelesaian:</b> Guru BK melakukan sesi <b>"Peta Potensi Diri"</b>: Hamza mengisi inventori kecerdasan majemuk, menggambar "Pohon Kehidupan" (akar = nilai keluarga, batang = kekuatan, buah = cita-cita), dan menulis surat untuk dirinya sendiri di masa depan. Dari sesi ini, Hamza menyadari bahwa ia punya kecerdasan <i>visual-spasial</i> dan <i>verbal-linguistik</i> yang kuat. Ia memilih jurusan IPS dengan fokus desain grafis dan jurnalistik — bukan karena "gampang", tetapi karena <i>selaras dengan dirinya</i>. Semangat belajarnya meningkat drastis.</p>
+  <p><b>Pembelajaran:</b> Cita-cita yang dipaksakan dari luar akan rapuh. Cita-cita yang lahir dari pengenalan diri akan kokoh — karena ia tahu <i>mengapa</i> ia berjalan.</p>
+</div>
+
+<div class="box reflect">
+  <h4>💭 Refleksi untuk Guru BK &amp; Pengasuh Pesantren Indonesia</h4>
+  <p>Di Indonesia, banyak santri memilih jalan hidup berdasarkan <b>tekanan sosial</b>: "Anak kyai harus jadi kyai", "Anak dokter harus jadi dokter", "Laki-laki harus IPA, perempuan harus IPS". Tekanan ini seringkali mengubur <i>fitrah</i> santri. Guru BK perlu menjadi <b>ruang aman</b> di mana santri bisa bertanya: "Siapa saya sebenarnya? Apa yang saya cintai? Apa yang Allah titipkan dalam diri saya?" Proses ini bukan pemberontakan terhadap orang tua, melainkan <b>penyempurnaan amanah</b> — karena setiap talenta adalah titipan Allah yang harus dikelola dengan sadar.</p>
+</div>
+
+<h3 id="sub1">1.1 Landasan Teoretis: Mengapa Mengenal Diri Itu Penting?</h3>
+<p>Empat pilar teoretis menjelaskan mengapa pengenalan diri adalah fondasi kemandirian dan kesuksesan.</p>
+
+<h4>1.1.1 Teori Konsep Diri — Carl Rogers (1959)</h4>
+<p>Carl Rogers, tokoh humanistik, menjelaskan bahwa setiap manusia memiliki <b>self-concept</b> (konsep diri) — gambaran tentang siapa dirinya. Konsep diri terdiri dari tiga komponen: (1) <b>self-image</b> (gambaran diri: "Saya adalah..."), (2) <b>self-esteem</b> (harga diri: "Seberapa berharga saya?"), dan (3) <b>ideal self</b> (diri ideal: "Saya ingin menjadi..."). Ketika ketiga komponen ini <i>selaras</i>, individu mengalami <b>kongruensi</b> — hidup autentik dan bahagia. Ketika <i>tidak selaras</i> (mis. self-image rendah tapi ideal self terlalu tinggi), individu mengalami <b>inkongruensi</b> — cemas, ragu, dan tidak bahagia. Tugas guru BK: membantu santri mencapai kongruensi dengan mengenali diri secara realistis dan menerima diri dengan kasih sayang.</p>
+
+<h4>1.1.2 Teori Kecerdasan Majemuk — Howard Gardner (1983)</h4>
+<p>Howard Gardner merevolusi pemahaman tentang kecerdasan. Ia menolak gagasan bahwa kecerdasan hanya diukur dengan IQ (tes logika-matematika). Sebaliknya, ia mengidentifikasi <b>8+ jenis kecerdasan</b>:</p>
+<div class="table-scroll"><table>
+<tr><th>Jenis Kecerdasan</th><th>Karakteristik</th><th>Contoh Profesi/Peran</th><th>Aktivitas di Pesantren</th></tr>
+<tr><td><b>Linguistik</b></td><td>Suka membaca, menulis, bercerita</td><td>Penulis, jurnalis, dai</td><td>Mengarang puisi, menulis artikel, berceramah</td></tr>
+<tr><td><b>Logika-Matematika</b></td><td>Suka angka, pola, pemecahan masalah</td><td>Ilmuwan, akuntan, programmer</td><td>Debat, riset, olimpiade sains</td></tr>
+<tr><td><b>Visual-Spasial</b></td><td>Suka gambar, desain, ruang</td><td>Arsitek, desainer, fotografer</td><td>Kaligrafi, desain poster, fotografi</td></tr>
+<tr><td><b>Bodily-Kinestetik</b></td><td>Suka gerak, olahraga, kerajinan tangan</td><td>Atlet, penari, tukang kayu</td><td>Olahraga, pramuka, pertukangan</td></tr>
+<tr><td><b>Musikal</b></td><td>Suka musik, ritme, suara</td><td>Musisi, penyanyi, komposer</td><td>Qira'ah, shalawat, rebana</td></tr>
+<tr><td><b>Interpersonal</b></td><td>Suka bergaul, memimpin, membantu</td><td>Guru, konselor, pemimpin</td><td>Ketua kelas, mentoring, organisasi</td></tr>
+<tr><td><b>Intrapersonal</b></td><td>Suka refleksi, mandiri, memahami diri</td><td>Penulis, filsuf, peneliti</td><td>Jurnal refleksi, muhasabah, riset mandiri</td></tr>
+<tr><td><b>Naturalis</b></td><td>Suka alam, hewan, tumbuhan</td><td>Biolog, petani, aktivis lingkungan</td><td>Berkebun, menjaga lingkungan pesantren</td></tr>
+</table></div>
+<p>Santri yang memahami profil kecerdasannya akan <b>belajar dengan cara yang paling cocok untuknya</b> — bukan memaksakan cara yang tidak sesuai.</p>
+
+<h4>1.1.3 Johari Window — Luft & Ingham (1955)</h4>
+<p>Johari Window adalah model untuk mengenal diri melalui dua dimensi: <b>apa yang saya ketahui tentang diri saya</b> dan <b>apa yang orang lain ketahui tentang saya</b>. Dari sini lahir 4 kuadran:</p>
+<div class="table-scroll"><table>
+<tr><th>Kuadran</th><th>Saya Tahu</th><th>Saya Tidak Tahu</th></tr>
+<tr><td><b>Orang Lain Tahu</b></td><td><b>Area Terbuka (Open Self):</b> sifat yang saya dan orang lain sama-sama tahu (mis. saya ramah)</td><td><b>Area Buta (Blind Self):</b> sifat yang orang lain tahu tapi saya tidak (mis. saya sering memotong pembicaraan)</td></tr>
+<tr><td><b>Orang Lain Tidak Tahu</b></td><td><b>Area Tersembunyi (Hidden Self):</b> sifat yang saya tahu tapi orang lain tidak (mis. saya takut gagal)</td><td><b>Area Tidak Diketahui (Unknown Self):</b> potensi terpendam yang belum siapa pun tahu</td></tr>
+</table></div>
+<p>Tujuan BK: <b>memperluas Area Terbuka</b> — dengan meminta umpan balik (mengurangi Area Buta), berani berbagi (mengurangi Area Tersembunyi), dan mencoba hal baru (menemukan Area Tidak Diketahui).</p>
+
+<h4>1.1.4 Tahap Perkembangan Identitas — Erik Erikson (1968)</h4>
+<p>Erikson menjelaskan bahwa remaja (12–18 tahun) berada pada tahap <b>Identity vs Role Confusion</b>. Tugas perkembangan utama: <b>membentuk identitas diri yang koheren</b> — menjawab "Siapa saya? Apa nilai saya? Ke mana saya pergi?" Jika berhasil, remaja memperoleh <i>fidelity</i> (kesetiaan pada diri sendiri). Jika gagal, remaja mengalami <i>role confusion</i> — bingung, ikut-ikutan, tidak punya arah. Santri yang sedang dalam tahap ini sangat butuh bimbingan untuk mengeksplorasi identitasnya secara sehat.</p>
+
+<div class="box dalil">
+  <h4>🕌 Landasan Al-Qur'an &amp; Hadits</h4>
+  <p><b>1. Mengenal Diri untuk Mengenal Allah — Hadits Riwayat Al-Baihaqi</b></p>
+  <div class="ar">مَنْ عَرَفَ نَفْسَهُ فَقَدْ عَرَفَ رَبَّهُ</div>
+  <p class="tr">"Barangsiapa mengenal dirinya, maka ia mengenal Tuhannya."</p>
+  <p class="src">📌 Ini adalah "hadits inti" pertemuan ini. Mengenal diri bukan narsisme, melainkan <b>jalan ma'rifatullah</b> — karena dengan mengenal keterbatasan diri, kita mengenal kebesaran Allah; dengan mengenal potensi diri, kita mengenal kemurahan Allah.</p>
+  <p style="margin-top:14px"><b>2. Manusia Diciptakan dalam Bentuk Terbaik — QS. At-Tin: 4</b></p>
+  <div class="ar">لَقَدْ خَلَقْنَا الْإِنسَانَ فِي أَحْسَنِ تَقْوِيمٍ</div>
+  <p class="tr">"Sesungguhnya Kami telah menciptakan manusia dalam bentuk yang sebaik-baiknya."</p>
+  <p class="src">📌 Setiap santri diciptakan <i>unique</i> dan <i>valuable</i>. Tidak ada santri yang "tidak berguna" — yang ada adalah potensi yang belum dikenali.</p>
+  <p style="margin-top:14px"><b>3. Manusia Dimuliakan — QS. Al-Isra': 70</b></p>
+  <div class="ar">وَلَقَدْ كَرَّمْنَا بَنِي آدَمَ</div>
+  <p class="tr">"Dan sesungguhnya telah Kami muliakan anak-anak Adam."</p>
+  <p class="src">📌 Kemuliaan manusia adalah <i>given</i> dari Allah — bukan sesuatu yang harus "dibuktikan" dengan prestasi. Ini fondasi <b>self-esteem</b> yang sehat.</p>
+  <p style="margin-top:14px"><b>4. Setiap Anak Dilahirkan dalam Fitrah — Hadits Riwayat Bukhari–Muslim</b></p>
+  <div class="ar">كُلُّ مَوْلُودٍ يُولَدُ عَلَى الْفِطْرَةِ فَأَبَوَاهُ يُهَوِّدَانِهِ أَوْ يُنَصِّرَانِهِ أَوْ يُمَجِّسَانِهِ</div>
+  <p class="tr">"Setiap anak dilahirkan dalam keadaan fitrah. Kedua orang tuanyalah yang menjadikannya Yahudi, Nasrani, atau Majusi."</p>
+  <p class="src">📌 Fitrah = potensi bawaan. Tugas pendidikan (termasuk BK) adalah <b>mengungkap dan mengembangkan fitrah</b>, bukan memaksakan cetak biru dari luar.</p>
+  <p style="margin-top:14px"><b>5. Bekerja Sesuai Keahliannya — Hadits Riwayat Abu Dawud</b></p>
+  <div class="ar">إِذَا وُسِّدَ الْأَمْرُ إِلَى غَيْرِ أَهْلِهِ فَانْتَظِرِ السَّاعَةَ</div>
+  <p class="tr">"Jika urusan diserahkan kepada bukan ahlinya, maka tunggulah kehancurannya."</p>
+  <p class="src">📌 Memilih jalan hidup yang <i>tidak sesuai</i> dengan potensi diri = "mengurus bukan ahlinya". Mengenal diri = memilih jalan yang <i>ahli</i> untuk kita.</p>
+  <p style="margin-top:14px"><b>6. Setiap Orang Adalah Pemimpin — Hadits Riwayat Bukhari</b></p>
+  <div class="ar">كُلُّكُمْ رَاعٍ وَكُلُّكُمْ مَسْئُولٌ عَنْ رَعِيَّتِهِ</div>
+  <p class="tr">"Setiap kamu adalah pemimpin, dan setiap kamu akan dimintai pertanggungjawaban atas yang dipimpinnya."</p>
+  <p class="src">📌 Santri adalah "pemimpin" atas dirinya sendiri — tanggung jawab pertama: mengenal dan mengelola diri sendiri.</p>
+</div>
+
+<div class="video">
+  <div class="ph"><span>▶️</span>Video: Kisah Nabi Yusuf AS — Mengenal Potensi Diri Sejak Dini</div>
+  <p><small><i>Sumber: Youtube / Kanal Pendidikan — (ganti dengan embed video Anda)</i></small></p>
+</div>
+
+<h3>1.2 Komponen Layanan Pertemuan Kelima</h3>
+<p>Merujuk struktur ASCA, pertemuan 5 dijabarkan menjadi empat komponen kegiatan yang saling terkait.</p>
+
+<h4>1.2.1 Inventori Kecerdasan Majemuk (Multiple Intelligences Inventory)</h4>
+<p>Santri mengisi <b>kuesioner sederhana</b> untuk memetakan profil kecerdasannya. Setiap jenis kecerdasan diwakili 5 pertanyaan (skala 1–5). Setelah diisi, santri menghitung skor per jenis kecerdasan dan mengidentifikasi <b>2 kecerdasan dominan</b> dan <b>1 kecerdasan yang perlu dikembangkan</b>. Hasil ini menjadi "peta awal" untuk merancang strategi belajar dan cita-cita.</p>
+
+<h4>1.2.2 Johari Window Exercise: "Cermin Diri & Cermin Teman"</h4>
+<p>Santri bekerja berpasangan. Masing-masing mengisi dua kolom: (1) <b>"Menurut saya, saya adalah..."</b> (5 sifat), (2) <b>"Menurut teman saya, saya adalah..."</b> (5 sifat dari teman). Dari sini, santri melihat <b>Area Terbuka</b> (sifat yang sama), <b>Area Buta</b> (sifat yang hanya teman lihat), dan <b>Area Tersembunyi</b> (sifat yang hanya saya tahu). Diskusi pasangan membantu santri menerima umpan balik dengan lapang dada.</p>
+
+<div class="box case">
+  <h4>📖 Studi Kasus 2: "Santri yang Tidak Tahu Ia Punya Bakat Memimpin"</h4>
+  <p>Umar, santri kelas VIII, menganggap dirinya "biasa saja". Ia tidak merasa pintar, tidak merasa jago olahraga, dan tidak merasa populer. Namun, saat kegiatan kelompok, teman-temannya selalu memilih Umar sebagai ketua — bukan karena ia paling pintar, tetapi karena ia <b>adil, sabar, dan bisa menengahi konflik</b>. Umar tidak menyadari ini (Area Buta). Setelah sesi Johari Window, Umar terharu: "Saya tidak tahu teman-teman melihat saya seperti itu." Ia mulai menerima peran kepemimpinan dengan lebih percaya diri.</p>
+  <p><b>Pembelajaran:</b> Banyak potensi terpendam karena santri tidak punya "cermin" dari orang lain. Umpan balik teman adalah hadiah yang membuka Area Buta.</p>
+</div>
+
+<h4>1.2.3 "Pohon Kehidupan": Menggambar Diri, Nilai, dan Cita-cita</h4>
+<p>Santri menggambar pohon dengan empat bagian: (1) <b>Akar</b> = nilai keluarga & agama yang mendasari hidup, (2) <b>Batang</b> = kekuatan & karakter utama, (3) <b>Dahan & Daun</b> = minat & bakat, (4) <b>Buah</b> = cita-cita jangka pendek & panjang. Gambar ini menjadi <b>visualisasi diri</b> yang bisa ditempel di kamar sebagai pengingat harian.</p>
+
+<h4>1.2.4 Merumuskan Cita-cita: "Surat untuk Diri Sendiri di Masa Depan"</h4>
+<p>Santri menulis surat untuk dirinya sendiri <b>5 tahun ke depan</b>: "Halo, aku dari masa lalu. Aku harap kamu sudah menjadi... Aku harap kamu sudah melakukan... Aku harap kamu tidak melupakan..." Surat ini disimpan oleh guru BK dan akan <b>dikembalikan</b> kepada santri di akhir tahun ajaran — sebagai alat refleksi pertumbuhan.</p>
+
+<div class="box case">
+  <h4>📖 Studi Kasus 3: "Santri yang Menemukan Fitrahnya Lewat Kaligrafi"</h4>
+  <p>Aisyah, santri kelas VII, merasa "tidak punya bakat apa-apa". Nilainya biasa saja, tidak jago olahraga, tidak suka berbicara di depan umum. Suatu hari, ia iseng mencoba kaligrafi di ekstrakurikuler. Ternyata, tangannya <i>lihai</i> — huruf-hurufnya indah, proporsional, dan penuh rasa. Guru BK membantunya melihat ini sebagai <b>kecerdasan visual-spasial + bodily-kinestetik</b>. Aisyah mulai mengikuti lomba kaligrafi, memenangkan juara 2 tingkat kabupaten, dan menemukan <i>passion</i>-nya. Ia tidak lagi merasa "biasa saja" — ia tahu ia punya <i>sesuatu</i>.</p>
+  <p><b>Pembelajaran:</b> Potensi sering tersembunyi di aktivitas yang "tidak dianggap penting". Guru BK perlu menyediakan <b>berbagai kesempatan eksplorasi</b> agar santri menemukan fitrahnya.</p>
+</div>
+
+<h3>1.3 Tabel Perbandingan</h3>
+<h4>1.3.1 Konsep Diri Sehat vs Tidak Sehat</h4>
+<div class="table-scroll"><table>
+<tr><th>Aspek</th><th>✅ Konsep Diri Sehat</th><th>⚠️ Konsep Diri Tidak Sehat</th></tr>
+<tr><td>Self-Image</td><td>"Saya punya kelebihan dan kekurangan, dan itu wajar"</td><td>"Saya tidak ada apa-apanya" atau "Saya paling hebat"</td></tr>
+<tr><td>Self-Esteem</td><td>"Saya berharga karena diciptakan Allah, bukan karena prestasi"</td><td>"Saya hanya berharga jika juara/ranking 1"</td></tr>
+<tr><td>Ideal Self</td><td>Realistis, selaras dengan nilai & potensi</td><td>Terlalu tinggi (perfeksionis) atau terlalu rendah (pasrah)</td></tr>
+<tr><td>Respons terhadap kegagalan</td><td>"Ini pelajaran, saya bisa belajar dari sini"</td><td>"Saya memang tidak becus" atau "Ini bukan salah saya"</td></tr>
+<tr><td>Hubungan dengan orang lain</td><td>Bisa menerima pujian & kritik dengan sehat</td><td>Mudah tersinggung atau terlalu bergantung pada validasi orang lain</td></tr>
+<tr><td>Pilihan hidup</td><td>Berdasarkan nilai & potensi diri</td><td>Berdasarkan tekanan sosial atau ketakutan</td></tr>
+</table></div>
+
+<h4>1.3.2 8 Jenis Kecerdasan Gardner & Implikasi Belajar</h4>
+<div class="table-scroll"><table>
+<tr><th>Kecerdasan</th><th>Cara Belajar Terbaik</th><th>Strategi Mengajar Guru</th><th>Contoh Aktivitas Pesantren</th></tr>
+<tr><td>Linguistik</td><td>Membaca, menulis, diskusi</td><td>Beri teks, minta esai, adakan debat</td><td>Menulis artikel mading, ceramah singkat</td></tr>
+<tr><td>Logika-Matematika</td><td>Analisis, pola, eksperimen</td><td>Beri masalah, minta hipotesis</td><td>Olimpiade sains, riset sederhana</td></tr>
+<tr><td>Visual-Spasial</td><td>Gambar, diagram, warna</td><td>Gunakan peta konsep, video, infografis</td><td>Kaligrafi, desain poster, fotografi</td></tr>
+<tr><td>Bodily-Kinestetik</td><td>Gerak, praktik, sentuhan</td><td>Role play, simulasi, praktik langsung</td><td>Olahraga, pramuka, pertukangan</td></tr>
+<tr><td>Musikal</td><td>Ritme, lagu, suara</td><td>Gunakan musik latar, nyanyikan konsep</td><td>Qira'ah, shalawat, rebana</td></tr>
+<tr><td>Interpersonal</td><td>Kelompok, diskusi, kolaborasi</td><td>Kerja kelompok, peer teaching</td><td>Ketua kelas, mentoring, organisasi</td></tr>
+<tr><td>Intrapersonal</td><td>Refleksi, mandiri, jurnal</td><td>Beri waktu sendiri, minta jurnal</td><td>Muhasabah, riset mandiri, menulis</td></tr>
+<tr><td>Naturalis</td><td>Alam, observasi, klasifikasi</td><td>Bawa ke luar kelas, observasi alam</td><td>Berkebun, menjaga lingkungan</td></tr>
+</table></div>
+
+<h4>1.3.3 Tahap Perkembangan Identitas Erikson & Peran Guru BK</h4>
+<div class="table-scroll"><table>
+<tr><th>Tahap Erikson</th><th>Usia</th><th>Tugas Perkembangan</th><th>Peran Guru BK</th></tr>
+<tr><td>Industry vs Inferiority</td><td>6–12 tahun</td><td>Menguasai keterampilan, merasa kompeten</td><td>Beri tantangan sesuai level, apresiasi usaha</td></tr>
+<tr><td><b>Identity vs Role Confusion</b></td><td><b>12–18 tahun</b></td><td><b>Membentuk identitas diri yang koheren</b></td><td><b>Fasilitasi eksplorasi, beri ruang aman, hindari label</b></td></tr>
+<tr><td>Intimacy vs Isolation</td><td>18–25 tahun</td><td>Membangun hubungan intim yang sehat</td><td>Edukasi tentang hubungan sehat, batasan</td></tr>
+</table></div>
+
+<div class="box tips">
+  <h4>💡 Tips Praktis untuk Guru BK</h4>
+  <ul class="plain">
+    <li><b>Hindari label:</b> jangan sebut santri "pemalu", "bodoh", "nakal" — label menempel dan membatasi potensi.</li>
+    <li><b>Gunakan bahasa pertumbuhan:</b> "Kamu <i>belum</i> bisa" bukan "Kamu <i>tidak</i> bisa" — ini membuka ruang berkembang.</li>
+    <li><b>Sediakan berbagai kesempatan eksplorasi:</b> ekstrakurikuler beragam, proyek pilihan, kunjungan ke berbagai profesi.</li>
+    <li><b>Libatkan orang tua:</b> kirim "Peta Potensi Anak" ke orang tua — agar mereka mendukung, bukan memaksakan.</li>
+    <li><b>Normalisasi kebingungan:</b> "Wajar kok bingung di usia ini — itu tanda kamu sedang tumbuh."</li>
+    <li><b>Dokumentasikan pertumbuhan:</b> simpan "Surat untuk Diri Sendiri" — kembalikan di akhir tahun sebagai cermin perjalanan.</li>
+  </ul>
+</div>
+
+<div class="box warn">
+  <h4>⚠️ Kesalahan yang Sering Terjadi</h4>
+  <ul class="plain">
+    <li>Memaksakan santri memilih jurusan/cita-cita berdasarkan "trend" atau tekanan orang tua.</li>
+    <li>Menganggap kecerdasan hanya diukur dengan nilai akademik — mengabaikan bakat non-akademik.</li>
+    <li>Memberi label negatif yang menempel seumur hidup ("kamu memang tidak bakat matematika").</li>
+    <li>Tidak memberi ruang eksplorasi — santri hanya disuruh belajar, tidak disuruh mencoba.</li>
+    <li>Membanding-bandingkan santri dengan santri lain — ini merusak self-esteem.</li>
+    <li>Mengabaikan Area Buta — santri tidak pernah dapat umpan balik dari teman/guru.</li>
+  </ul>
+</div>
+
+<div class="video">
+  <div class="ph"><span>▶️</span>Video: Cara Mengisi Inventori Kecerdasan Majemuk & Membuat Pohon Kehidupan</div>
+  <p><small><i>Sumber: Youtube / Kanal Pendidikan — (ganti dengan embed video Anda)</i></small></p>
+</div>
+
+<h3>1.4 Kesimpulan</h3>
+<p>Pertemuan kelima menegaskan bahwa <b>mengenal diri sendiri adalah fondasi kemandirian</b>. Dengan teori <b>Rogers</b>, santri belajar bahwa konsep diri yang sehat adalah kunci kebahagiaan; dengan <b>Gardner</b>, santri memahami bahwa kecerdasan itu majemuk — setiap orang punya "bahasa" sendiri untuk belajar dan berkarya; dengan <b>Johari Window</b>, santri belajar bahwa mengenal diri butuh "cermin" dari orang lain; dan dengan <b>Erikson</b>, guru BK memahami bahwa remaja sedang dalam tugas suci membentuk identitas.</p>
+<p>Landasan Al-Qur'an dan Sunnah memperkuat semuanya: hadits <b>"man 'arafa nafsahu faqad 'arafa rabbahu"</b> menjadikan pengenalan diri sebagai jalan ma'rifatullah; QS. At-Tin: 4 dan Al-Isra': 70 mengingatkan bahwa setiap santri <i>berharga</i> dan <i>dimuliakan</i> oleh Allah; hadits <b>fitrah</b> menegaskan bahwa potensi adalah titipan yang harus diungkap; serta hadits <b>"setiap kamu adalah pemimpin"</b> mengingatkan bahwa tanggung jawab pertama adalah memimpin diri sendiri. Santri yang mengenal dirinya akan tumbuh menjadi pribadi yang <b>autentik, percaya diri, dan berakhlak</b> — siap melanjutkan ke Pertemuan 6 tentang <i>life skill</i> dan manajemen waktu.</p>
+
+<h3>📚 Daftar Pustaka</h3>
+<ul class="plain">
+  <li>American School Counselor Association. (2019). <i>The ASCA National Model: A Framework for School Counseling Programs</i> (4th ed.). Alexandria, VA: ASCA.</li>
+  <li>American School Counselor Association. (2022). <i>ASCA Mindsets &amp; Behaviors for Student Success.</i> Alexandria, VA: ASCA.</li>
+  <li>Erikson, E. H. (1968). <i>Identity: Youth and Crisis.</i> New York: W. W. Norton.</li>
+  <li>Gardner, H. (1983). <i>Frames of Mind: The Theory of Multiple Intelligences.</i> New York: Basic Books.</li>
+  <li>Luft, J. &amp; Ingham, H. (1955). The Johari window, a graphic model of interpersonal awareness. <i>Proceedings of the Western Training Laboratory in Group Development.</i> Los Angeles: UCLA.</li>
+  <li>Rogers, C. R. (1959). A theory of therapy, personality, and interpersonal relationships. In S. Koch (Ed.), <i>Psychology: A Study of a Science</i> (Vol. 3). New York: McGraw-Hill.</li>
+  <li>Prayitno &amp; Amti, E. (2004). <i>Dasar-Dasar Bimbingan dan Konseling.</i> Jakarta: Rineka Cipta.</li>
+  <li>Yusuf, S. &amp; Nurihsan, J. (2010). <i>Landasan Bimbingan dan Konseling.</i> Bandung: PT Remaja Rosdakarya.</li>
+  <li>Al-Qur'an Al-Karim (QS. At-Tin: 4; Al-Isra': 70; Al-Hujurat: 13).</li>
+  <li>Imam Bukhari &amp; Muslim. <i>Shahih</i> (hadits fitrah, kepemimpinan); Imam Al-Baihaqi (hadits ma'rifatun nafs).</li>
+  <li>Erizon, T. M. (2026). <i>Buku Bimbingan dan Konseling.</i> SMP IT ABI Center.</li>
+</ul>
+
+<div class="pager">
+  <a class="btn btn-outline" href="4.html">← Pertemuan 4</a>
+  <a class="btn btn-dark" href="#top">↑ Ke Atas</a>
+  <a class="btn btn-green" href="6.html">Pertemuan 6: Life Skill Dasar →</a>
+</div>
+
+<!-- =================== UJI FORMATIF =================== -->
+<section id="uji"><div class="wrap">
+  <div class="quiz-card">
+    <div class="quiz-head">
+      <h2>📋 Uji Formatif 5: Mengenal Diri Sendiri — Kekuatan, Potensi, dan Cita-cita Santri</h2>
+      <p>📝 Bagian A: Pilihan Ganda (10 soal, skor 10/soal) &nbsp;|&nbsp; ✍️ Bagian B: Essay (5 soal, skor 20/soal)<br>
+      📚 Materi: Self-Concept (Rogers), Multiple Intelligences (Gardner), Johari Window, Identity (Erikson), dalil fitrah & ma'rifatun nafs</p>
+    </div>
+    <div class="warnline">⚠️ Mohon lengkapi semua data dan jawaban terlebih dahulu sebelum mengirim!</div>
+
+    <form id="quizForm" onsubmit="return false">
+      <fieldset>
+        <legend>👤 Data Santri / Peserta</legend>
+        <div class="grid2">
+          <div><label class="f">* Nama Lengkap</label><input class="t" id="nama" required placeholder="Nama lengkap Anda"></div>
+          <div><label class="f">* NIS / NISN</label><input class="t" id="nis" required placeholder="Nomor induk santri"></div>
+          <div><label class="f">* Kelas / Rombel</label><input class="t" id="kelas" required placeholder="Contoh: VII A"></div>
+          <div><label class="f">Asrama / Kamar</label><input class="t" id="asrama" placeholder="Contoh: Asrama Al-Fatih / Kamar 7"></div>
+          <div><label class="f">Wali Kelas / Musyrif</label><input class="t" id="wali" placeholder="Nama wali kelas / musyrif"></div>
+          <div><label class="f">📅 Tanggal Ujian</label><input class="t" type="date" id="tanggal"></div>
+          <div><label class="f">Semester</label>
+            <select class="t" id="semester">
+              <option>Semester 1 (Ganjil)</option><option>Semester 2 (Genap)</option>
+              <option>Semester 3 (Ganjil)</option><option>Semester 4 (Genap)</option>
+              <option>Semester 5 (Ganjil)</option><option>Semester 6 (Genap)</option>
+            </select>
+          </div>
+          <div><label class="f">Guru BK</label><input class="t" id="gurubk" value="Teguh Maulana Erizon"></div>
+        </div>
+      </fieldset>
+
+      <fieldset>
+        <legend>📋 Bagian A – Pilihan Ganda</legend>
+        <div id="pgArea"></div>
+      </fieldset>
+
+      <fieldset>
+        <legend>✍️ Bagian B – Essay</legend>
+        <div id="esArea"></div>
+      </fieldset>
+
+      <div class="result" id="result">
+        <div class="score-circle" id="circle"><span id="scoreNum">0</span><small>SKOR PG /100</small></div>
+        <div class="detail" id="scoreDetail">Bagian A (PG): 0/100 | Bagian B (Essay): dinilai Guru BK</div>
+        <div class="status" id="status"></div>
+      </div>
+
+      <div class="actions" id="cta-print">
+        <button class="btn btn-gold" type="button" onclick="submitAll()">✉️ KIRIM JAWABAN &amp; LIHAT HASIL</button>
+        <button class="btn btn-dark" type="button" onclick="downloadPDF()">📥 UNDUH PDF LENGKAP</button>
+        <button class="btn btn-outline" type="button" onclick="downloadScore()">📊 UNDUH SKOR SAJA</button>
+        <button class="btn btn-green" type="button" onclick="sendEmail()">✉️ KIRIM EMAIL GURU BK</button>
+        <button class="btn btn-red" type="button" onclick="resetAll()">🔄 MULAI ULANG</button>
+      </div>
+    </form>
+  </div>
+</div></section>
+
+</div></section>
+
+<footer>
+  © 2026 Teguh Maulana Erizon — SMP IT ABI Center |
+  <a href="mailto:teguhmaulana32@gmail.com">teguhmaulana32@gmail.com</a><br>
+  <i>"Membimbing adalah menanam adab, memanen akhlak."</i>
+</footer>
+
+<script>
+/* =====================================================================
+   KONFIGURASI EMAIL — formSubmit.co
+   ⚠️ CATATAN: Pengiriman PERTAMA akan memicu email aktivasi dari
+   formSubmit ke teguhmaulana32@gmail.com. Klik tombol aktivasi
+   satu kali, setelah itu semua hasil ujian masuk sebagai email baru
+   berformat tabel rapi.
+   ===================================================================== */
+const EMAIL = "teguhmaulana32@gmail.com";
+const SUBJECT = "📩 Hasil Uji Formatif Pertemuan 5 — Buku BK Pesantren (ABI Center)";
+
+/* ---------- BANK SOAL ---------- */
+const PG = [
+ {q:"Menurut Carl Rogers (1959), ketika self-image, self-esteem, dan ideal self SELARAS, individu mengalami...", o:["Inkongruensi","Kongruensi","Role confusion","Identity crisis"], a:1},
+ {q:"Teori Kecerdasan Majemuk (Multiple Intelligences) dikembangkan oleh...", o:["Erik Erikson","Howard Gardner","Carl Rogers","Luft & Ingham"], a:1},
+ {q:"Dalam Johari Window, sifat yang ORANG LAIN TAHU tapi SAYA TIDAK TAHU disebut...", o:["Area Terbuka","Area Buta (Blind Self)","Area Tersembunyi","Area Tidak Diketahui"], a:1},
+ {q:"Tahap perkembangan identitas menurut Erikson untuk usia 12–18 tahun adalah...", o:["Industry vs Inferiority","Identity vs Role Confusion","Intimacy vs Isolation","Trust vs Mistrust"], a:1},
+ {q:"Hadits 'Man 'arafa nafsahu faqad 'arafa rabbahu' bermakna...", o:["Mengenal diri adalah narsisme","Barangsiapa mengenal dirinya, maka ia mengenal Tuhannya","Mengenal diri lebih penting dari mengenal Allah","Mengenal diri hanya untuk pemimpin"], a:1},
+ {q:"QS. At-Tin: 4 ('Kami menciptakan manusia dalam bentuk sebaik-baiknya') menjadi fondasi untuk...", o:["Self-esteem yang sehat","Kompetisi antar santri","Perfectionism","Comparing dengan orang lain"], a:0},
+ {q:"Santri yang memiliki kecerdasan INTERPERSONAL kuat paling cocok dengan aktivitas...", o:["Menulis jurnal sendiri","Ketua kelas, mentoring, organisasi","Menghitung rumus matematika","Mengamati alam sendirian"], a:1},
+ {q:"Dalam 'Pohon Kehidupan', BAGIAN BUAH melambangkan...", o:["Nilai keluarga","Kekuatan karakter","Minat & bakat","Cita-cita jangka pendek & panjang"], a:3},
+ {q:"Kesalahan guru BK yang HARUS DIHINDARI dalam membantu santri mengenal diri adalah...", o:["Menyediakan berbagai kesempatan eksplorasi","Memberi label negatif ('kamu memang tidak bakat')","Menggunakan bahasa pertumbuhan","Menormalisasi kebingungan"], a:1},
+ {q:"Hadits 'Setiap anak dilahirkan dalam fitrah' (HR. Bukhari-Muslim) dalam konteks BK bermakna...", o:["Semua anak sama","Potensi adalah titipan Allah yang harus diungkap & dikembangkan","Anak tidak perlu dibimbing","Fitrah tidak bisa berubah"], a:1}
+];
+const ES = [
+ "Jelaskan teori Konsep Diri Carl Rogers (self-image, self-esteem, ideal self) dan kaitkan dengan pentingnya kongruensi bagi santri!",
+ "Terapkan teori Kecerdasan Majemuk Gardner pada diri Anda sendiri! Identifikasi 2 kecerdasan dominan dan 1 yang perlu dikembangkan, serta strategi belajarnya!",
+ "Analisis Johari Window pada diri Anda! Berikan contoh konkret untuk setiap kuadran (Area Terbuka, Buta, Tersembunyi, Tidak Diketahui)!",
+ "Jelaskan tahap Identity vs Role Confusion (Erikson) dan mengapa fase ini krusial bagi santri SMP! Bagaimana peran guru BK dalam memfasilitasi pembentukan identitas?",
+ "Hubungkan hadits 'Man 'arafa nafsahu' dengan QS. At-Tin: 4 dan Al-Isra': 70! Mengapa mengenal diri adalah jalan ma'rifatullah dan fondasi self-esteem yang sehat?"
+];
+
+/* ---------- RENDER SOAL ---------- */
+const pgArea=document.getElementById('pgArea'), esArea=document.getElementById('esArea');
+PG.forEach((p,i)=>{
+  let h=`<div class="q" id="q${i}"><div class="qt">${i+1}. ${p.q}</div>`;
+  p.o.forEach((op,j)=>{h+=`<label class="opt"><input type="radio" name="pg${i}" value="${j}"> ${String.fromCharCode(97+j)}. ${op}</label>`});
+  h+=`<div class="fb" id="fb${i}"></div></div>`; pgArea.innerHTML+=h;
+});
+ES.forEach((q,i)=>{esArea.innerHTML+=`<div class="q"><div class="qt">${i+1}. ${q}</div><textarea class="t" id="es${i}" placeholder="Tuliskan jawaban Anda (min. 10 karakter)..."></textarea></div>`});
+document.getElementById('tanggal').valueAsDate=new Date();
+
+/* ---------- VALIDASI ---------- */
+function validate(show){
+  let miss=[];
+  if(!nama.value.trim())miss.push("Nama"); if(!nis.value.trim())miss.push("NIS"); if(!kelas.value.trim())miss.push("Kelas");
+  let pgUn=0; PG.forEach((_,i)=>{if(!document.querySelector(`input[name="pg${i}"]:checked`))pgUn++;});
+  if(pgUn)miss.push(`${pgUn} soal PG belum dijawab`);
+  let esUn=0; ES.forEach((_,i)=>{if(document.getElementById('es'+i).value.trim().length<10)esUn++;});
+  if(esUn)miss.push(`${esUn} essay belum diisi lengkap`);
+  if(miss.length&&show)alert("⚠️ Mohon lengkapi:\n• "+miss.join("\n• "));
+  return miss.length===0;
+}
+
+/* ---------- SKOR ---------- */
+let skorPG=null;
+function score(){
+  let c=0;
+  PG.forEach((p,i)=>{
+    const sel=document.querySelector(`input[name="pg${i}"]:checked`);
+    const box=document.getElementById('q'+i);
+    box.classList.add('done');
+    box.querySelectorAll('.opt').forEach((lb,j)=>{
+      lb.classList.remove('correct','wrong');
+      if(j===p.a)lb.classList.add('correct');
+      if(sel&&+sel.value===j&&j!==p.a)lb.classList.add('wrong');
+    });
+    const fb=document.getElementById('fb'+i);
+    if(sel&&+sel.value===p.a){c++;fb.textContent="✅ Benar (+10)";fb.style.color="var(--green)";}
+    else{fb.textContent="❌ Kurang tepat — jawaban: "+String.fromCharCode(97+p.a)+". "+p.o[p.a];fb.style.color="var(--red)";}
+  });
+  skorPG=c*10;
+  document.getElementById('result').style.display='block';
+  document.getElementById('scoreNum').textContent=skorPG;
+  document.getElementById('scoreDetail').textContent=`Bagian A (PG): ${skorPG}/100 | Bagian B (Essay): dinilai Guru BK | Benar ${c} dari 10 soal`;
+  document.getElementById('circle').style.background=`conic-gradient(var(--gold) ${skorPG*3.6}deg, #e5ded2 0)`;
+  document.getElementById('result').scrollIntoView({behavior:'smooth',block:'center'});
+}
+
+/* ---------- DATA ---------- */
+function collect(){
+  const d={_subject:SUBJECT,_template:"table",_captcha:"false",
+    "Nama":nama.value,"NIS":nis.value,"Kelas":kelas.value,"Asrama/Kamar":asrama.value,
+    "Wali/Musyrif":wali.value,"Tanggal":tanggal.value,"Semester":semester.value,"Guru BK":gurubk.value,
+    "Skor PG (dari 100)":skorPG??""};
+  PG.forEach((p,i)=>{const s=document.querySelector(`input[name="pg${i}"]:checked`);
+    d[`PG-${i+1}`]=s?`${p.o[s.value]} ${+s.value===p.a?'✔':'✘ (jwb: '+p.o[p.a]+')'}`:'(kosong)';});
+  ES.forEach((q,i)=>{d[`Essay-${i+1}`]=document.getElementById('es'+i).value;});
+  return d;
+}
+
+/* ---------- KIRIM EMAIL (formSubmit.co AJAX) ---------- */
+function sendEmail(force){
+  if(skorPG===null){score();}
+  if(!validate(true))return;
+  const st=document.getElementById('status');
+  st.className='status'; st.style.display='none';
+  const fd=new FormData();
+  Object.entries(collect()).forEach(([k,v])=>fd.append(k,v));
+  st.className='status'; st.textContent='⏳ Mengirim ke email guru BK...'; st.style.display='block';
+  fetch(`https://formsubmit.co/ajax/${EMAIL}`,{method:'POST',body:fd})
+   .then(r=>r.json()).then(()=>{
+     st.className='status ok'; st.textContent='✅ Jawaban terkirim sebagai email baru ke '+EMAIL;
+   }).catch(()=>{
+     st.className='status err'; st.textContent='❌ Gagal mengirim. Pastikan koneksi internet / aktivasi formSubmit sudah dilakukan.';
+   });
+}
+function submitAll(){ if(!validate(true))return; score(); sendEmail(); }
+
+/* ---------- UNDUH PDF (jendela cetak → Save as PDF) ---------- */
+function downloadPDF(){
+  if(!validate(true))return; if(skorPG===null)score();
+  const d=collect();
+  let rows=''; Object.entries(d).forEach(([k,v])=>{if(!k.startsWith('_'))rows+=`<tr><td><b>${k}</b></td><td>${String(v).replace(/\n/g,'<br>')||'-'}</td></tr>`;});
+  const w=window.open('','_blank');
+  w.document.write(`<html><head><title>Uji Formatif 5 - ${d['Nama']}</title><style>
+    body{font-family:Arial;padding:30px;color:#222}h1{color:#0b6e4f}table{width:100%;border-collapse:collapse;font-size:13px}
+    td,th{border:1px solid #999;padding:8px}th{background:#06342a;color:#e0a82e}</style></head><body>
+    <h1>Uji Formatif 5 — Buku Bimbingan &amp; Konseling</h1><p>SMP IT ABI Center • Pertemuan 5: Mengenal Diri Sendiri</p>
+    <table><tr><th colspan="2">Hasil Ujian</th></tr>${rows}</table>
+    <p style="margin-top:20px;font-size:12px">Dokumen ini dihasilkan otomatis dari e-book. Gunakan "Print → Save as PDF".</p>
+    </body></html>`);
+  w.document.close(); w.focus(); setTimeout(()=>w.print(),400);
+}
+
+/* ---------- UNDUH SKOR (TXT) ---------- */
+function downloadScore(){
+  if(skorPG===null){if(!validate(true))return; score();}
+  const d=collect();
+  const txt=`HASIL UJI FORMATIF 5 — Buku BK Pesantren\n${'='.repeat(40)}\nNama: ${d['Nama']} | NIS: ${d['NIS']} | Kelas: ${d['Kelas']}\nSkor PG: ${skorPG}/100\nEssay: dinilai Guru BK\nTanggal: ${d['Tanggal']}`;
+  const a=document.createElement('a');
+  a.href=URL.createObjectURL(new Blob([txt],{type:'text/plain'}));
+  a.download=`Skor_Uji5_${d['Nama'].replace(/\s+/g,'_')}.txt`; a.click();
+}
+
+/* ---------- RESET ---------- */
+function resetAll(){
+  if(!confirm('Mulai ulang ujian? Semua jawaban akan terhapus.'))return;
+  document.getElementById('quizForm').reset();
+  document.querySelectorAll('.q').forEach(b=>b.classList.remove('done'));
+  document.querySelectorAll('.opt').forEach(o=>o.classList.remove('correct','wrong'));
+  document.getElementById('result').style.display='none'; skorPG=null;
+  document.getElementById('tanggal').valueAsDate=new Date();
+  window.scrollTo({top:document.getElementById('uji').offsetTop-70,behavior:'smooth'});
+}
+</script>
+</body>
+</html>

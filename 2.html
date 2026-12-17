@@ -1,0 +1,574 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Pertemuan 2 — Menjelajah Lingkungan Baru: Asrama, Sekolah, dan Fasilitas Pesantren | Buku BK</title>
+<style>
+  :root{
+    --green:#0b6e4f; --dark:#06342a; --gold:#e0a82e; --cream:#faf6ef;
+    --ink:#22302c; --muted:#5c6f68; --line:#e5ded2; --red:#b3402f;
+  }
+  *{margin:0;padding:0;box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{font-family:'Segoe UI',system-ui,-apple-system,sans-serif;color:var(--ink);background:var(--cream);line-height:1.75}
+  a{color:var(--green);text-decoration:none}
+  .wrap{max-width:1000px;margin:0 auto;padding:0 22px}
+
+  header{position:sticky;top:0;z-index:50;background:var(--dark);box-shadow:0 2px 14px rgba(0,0,0,.25)}
+  .nav{display:flex;justify-content:space-between;align-items:center;padding:12px 22px;max-width:1000px;margin:0 auto;flex-wrap:wrap;gap:8px}
+  .brand{color:#fff;font-weight:700}
+  .brand span{color:var(--gold)}
+  nav ul{display:flex;gap:16px;list-style:none;flex-wrap:wrap}
+  nav a{color:#dfe9e4;font-size:.9rem}
+  nav a:hover{color:var(--gold)}
+
+  .hero{background:linear-gradient(135deg,var(--dark),var(--green));color:#fff;padding:56px 0 64px;text-align:center}
+  .hero .badge{display:inline-block;background:var(--gold);color:#2b2100;font-weight:700;padding:6px 18px;border-radius:999px;letter-spacing:1.5px;font-size:.8rem;text-transform:uppercase;margin-bottom:16px}
+  .hero h1{font-size:2.1rem;line-height:1.25;margin-bottom:10px}
+  .hero p{max-width:720px;margin:0 auto 24px;color:#cfe3d8}
+  .btn{display:inline-block;padding:12px 24px;border-radius:10px;font-weight:600;margin:6px;transition:.25s;cursor:pointer;border:none;font-size:.95rem}
+  .btn-gold{background:var(--gold);color:#2b2100}
+  .btn-gold:hover{transform:translateY(-3px);box-shadow:0 8px 20px rgba(224,168,46,.4)}
+  .btn-ghost{border:2px solid rgba(255,255,255,.55);color:#fff;background:transparent}
+  .btn-ghost:hover{background:rgba(255,255,255,.12)}
+  .btn-green{background:var(--green);color:#fff}
+  .btn-green:hover{transform:translateY(-3px);box-shadow:0 8px 20px rgba(11,110,79,.35)}
+  .btn-outline{border:2px solid var(--green);color:var(--green);background:#fff}
+  .btn-outline:hover{background:var(--green);color:#fff}
+  .btn-dark{background:var(--dark);color:#fff}
+  .btn-dark:hover{transform:translateY(-3px)}
+  .btn-red{background:var(--red);color:#fff}
+  .btn-red:hover{transform:translateY(-3px)}
+
+  section.content{padding:48px 0}
+  h2.sec{color:var(--dark);font-size:1.6rem;border-left:6px solid var(--gold);padding-left:14px;margin-bottom:18px}
+  h3{color:var(--green);font-size:1.25rem;margin:28px 0 12px}
+  h4{color:var(--dark);margin:18px 0 8px}
+  p{margin-bottom:14px}
+  ul.plain{margin:0 0 14px 22px}
+  ul.plain li{margin-bottom:6px}
+
+  table{width:100%;border-collapse:collapse;margin:18px 0;background:#fff;font-size:.92rem}
+  th{background:var(--dark);color:var(--gold);padding:11px 14px;text-align:left}
+  td{padding:11px 14px;border-bottom:1px solid var(--line);vertical-align:top}
+  tr:nth-child(even) td{background:#f6f1e7}
+  .table-scroll{overflow-x:auto}
+
+  .box{border-radius:14px;padding:22px;margin:22px 0}
+  .box h4{margin-top:0}
+  .key{background:#eaf4ee;border:1px solid var(--green)}
+  .case{background:#fff8e8;border:1px solid var(--gold)}
+  .reflect{background:#f0e9f7;border:1px solid #7b5ea7}
+  .tips{background:#e8f1f5;border:1px solid #4a89a8}
+  .warn{background:#fdecea;border:1px solid var(--red)}
+  .dalil{background:#06342a;color:#fff;border-left:6px solid var(--gold)}
+  .dalil .ar{font-size:1.45rem;text-align:right;font-family:'Traditional Arabic','Amiri',serif;line-height:2;margin:10px 0;color:var(--gold)}
+  .dalil .tr{font-style:italic;color:#cfe3d8}
+  .dalil .src{font-size:.85rem;color:var(--gold);margin-top:8px}
+
+  .video{background:#fff;border:2px dashed var(--line);border-radius:14px;padding:26px;text-align:center;margin:24px 0}
+  .video .ph{background:var(--dark);color:#fff;border-radius:10px;padding:44px 20px;margin-bottom:12px;font-size:1.05rem}
+  .video .ph span{font-size:2.2rem;display:block;margin-bottom:8px}
+
+  .pager{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;margin:34px 0}
+
+  #uji{background:#f1ead9}
+  .quiz-card{background:#fff;border-radius:18px;box-shadow:0 10px 30px rgba(6,52,42,.12);padding:30px;margin-top:26px}
+  .quiz-head{background:var(--dark);color:#fff;border-radius:14px 14px 0 0;padding:20px 26px;margin:-30px -30px 22px}
+  .quiz-head h2{color:var(--gold);font-size:1.4rem}
+  .quiz-head p{margin:4px 0 0;font-size:.9rem;color:#cfe3d8}
+  .warnline{background:#fdecea;border:1px solid var(--red);color:var(--red);padding:10px 16px;border-radius:10px;font-size:.9rem;margin:14px 0}
+  fieldset{border:1px solid var(--line);border-radius:12px;padding:18px;margin:18px 0}
+  legend{font-weight:700;color:var(--dark);padding:0 10px}
+  .grid2{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+  label.f{display:block;font-weight:600;font-size:.88rem;margin-bottom:4px;color:var(--dark)}
+  input.t,select.t,textarea.t{width:100%;padding:10px 12px;border:1px solid var(--line);border-radius:8px;font:inherit;background:#fdfbf7}
+  input.t:focus,select.t:focus,textarea.t:focus{outline:2px solid var(--green);border-color:transparent}
+  textarea.t{min-height:90px;resize:vertical}
+  .q{border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:14px 0;background:#fdfbf7}
+  .q .qt{font-weight:600;margin-bottom:10px}
+  .q .opt{display:block;padding:8px 12px;border-radius:8px;cursor:pointer;transition:.15s}
+  .q .opt:hover{background:#eaf4ee}
+  .q .opt input{margin-right:8px;accent-color:var(--green)}
+  .q .opt.correct{background:#e2f3e8;border:1px solid var(--green)}
+  .q .opt.wrong{background:#fdecea;border:1px solid var(--red)}
+  .q .fb{display:none;margin-top:8px;font-size:.85rem;font-weight:600}
+  .q.done .fb{display:block}
+  .q.done .opt{pointer-events:none;opacity:.92}
+
+  .result{display:none;text-align:center;margin-top:26px}
+  .score-circle{width:150px;height:150px;border-radius:50%;margin:0 auto 12px;display:flex;flex-direction:column;justify-content:center;align-items:center;background:conic-gradient(#ddd 0);font-size:2.2rem;font-weight:800;color:var(--dark)}
+  .score-circle small{font-size:.72rem;font-weight:600;color:var(--muted)}
+  .result .detail{font-weight:600;color:var(--muted)}
+  .status{margin:14px auto;max-width:560px;padding:12px 16px;border-radius:10px;font-weight:600;display:none}
+  .status.ok{display:block;background:#e2f3e8;color:var(--green);border:1px solid var(--green)}
+  .status.err{display:block;background:#fdecea;color:var(--red);border:1px solid var(--red)}
+  .actions{display:flex;flex-wrap:wrap;justify-content:center;gap:8px;margin-top:18px}
+
+  footer{background:var(--dark);color:#cfe3d8;text-align:center;padding:28px 22px;font-size:.9rem}
+  footer a{color:var(--gold)}
+  @media(max-width:700px){.grid2{grid-template-columns:1fr}.hero h1{font-size:1.5rem}}
+  @media print{header,.hero,.pager,#cta-print,.actions{display:none!important}}
+</style>
+</head>
+<body id="top">
+
+<header>
+  <div class="nav">
+    <div class="brand">📘 Buku BK <span>ABI Center</span></div>
+    <nav><ul>
+      <li><a href="index.html">Beranda</a></li>
+      <li><a href="index.html#about">Tentang</a></li>
+      <li><a href="index.html#toc">Daftar Bab</a></li>
+      <li><a href="index.html#author">Penulis</a></li>
+      <li><a href="mailto:teguhmaulana32@gmail.com">Penulis</a></li>
+    </ul></nav>
+  </div>
+</header>
+
+<div class="hero">
+  <div class="wrap">
+    <span class="badge">Bab 1 • Pertemuan 2</span>
+    <h1>Menjelajah Lingkungan Baru:<br>Asrama, Sekolah, dan Fasilitas Pesantren</h1>
+    <p>Topik: <b>Mengenal Lingkungan Pesantren — Asrama dan Sekolah.</b> Memetakan seluruh fasilitas pesantren, memahami fungsi tiap zona, membangun rasa aman melalui penguasaan lingkungan, dan menumbuhkan rasa memiliki (<i>belonging</i>) terhadap rumah baru santri.</p>
+    <a class="btn btn-outline" style="border-color:#fff;color:#fff" href="index.html">← Kembali ke Daftar Bab</a>
+    <a class="btn btn-gold" href="#sub1">📖 Mulai Membaca</a>
+    <a class="btn btn-ghost" href="3.html">Pertemuan 3 →</a>
+  </div>
+</div>
+
+<section class="content"><div class="wrap">
+
+<h2 class="sec">Pendahuluan</h2>
+<p>Pesantren adalah sebuah <b>"kota kecil"</b> yang lengkap: ada tempat tinggal (asrama), tempat belajar (sekolah/madrasah), tempat ibadah (masjid/musholla), tempat makan (dapur umum/kantin), tempat berobat (UKS), tempat olahraga (lapangan), tempat membaca (perpustakaan), hingga tempat berwudhu, laundry, dan koperasi. Bagi santri baru, kompleksitas ini bisa terasa menakutkan — terlebih jika mereka terbiasa dengan rumah yang sederhana dan lingkungan yang familiar.</p>
+<p>Pertemuan kedua ini melanjutkan fondasi yang dibangun pada Pertemuan 1. Jika pertemuan pertama berfokus pada <i>siapa</i> (mengenal orang), maka pertemuan kedua berfokus pada <i>di mana</i> (mengenal tempat). Dalam kerangka <b>ASCA (American School Counselor Association)</b>, kegiatan ini masuk pada domain <i>Social-Emotional</i> dengan kompetensi <b>M3.1: berpartisipasi dalam komunitas sekolah secara konstruktif</b> dan <b>M2.1: komitmen pada belajar</b> — khususnya perilaku <b>M2.1.B1: menunjukkan rasa ingin tahu dan eksplorasi</b>.</p>
+<p>Penelitian <b>Attention Restoration Theory (Kaplan & Kaplan, 1989)</b> menunjukkan bahwa lingkungan yang <i>dikenal</i> dan <i>terprediksi</i> mengurangi beban kognitif dan stres. Sebaliknya, lingkungan yang asing memaksa otak terus-menerus waspada, menguras energi mental yang seharusnya dipakai untuk belajar. Karena itu, <b>menjelajah lingkungan adalah intervensi BK preventif</b> — bukan sekadar "tour", melainkan upaya membangun rasa aman psikologis.</p>
+
+<div class="video">
+  <div class="ph"><span>▶️</span>Video: Virtual Tour Pesantren — Mengenal Setiap Sudut Rumah Baru Santri</div>
+  <p>Simak video tur virtual pesantren untuk memahami fungsi tiap fasilitas dan etika menggunakannya.<br><small><i>Sumber: Youtube / Kanal BK SMP IT ABI Center — (ganti dengan embed video Anda)</i></small></p>
+</div>
+
+<div class="box key">
+  <h4>🔑 Konsep Kunci</h4>
+  <p><b>Place Attachment (Keterikatan Tempat):</b> ikatan emosional antara individu dengan lingkungan fisik tertentu (Proshansky, 1978). Santri yang "merasa memiliki" asrama akan lebih betah dan bertanggung jawab.</p>
+  <p><b>Zoning (Penataan Zona):</b> pembagian lingkungan pesantren menjadi zona privat (kamar), semi-privat (teras, ruang tamu asrama), semi-publik (koridor, musholla kamar), dan publik (masjid, lapangan, kantin).</p>
+  <p><b>Environmental Literacy (Literasi Lingkungan):</b> kemampuan membaca, memahami, dan memanfaatkan lingkungan secara aman, sehat, dan bertanggung jawab.</p>
+  <p><b>Wayfinding:</b> kemampuan menavigasi lingkungan — mengetahui "di mana saya", "ke mana saya pergi", dan "bagaimana saya kembali".</p>
+</div>
+
+<div class="box case">
+  <h4>📖 Studi Kasus 1: "Santri yang Tersesat di Dapurnya Sendiri"</h4>
+  <p>Farhan, santri baru dari kota besar, merasa pesantrennya "seperti labirin". Ia tiga kali terlambat sahur karena tidak hafal rute dari asrama ke dapur umum. Ia malu bertanya, akhirnya memilih tidak makan sahur. Setelah seminggu, ia jatuh sakit dan ingin pulang.</p>
+  <p><b>Penyelesaian:</b> Guru BK tidak menyalahkan Farhan. Ia mengajak Farhan berjalan kaki dari asrama ke dapur umum pada malam hari (saat sepi), menandai titik-titik penting (pos ronda, lampu jalan, musholla kecil), lalu membuat "Peta Personal" versi Farhan dengan stiker dan warna favoritnya. Seminggu kemudian, Farhan menjadi "pemandu" bagi santri baru lainnya.</p>
+  <p><b>Pembelajaran:</b> Menjelajah lingkungan bukan soal hafalan, tetapi soal <i>rasa aman</i>. Setiap santri punya cara berbeda untuk memetakan dunianya.</p>
+</div>
+
+<div class="box reflect">
+  <h4>💭 Refleksi untuk Guru BK &amp; Pengasuh Pesantren Indonesia</h4>
+  <p>Pesantren di Indonesia sangat beragam: ada yang di pedesaan dengan lahan luas, ada yang di perkotaan dengan gedung bertingkat, ada yang tradisional dengan surau kayu, ada yang modern dengan fasilitas digital. Guru BK perlu menyesuaikan cara penjelajahan dengan konteks lokal. Di pedesaan, santri bisa diajak mengenal sawah, sungai, dan kebun pesantren. Di perkotaan, fokus pada keselamatan lalu lintas, lift, tangga darurat, dan CCTV. Yang penting: <b>santri tidak hanya tahu "di mana", tetapi juga "mengapa" dan "bagaimana"</b> — mengapa fasilitas itu ada, bagaimana cara menggunakannya dengan adab.</p>
+</div>
+
+<h3 id="sub1">1.1 Landasan Teoretis: Mengapa Menjelajah Lingkungan Itu Penting?</h3>
+<p>Materi pertemuan ini dibangun di atas empat pilar teoretis yang saling melengkapi.</p>
+
+<h4>1.1.1 Teori Keterikatan Tempat (Place Attachment — Proshansky, 1978)</h4>
+<p>Proshansky memperkenalkan konsep <i>place identity</i> — bagian dari identitas diri yang terbentuk dari lingkungan fisik tempat kita hidup. Ketika santri baru masuk pesantren, ia mengalami <b>place disruption</b>: identitas lamanya (sebagai "anak rumah") terputus, dan ia harus membangun identitas baru sebagai "warga pesantren". Proses ini hanya bisa terjadi jika santri <i>mengenal</i> dan <i>merasa memiliki</i> lingkungannya. Guru BK berperan memfasilitasi transisi ini melalui kegiatan penjelajahan terstruktur.</p>
+
+<h4>1.1.2 Teori Pemulihan Perhatian (Attention Restoration Theory — Kaplan & Kaplan, 1989)</h4>
+<p>Kaplan & Kaplan menemukan bahwa lingkungan yang <b>familiar, terprediksi, dan memiliki makna</b> membantu otak beristirahat dari <i>directed attention fatigue</i> (kelelahan perhatian terarah). Santri yang belum mengenal lingkungan pesantren akan terus-menerus "waspada" — menguras energi mental yang seharusnya untuk belajar. Menjelajah lingkungan secara sistematis mengurangi beban kognitif ini.</p>
+
+<h4>1.1.3 Teori Pembelajaran Sosial (Bandura, 1977)</h4>
+<p>Bandura menekankan bahwa manusia belajar melalui <b>observasi dan modeling</b>. Santri baru belajar cara menggunakan fasilitas pesantren bukan dari buku panduan, tetapi dari mengamati senior: cara antre di kantin, cara berwudhu di kamar mandi umum, cara menjaga keheningan di perpustakaan. Guru BK perlu memanfaatkan <i>peer modeling</i> ini dengan menunjuk "santri pemandu" yang bertanggung jawab dan berakhlak baik.</p>
+
+<h4>1.1.4 Teori Ekologi Bronfenbrenner (lanjutan dari Pertemuan 1)</h4>
+<p>Pada Pertemuan 1, kita mengenal mikrosistem (kamar, kelas). Pada Pertemuan 2, kita perluas ke <b>mesosistem</b> — hubungan antar-fasilitas: bagaimana UKS berkoordinasi dengan asrama saat santri sakit, bagaimana perpustakaan mendukung pembelajaran di kelas, bagaimana dapur umum berkolaborasi dengan kantin. Santri yang memahami jejaring ini akan lebih mandiri dan tidak mudah panik.</p>
+
+<div class="box dalil">
+  <h4>🕌 Landasan Al-Qur'an &amp; Hadits</h4>
+  <p><b>1. Perintah Mengamati Lingkungan — QS. Al-Baqarah: 164</b></p>
+  <div class="ar">اِنَّ فِىْ خَلْقِ السَّمٰوٰتِ وَالْاَرْضِ وَاخْتِلَافِ الَّيْلِ وَالنَّهَارِ وَالْفُلْكِ الَّتِيْ تَجْرِيْ فِى الْبَحْرِ بِمَا يَنْفَعُ النَّاسَ</div>
+  <p class="tr">"Sesungguhnya dalam penciptaan langit dan bumi, silih bergantinya malam dan siang, kapal yang berlayar di laut dengan (muatan) yang bermanfaat bagi manusia..."</p>
+  <p class="src">📌 Ayat ini mengajarkan bahwa mengamati lingkungan adalah bentuk tafakkur — ibadah intelektual. Menjelajah pesantren adalah latihan tafakkur tingkat mikro.</p>
+  <p style="margin-top:14px"><b>2. Perintah Berjalan di Muka Bumi — QS. Al-Ankabut: 20</b></p>
+  <div class="ar">قُلْ سِيْرُوْا فِى الْاَرْضِ فَانْظُرُوْا كَيْفَ بَدَاَ الْخَلْقَ</div>
+  <p class="tr">"Katakanlah: Berjalanlah di muka bumi, lalu perhatikanlah bagaimana Allah memulai penciptaan."</p>
+  <p class="src">📌 "Berjalan dan memperhatikan" adalah metode belajar paling alami. Santri diajak aktif mengeksplorasi, bukan pasif menerima informasi.</p>
+  <p style="margin-top:14px"><b>3. Kebersihan Sebagian dari Iman — Hadits Riwayat Muslim</b></p>
+  <div class="ar">النَّظَافَةُ مِنَ الْإِيمَانِ</div>
+  <p class="tr">"Kebersihan itu sebagian dari iman."</p>
+  <p class="src">📌 Menjaga kebersihan kamar mandi umum, dapur, dan masjid adalah wujud iman — bukan sekadar aturan kebersihan.</p>
+  <p style="margin-top:14px"><b>4. Mengenal Lingkungan Sebelum Bertindak — Kaidah Fiqih</b></p>
+  <div class="ar">تَصَرُّفُ الْإِمَامِ عَلَى الرَّعِيَّةِ مَنُوْطٌ بِالْمَصْلَحَةِ</div>
+  <p class="tr">"Tindakan pemimpin (pengelola) terhadap rakyat (pengguna fasilitas) harus berdasarkan kemaslahatan."</p>
+  <p class="src">📌 Setiap fasilitas pesantren dikelola untuk kemaslahatan santri — memahami aturan fasilitas = memahami hikmah di baliknya.</p>
+  <p style="margin-top:14px"><b>5. Amanah Menjaga Fasilitas Bersama — Hadits Riwayat Bukhari</b></p>
+  <div class="ar">كُلُّكُمْ رَاعٍ وَكُلُّكُمْ مَسْئُولٌ عَنْ رَعِيَّتِهِ</div>
+  <p class="tr">"Setiap kamu adalah pemimpin, dan setiap kamu akan dimintai pertanggungjawaban atas yang dipimpinnya."</p>
+  <p class="src">📌 Santri adalah "pemimpin" atas kamar dan barangnya — tanggung jawab atas lingkungan dimulai dari diri sendiri.</p>
+</div>
+
+<div class="video">
+  <div class="ph"><span>▶️</span>Video: Teori Place Attachment &amp; Attention Restoration dalam Konteks Pesantren</div>
+  <p><small><i>Sumber: Youtube / Kanal Pendidikan — (ganti dengan embed video Anda)</i></small></p>
+</div>
+
+<h3>1.2 Komponen Layanan Pertemuan Kedua</h3>
+<p>Merujuk struktur ASCA, pertemuan 2 dijabarkan menjadi empat komponen kegiatan yang saling terkait.</p>
+
+<h4>1.2.1 Pemetaan Fasilitas Pesantren (Environmental Mapping)</h4>
+<p>Santri dibagi dalam kelompok kecil (4–5 orang) dan diberi "Peta Buta" pesantren — peta tanpa label. Tugas mereka: berkeliling, menandai lokasi fasilitas penting, dan memberi label. Fasilitas yang dipetakan meliputi:</p>
+<ul class="plain">
+  <li><b>Zona Ibadah:</b> Masjid utama, musholla asrama, tempat wudhu</li>
+  <li><b>Zona Belajar:</b> Ruang kelas, perpustakaan, laboratorium, ruang komputer</li>
+  <li><b>Zona Hunian:</b> Asrama putra/putri, kamar mandi, ruang cuci, jemuran</li>
+  <li><b>Zona Kesehatan:</b> UKS, apotek pesantren, ruang isolasi</li>
+  <li><b>Zona Konsumsi:</b> Dapur umum, kantin, tempat minum</li>
+  <li><b>Zona Olahraga &amp; Seni:</b> Lapangan, aula, sanggar</li>
+  <li><b>Zona Layanan:</b> Koperasi, pos satpam, ruang guru BK, ruang pengasuh</li>
+  <li><b>Zona Darurat:</b> Titik kumpul, tangga darurat, APAR, pos P3K</li>
+</ul>
+
+<h4>1.2.2 Orientasi Fungsi &amp; Adab Tiap Fasilitas</h4>
+<p>Setiap fasilitas tidak hanya dikenali lokasinya, tetapi juga <b>fungsi, aturan, dan adab</b> menggunakannya. Contoh:</p>
+<div class="table-scroll"><table>
+<tr><th>Fasilitas</th><th>Fungsi Utama</th><th>Adab Penggunaan</th><th>Jam Operasional</th></tr>
+<tr><td>Masjid</td><td>Shalat berjamaah, kajian, i'tikaf</td><td>Wudhu sebelum masuk, menjaga suara, tidak tidur di shaf</td><td>24 jam</td></tr>
+<tr><td>Perpustakaan</td><td>Belajar mandiri, riset, membaca</td><td>Sunyi, antre, kembalikan buku tepat waktu</td><td>08.00–21.00</td></tr>
+<tr><td>UKS</td><td>Pertolongan pertama, konsultasi kesehatan</td><td>Lapor musyrif dulu, jujur tentang keluhan</td><td>07.00–22.00 (darurat 24 jam)</td></tr>
+<tr><td>Dapur Umum</td><td>Makan bersama santri</td><td>Antre, tidak menyisakan makanan, cuci piring sendiri</td><td>Sesuai jadwal makan</td></tr>
+<tr><td>Kamar Mandi Umum</td><td>Kebersihan pribadi</td><td>Hemat air, jangan lama-lama, jaga kebersihan</td><td>24 jam</td></tr>
+<tr><td>Lapangan</td><td>Olahraga, upacara, kegiatan luar</td><td>Pakai sepatu olahraga, jaga sportivitas</td><td>Sore hari</td></tr>
+</table></div>
+
+<h4>1.2.3 Pesantren Treasure Hunt (Berburu Harta Karun)</h4>
+<p>Kegiatan puncak pertemuan 2: setiap kelompok mendapat "Kartu Misi" berisi tantangan di berbagai fasilitas. Contoh misi:</p>
+<ul class="plain">
+  <li>📍 <b>Di Perpustakaan:</b> Temukan buku berjudul "Adab Dunia Akhirat" dan catat nama pengarangnya.</li>
+  <li>📍 <b>Di UKS:</b> Sebutkan 3 alat P3K yang ada di lemari.</li>
+  <li>📍 <b>Di Dapur Umum:</b> Tanyakan pada petugas: "Apa menu favorit santri?"</li>
+  <li>📍 <b>Di Masjid:</b> Hitung jumlah tiang masjid dan temukan letak mimbar.</li>
+  <li>📍 <b>Di Koperasi:</b> Catat harga 1 barang yang paling murah dan 1 yang paling mahal.</li>
+  <li>📍 <b>Di Pos Satpam:</b> Tanyakan nomor darurat pesantren.</li>
+</ul>
+<p>Kelompok yang menyelesaikan semua misi dengan adab terbaik (bukan tercepat) mendapat penghargaan. Penilaian mencakup: ketepatan, kerjasama, dan adab di tiap lokasi.</p>
+
+<div class="box case">
+  <h4>📖 Studi Kasus 2: "Kantin yang Ramai tapi Adab Terjaga"</h4>
+  <p>Kantin pesantren selalu ramai saat jam istirahat. Beberapa santri baru terbiasa "menerobos antrean" seperti di kantin sekolah lamanya. Akibatnya, terjadi gesekan dengan senior. Guru BK tidak langsung menghukum, tetapi mengadakan "Simulasi Kantin Ideal": santri bermain peran sebagai pembeli, penjual, dan pengamat. Dari simulasi, santri menyimpulkan sendiri: "Antrean yang tertib justru lebih cepat selesai."</p>
+  <p><b>Pembelajaran:</b> Memahami fungsi fasilitas melalui pengalaman langsung lebih efektif daripada ceramah aturan.</p>
+</div>
+
+<h4>1.2.4 Penyusunan "Peta Pribadi" &amp; Kontrak Lingkungan</h4>
+<p>Setiap santri membuat <b>"Peta Pribadi Pesantrenku"</b> — gambar atau diagram yang menunjukkan: rute favorit dari asrama ke masjid, tempat belajar favorit, tempat curhat (ruang BK, musholla sepi, taman), dan "titik aman" saat sedih. Peta ini menjadi alat refleksi dan alat bantu guru BK memahami preferensi santri.</p>
+<p>Selanjutnya, santri menandatangani <b>"Kontrak Lingkungan"</b>: janji untuk menjaga kebersihan, tidak merusak fasilitas, melaporkan kerusakan, dan menggunakan fasilitas sesuai adab. Kontrak ini ditempel di kamar sebagai pengingat visual.</p>
+
+<div class="box case">
+  <h4>📖 Studi Kasus 3: "Kamar Mandi yang Selalu Kebanjiran"</h4>
+  <p>Kamar mandi asrama putra sering kebanjiran karena santri tidak membersihkan saluran setelah mandi. Musyrif marah-marah, tapi masalah terus berulang. Guru BK mengajak santri melakukan "Audit Kamar Mandi": mereka mengukur berapa detik air mengalir, berapa banyak sampah yang menyumbat, dan berapa biaya perbaikan per bulan. Dari data ini, santri sadar: "Kita yang membuat banjir, kita yang bayar." Mereka membuat jadwal piket kamar mandi sendiri — masalah selesai dalam dua minggu.</p>
+  <p><b>Pembelajaran:</b> Data dan keterlibatan langsung lebih efektif daripada nasihat satu arah.</p>
+</div>
+
+<h3>1.3 Tabel Perbandingan</h3>
+<h4>1.3.1 Fasilitas Pesantren vs Fasilitas Sekolah Umum</h4>
+<div class="table-scroll"><table>
+<tr><th>Aspek</th><th>🏛️ Pesantren</th><th>🏫 Sekolah Umum</th></tr>
+<tr><td>Hunian</td><td>Asrama 24 jam — santri tinggal, tidur, belajar, ibadah di satu kompleks</td><td>Tidak ada asrama — santri pulang ke rumah masing-masing</td></tr>
+<tr><td>Ibadah</td><td>Masjid/musholla pusat kegiatan — shalat berjamaah 5 waktu wajib</td><td>Musholla opsional — shalat Dzuhur berjamaah (jika ada)</td></tr>
+<tr><td>Konsumsi</td><td>Dapur umum + kantin — makan bersama terjadwal</td><td>Kantin saja — makan bebas</td></tr>
+<tr><td>Kesehatan</td><td>UKS + apotek + ruang isolasi + dokter jaga (untuk pesantren besar)</td><td>UKS sederhana</td></tr>
+<tr><td>Pengawasan</td><td>Musyrif 24 jam + CCTV + ronda malam</td><td>Guru piket jam sekolah</td></tr>
+<tr><td>Fasilitas ibadah malam</td><td>Tahajud berjamaah, kajian ba'da Isya, muraja'ah</td><td>Tidak ada</td></tr>
+<tr><td>Tanggung jawab santri</td><td>Merawat fasilitas seperti rumah sendiri (amanah)</td><td>Menjaga kebersihan kelas (piket)</td></tr>
+</table></div>
+
+<h4>1.3.2 Zona Privasi di Asrama: Dari Privat ke Publik</h4>
+<div class="table-scroll"><table>
+<tr><th>Zona</th><th>Contoh Lokasi</th><th>Tingkat Privasi</th><th>Aturan Khusus</th></tr>
+<tr><td><b>Privat</b></td><td>Kamar pribadi, lemari, kasur, laci</td><td>Tinggi — hanya pemilik yang boleh masuk</td><td>Izin pemilik, jaga kerahasiaan</td></tr>
+<tr><td><b>Semi-Privat</b></td><td>Kamar bersama (4–8 santri), teras kamar</td><td>Sedang — hanya penghuni kamar</td><td>Kesepakatan kamar, jaga keheningan malam</td></tr>
+<tr><td><b>Semi-Publik</b></td><td>Koridor asrama, musholla kamar, ruang cuci</td><td>Rendah — semua penghuni asrama</td><td>Jaga sopan santun, pakai baju sopan</td></tr>
+<tr><td><b>Publik</b></td><td>Masjid, lapangan, kantin, perpustakaan</td><td>Sangat rendah — seluruh warga pesantren</td><td>Adab umum pesantren, antre, jaga kebersihan</td></tr>
+</table></div>
+
+<h4>1.3.3 Peran Tiap Fasilitas dalam Pembentukan Karakter Santri</h4>
+<div class="table-scroll"><table>
+<tr><th>Fasilitas</th><th>Karakter yang Dibentuk</th><th>Nilai Islami</th><th>Indikator Keberhasilan</th></tr>
+<tr><td>Masjid</td><td>Kedisiplinan ibadah, kekhusyukan</td><td>Hablum minallah</td><td>Shalat berjamaah tepat waktu</td></tr>
+<tr><td>Asrama</td><td>Kemandirian, tanggung jawab, toleransi</td><td>Amanah, ukhuwah</td><td>Kamar rapi, konflik minimal</td></tr>
+<tr><td>Perpustakaan</td><td>Cinta ilmu, konsentrasi, kejujuran</td><td>Thalab al-'ilmi</td><td>Kunjungan rutin, buku kembali utuh</td></tr>
+<tr><td>Dapur/Kantin</td><td>Antre, hemat, syukur, tidak mubazir</td><td>Qana'ah, la israf</td><td>Tidak ada makanan terbuang</td></tr>
+<tr><td>UKS</td><td>Jujur tentang kesehatan, peduli teman</td><td>Al-'afwu 'inda al-maqdirah</td><td>Laporan dini saat sakit</td></tr>
+<tr><td>Lapangan</td><td>Sportivitas, kerjasama, kepemimpinan</td><td>Al-quwwah (kekuatan)</td><td>Partisipasi ekstrakurikuler</td></tr>
+<tr><td>Ruang BK</td><td>Keberanian bercerita, percaya diri</td><td>Amanah, kitman al-sirr</td><td>Santri aktif konsultasi</td></tr>
+</table></div>
+
+<div class="box tips">
+  <h4>💡 Tips Praktis untuk Guru BK</h4>
+  <ul class="plain">
+    <li><b>Gunakan "Santri Pemandu":</b> tunjuk 2–3 senior berakhlak baik sebagai mentor tiap kelompok baru — peer modeling lebih efektif daripada guru.</li>
+    <li><b>Buat Peta Visual:</b> cetak peta pesantren berwarna, tempel di setiap kamar dan ruang kelas.</li>
+    <li><b>Foto Bersama di Tiap Fasilitas:</b> dokumentasikan kunjungan — foto menjadi pengingat visual dan alat evaluasi.</li>
+    <li><b>Libatkan Petugas:</b> ajak santri berkenalan dengan petugas dapur, satpam, perpustakaan — mereka adalah "wajah ramah" pesantren.</li>
+    <li><b>Simulasi Darurat:</b> ajarkan rute evakuasi, lokasi APAR, nomor darurat — keselamatan adalah prioritas.</li>
+    <li><b>Jurnal Lingkungan:</b> minta santri menulis "3 hal baru yang kutemukan hari ini" — melatih observasi dan rasa syukur.</li>
+  </ul>
+</div>
+
+<div class="box warn">
+  <h4>⚠️ Kesalahan yang Sering Terjadi</h4>
+  <ul class="plain">
+    <li>Orientasi lingkungan hanya berupa "tur satu arah" tanpa interaksi — santri pasif, cepat lupa.</li>
+    <li>Tidak menjelaskan <b>alasan</b> di balik aturan fasilitas — santri nurut tapi tidak paham.</li>
+    <li>Mengabaikan zona darurat (APAR, tangga darurat, titik kumpul) — risiko keselamatan.</li>
+    <li>Tidak melibatkan santri dalam perawatan fasilitas — muncul sikap "ini bukan milikku".</li>
+    <li>Membiarkan senior menyalahgunakan otoritas saat orientasi — berpotensi bullying.</li>
+    <li>Tidak ada tindak lanjut setelah orientasi — santri lupa dalam 1 minggu.</li>
+  </ul>
+</div>
+
+<div class="video">
+  <div class="ph"><span>▶️</span>Video: Simulasi Treasure Hunt &amp; Pembuatan Peta Pribadi</div>
+  <p><small><i>Sumber: Youtube / Kanal Pendidikan — (ganti dengan embed video Anda)</i></small></p>
+</div>
+
+<h3>1.4 Kesimpulan</h3>
+<p>Pertemuan kedua melengkapi fondasi BK pesantren: jika Pertemuan 1 membangun <i>rasa aman sosial</i> (mengenal orang), maka Pertemuan 2 membangun <i>rasa aman spasial</i> (mengenal tempat). Dengan dukungan teori <b>Place Attachment</b>, <b>Attention Restoration</b>, <b>Pembelajaran Sosial Bandura</b>, dan <b>Ekologi Bronfenbrenner</b>, guru BK merancang penjelajahan lingkungan yang bukan sekadar tur, melainkan <b>intervensi psikologis preventif</b>.</p>
+<p>Dalil Al-Qur'an (QS. Al-Baqarah: 164, QS. Al-Ankabut: 20) dan hadits (kebersihan sebagian dari iman, setiap kamu adalah pemimpin) mengukuhkan bahwa mengenal dan merawat lingkungan adalah <b>ibadah</b> — bukan sekadar kewajiban administratif. Santri yang mengenal lingkungannya akan merasa "ini rumahku", bertanggung jawab atas kebersihannya, dan memanfaatkan setiap fasilitas untuk tumbuh menjadi pribadi yang mandiri, disiplin, dan berakhlak mulia.</p>
+
+<h3>📚 Daftar Pustaka</h3>
+<ul class="plain">
+  <li>American School Counselor Association. (2019). <i>The ASCA National Model: A Framework for School Counseling Programs</i> (4th ed.). Alexandria, VA: ASCA.</li>
+  <li>American School Counselor Association. (2022). <i>ASCA Mindsets &amp; Behaviors for Student Success.</i> Alexandria, VA: ASCA.</li>
+  <li>Bandura, A. (1977). <i>Social Learning Theory.</i> Englewood Cliffs, NJ: Prentice Hall.</li>
+  <li>Bronfenbrenner, U. (1979). <i>The Ecology of Human Development.</i> Cambridge: Harvard University Press.</li>
+  <li>Kaplan, R. &amp; Kaplan, S. (1989). <i>The Experience of Nature: A Psychological Perspective.</i> Cambridge: Cambridge University Press.</li>
+  <li>Proshansky, H. M. (1978). The city and self-identity. <i>Environment and Behavior, 10</i>(2), 147–169.</li>
+  <li>Prayitno &amp; Amti, E. (2004). <i>Dasar-Dasar Bimbingan dan Konseling.</i> Jakarta: Rineka Cipta.</li>
+  <li>Yusuf, S. &amp; Nurihsan, J. (2010). <i>Landasan Bimbingan dan Konseling.</i> Bandung: PT Remaja Rosdakarya.</li>
+  <li>Al-Qur'an Al-Karim (QS. Al-Baqarah: 164; Al-Ankabut: 20).</li>
+  <li>Imam Bukhari &amp; Muslim. <i>Shahih</i> (hadits kebersihan, kepemimpinan, amanah).</li>
+  <li>Erizon, T. M. (2026). <i>Buku Bimbingan dan Konseling.</i> SMP IT ABI Center.</li>
+</ul>
+
+<div class="pager">
+  <a class="btn btn-outline" href="1.html">← Pertemuan 1</a>
+  <a class="btn btn-dark" href="#top">↑ Ke Atas</a>
+  <a class="btn btn-green" href="3.html">Pertemuan 3: Mengelola Homesick →</a>
+</div>
+
+<!-- =================== UJI FORMATIF =================== -->
+<section id="uji"><div class="wrap">
+  <div class="quiz-card">
+    <div class="quiz-head">
+      <h2>📋 Uji Formatif 2: Menjelajah Lingkungan Baru — Asrama, Sekolah, dan Fasilitas Pesantren</h2>
+      <p>📝 Bagian A: Pilihan Ganda (10 soal, skor 10/soal) &nbsp;|&nbsp; ✍️ Bagian B: Essay (5 soal, skor 20/soal)<br>
+      📚 Materi: Place Attachment, Attention Restoration, zoning fasilitas, adab lingkungan, dalil Al-Qur'an/Hadits</p>
+    </div>
+    <div class="warnline">⚠️ Mohon lengkapi semua data dan jawaban terlebih dahulu sebelum mengirim!</div>
+
+    <form id="quizForm" onsubmit="return false">
+      <fieldset>
+        <legend>👤 Data Santri / Peserta</legend>
+        <div class="grid2">
+          <div><label class="f">* Nama Lengkap</label><input class="t" id="nama" required placeholder="Nama lengkap Anda"></div>
+          <div><label class="f">* NIS / NISN</label><input class="t" id="nis" required placeholder="Nomor induk santri"></div>
+          <div><label class="f">* Kelas / Rombel</label><input class="t" id="kelas" required placeholder="Contoh: VII A"></div>
+          <div><label class="f">Asrama / Kamar</label><input class="t" id="asrama" placeholder="Contoh: Asrama Al-Fatih / Kamar 7"></div>
+          <div><label class="f">Wali Kelas / Musyrif</label><input class="t" id="wali" placeholder="Nama wali kelas / musyrif"></div>
+          <div><label class="f">📅 Tanggal Ujian</label><input class="t" type="date" id="tanggal"></div>
+          <div><label class="f">Semester</label>
+            <select class="t" id="semester">
+              <option>Semester 1 (Ganjil)</option><option>Semester 2 (Genap)</option>
+              <option>Semester 3 (Ganjil)</option><option>Semester 4 (Genap)</option>
+              <option>Semester 5 (Ganjil)</option><option>Semester 6 (Genap)</option>
+            </select>
+          </div>
+          <div><label class="f">Guru BK</label><input class="t" id="gurubk" value="Teguh Maulana Erizon"></div>
+        </div>
+      </fieldset>
+
+      <fieldset>
+        <legend>📋 Bagian A – Pilihan Ganda</legend>
+        <div id="pgArea"></div>
+      </fieldset>
+
+      <fieldset>
+        <legend>✍️ Bagian B – Essay</legend>
+        <div id="esArea"></div>
+      </fieldset>
+
+      <div class="result" id="result">
+        <div class="score-circle" id="circle"><span id="scoreNum">0</span><small>SKOR PG /100</small></div>
+        <div class="detail" id="scoreDetail">Bagian A (PG): 0/100 | Bagian B (Essay): dinilai Guru BK</div>
+        <div class="status" id="status"></div>
+      </div>
+
+      <div class="actions" id="cta-print">
+        <button class="btn btn-gold" type="button" onclick="submitAll()">✉️ KIRIM JAWABAN &amp; LIHAT HASIL</button>
+        <button class="btn btn-dark" type="button" onclick="downloadPDF()">📥 UNDUH PDF LENGKAP</button>
+        <button class="btn btn-outline" type="button" onclick="downloadScore()">📊 UNDUH SKOR SAJA</button>
+        <button class="btn btn-green" type="button" onclick="sendEmail()">✉️ KIRIM EMAIL GURU BK</button>
+        <button class="btn btn-red" type="button" onclick="resetAll()">🔄 MULAI ULANG</button>
+      </div>
+    </form>
+  </div>
+</div></section>
+
+</div></section>
+
+<footer>
+  © 2026 Teguh Maulana Erizon — SMP IT ABI Center |
+  <a href="mailto:teguhmaulana32@gmail.com">teguhmaulana32@gmail.com</a><br>
+  <i>"Membimbing adalah menanam adab, memanen akhlak."</i>
+</footer>
+
+<script>
+/* =====================================================================
+   KONFIGURASI EMAIL — formSubmit.co
+   ⚠️ CATATAN: Pengiriman PERTAMA akan memicu email aktivasi dari
+   formSubmit ke teguhmaulana32@gmail.com. Klik tombol aktivasi
+   satu kali, setelah itu semua hasil ujian masuk sebagai email baru
+   berformat tabel rapi.
+   ===================================================================== */
+const EMAIL = "teguhmaulana32@gmail.com";
+const SUBJECT = "📩 Hasil Uji Formatif Pertemuan 2 — Buku BK Pesantren (ABI Center)";
+
+/* ---------- BANK SOAL ---------- */
+const PG = [
+ {q:"Teori yang menjelaskan ikatan emosional antara individu dengan lingkungan fisik disebut...", o:["Social Learning Theory","Place Attachment (Proshansky)","Attention Restoration Theory","Hierarchy of Needs"], a:1},
+ {q:"Menurut Kaplan & Kaplan (1989), lingkungan yang familiar dan terprediksi membantu otak karena...", o:["Meningkatkan adrenalin","Mengurangi directed attention fatigue","Menambah beban kognitif","Membuat santri bosan"], a:1},
+ {q:"Zona asrama yang hanya boleh dimasuki oleh penghuni kamar tersebut disebut zona...", o:["Publik","Semi-publik","Semi-privat","Privat"], a:2},
+ {q:"QS. Al-Ankabut: 20 memerintahkan manusia untuk...", o:["Tidur yang cukup","Berjalan di muka bumi lalu memperhatikan ciptaan Allah","Menjauhi lingkungan baru","Hanya belajar di dalam kelas"], a:1},
+ {q:"Hadits 'Setiap kamu adalah pemimpin dan akan dimintai pertanggungjawaban' (HR. Bukhari) dalam konteks fasilitas pesantren bermakna...", o:["Santri harus menjadi ketua kelas","Santri bertanggung jawab atas kamar dan barangnya","Santri boleh menggunakan fasilitas sesuka hati","Hanya pengasuh yang bertanggung jawab"], a:1},
+ {q:"Kegiatan 'Pesantren Treasure Hunt' pada pertemuan 2 bertujuan terutama untuk...", o:["Menguji kecepatan lari santri","Membangun familiaritas dengan fasilitas melalui pengalaman aktif","Menghukum santri yang tersesat","Mencari barang hilang"], a:1},
+ {q:"Fasilitas pesantren yang TIDAK umumnya ada di sekolah umum adalah...", o:["Perpustakaan","Lapangan olahraga","Asrama 24 jam dengan musyrif","Kantin"], a:2},
+ {q:"Menurut teori Bandura (1977), santri baru paling efektif belajar adab fasilitas melalui...", o:["Membaca buku panduan","Mengamati dan meniru senior (peer modeling)","Dihukum saat salah","Diceramahi satu arah"], a:1},
+ {q:"'Peta Pribadi Pesantrenku' yang dibuat santri berfungsi sebagai...", o:["Dekorasi kamar","Alat refleksi & alat bantu guru BK memahami preferensi santri","Syarat administrasi","Tanda kehadiran"], a:1},
+ {q:"Kesalahan umum dalam orientasi lingkungan pesantren yang harus dihindari guru BK adalah...", o:["Melibatkan petugas fasilitas","Menjelaskan alasan di balik aturan","Hanya tur satu arah tanpa interaksi santri","Simulasi darurat"], a:2}
+];
+const ES = [
+ "Jelaskan teori Place Attachment (Proshansky) dan Attention Restoration Theory (Kaplan & Kaplan), lalu kaitkan dengan pentingnya orientasi lingkungan bagi santri baru!",
+ "Bandingkan fasilitas pesantren dengan sekolah umum! Mengapa santri pesantren membutuhkan orientasi lingkungan yang lebih komprehensif?",
+ "Rancang kegiatan 'Pesantren Treasure Hunt' untuk 5 fasilitas berbeda (masjid, perpustakaan, UKS, dapur, koperasi) lengkap dengan misi, adab, dan kriteria penilaian!",
+ "Analisis studi kasus 'Kamar Mandi yang Selalu Kebanjiran' menggunakan teori Pembelajaran Sosial Bandura! Bagaimana peran peer modeling dalam menyelesaikan masalah?",
+ "Jelaskan hubungan antara dalil QS. Al-Baqarah: 164, QS. Al-Ankabut: 20, dan hadits kepemimpinan (HR. Bukhari) dengan tanggung jawab santri terhadap fasilitas pesantren!"
+];
+
+/* ---------- RENDER SOAL ---------- */
+const pgArea=document.getElementById('pgArea'), esArea=document.getElementById('esArea');
+PG.forEach((p,i)=>{
+  let h=`<div class="q" id="q${i}"><div class="qt">${i+1}. ${p.q}</div>`;
+  p.o.forEach((op,j)=>{h+=`<label class="opt"><input type="radio" name="pg${i}" value="${j}"> ${String.fromCharCode(97+j)}. ${op}</label>`});
+  h+=`<div class="fb" id="fb${i}"></div></div>`; pgArea.innerHTML+=h;
+});
+ES.forEach((q,i)=>{esArea.innerHTML+=`<div class="q"><div class="qt">${i+1}. ${q}</div><textarea class="t" id="es${i}" placeholder="Tuliskan jawaban Anda (min. 10 karakter)..."></textarea></div>`});
+document.getElementById('tanggal').valueAsDate=new Date();
+
+/* ---------- VALIDASI ---------- */
+function validate(show){
+  let miss=[];
+  if(!nama.value.trim())miss.push("Nama"); if(!nis.value.trim())miss.push("NIS"); if(!kelas.value.trim())miss.push("Kelas");
+  let pgUn=0; PG.forEach((_,i)=>{if(!document.querySelector(`input[name="pg${i}"]:checked`))pgUn++;});
+  if(pgUn)miss.push(`${pgUn} soal PG belum dijawab`);
+  let esUn=0; ES.forEach((_,i)=>{if(document.getElementById('es'+i).value.trim().length<10)esUn++;});
+  if(esUn)miss.push(`${esUn} essay belum diisi lengkap`);
+  if(miss.length&&show)alert("⚠️ Mohon lengkapi:\n• "+miss.join("\n• "));
+  return miss.length===0;
+}
+
+/* ---------- SKOR ---------- */
+let skorPG=null;
+function score(){
+  let c=0;
+  PG.forEach((p,i)=>{
+    const sel=document.querySelector(`input[name="pg${i}"]:checked`);
+    const box=document.getElementById('q'+i);
+    box.classList.add('done');
+    box.querySelectorAll('.opt').forEach((lb,j)=>{
+      lb.classList.remove('correct','wrong');
+      if(j===p.a)lb.classList.add('correct');
+      if(sel&&+sel.value===j&&j!==p.a)lb.classList.add('wrong');
+    });
+    const fb=document.getElementById('fb'+i);
+    if(sel&&+sel.value===p.a){c++;fb.textContent="✅ Benar (+10)";fb.style.color="var(--green)";}
+    else{fb.textContent="❌ Kurang tepat — jawaban: "+String.fromCharCode(97+p.a)+". "+p.o[p.a];fb.style.color="var(--red)";}
+  });
+  skorPG=c*10;
+  document.getElementById('result').style.display='block';
+  document.getElementById('scoreNum').textContent=skorPG;
+  document.getElementById('scoreDetail').textContent=`Bagian A (PG): ${skorPG}/100 | Bagian B (Essay): dinilai Guru BK | Benar ${c} dari 10 soal`;
+  document.getElementById('circle').style.background=`conic-gradient(var(--gold) ${skorPG*3.6}deg, #e5ded2 0)`;
+  document.getElementById('result').scrollIntoView({behavior:'smooth',block:'center'});
+}
+
+/* ---------- DATA ---------- */
+function collect(){
+  const d={_subject:SUBJECT,_template:"table",_captcha:"false",
+    "Nama":nama.value,"NIS":nis.value,"Kelas":kelas.value,"Asrama/Kamar":asrama.value,
+    "Wali/Musyrif":wali.value,"Tanggal":tanggal.value,"Semester":semester.value,"Guru BK":gurubk.value,
+    "Skor PG (dari 100)":skorPG??""};
+  PG.forEach((p,i)=>{const s=document.querySelector(`input[name="pg${i}"]:checked`);
+    d[`PG-${i+1}`]=s?`${p.o[s.value]} ${+s.value===p.a?'✔':'✘ (jwb: '+p.o[p.a]+')'}`:'(kosong)';});
+  ES.forEach((q,i)=>{d[`Essay-${i+1}`]=document.getElementById('es'+i).value;});
+  return d;
+}
+
+/* ---------- KIRIM EMAIL (formSubmit.co AJAX) ---------- */
+function sendEmail(force){
+  if(skorPG===null){score();}
+  if(!validate(true))return;
+  const st=document.getElementById('status');
+  st.className='status'; st.style.display='none';
+  const fd=new FormData();
+  Object.entries(collect()).forEach(([k,v])=>fd.append(k,v));
+  st.className='status'; st.textContent='⏳ Mengirim ke email guru BK...'; st.style.display='block';
+  fetch(`https://formsubmit.co/ajax/${EMAIL}`,{method:'POST',body:fd})
+   .then(r=>r.json()).then(()=>{
+     st.className='status ok'; st.textContent='✅ Jawaban terkirim sebagai email baru ke '+EMAIL;
+   }).catch(()=>{
+     st.className='status err'; st.textContent='❌ Gagal mengirim. Pastikan koneksi internet / aktivasi formSubmit sudah dilakukan.';
+   });
+}
+function submitAll(){ if(!validate(true))return; score(); sendEmail(); }
+
+/* ---------- UNDUH PDF (jendela cetak → Save as PDF) ---------- */
+function downloadPDF(){
+  if(!validate(true))return; if(skorPG===null)score();
+  const d=collect();
+  let rows=''; Object.entries(d).forEach(([k,v])=>{if(!k.startsWith('_'))rows+=`<tr><td><b>${k}</b></td><td>${String(v).replace(/\n/g,'<br>')||'-'}</td></tr>`;});
+  const w=window.open('','_blank');
+  w.document.write(`<html><head><title>Uji Formatif 2 - ${d['Nama']}</title><style>
+    body{font-family:Arial;padding:30px;color:#222}h1{color:#0b6e4f}table{width:100%;border-collapse:collapse;font-size:13px}
+    td,th{border:1px solid #999;padding:8px}th{background:#06342a;color:#e0a82e}</style></head><body>
+    <h1>Uji Formatif 2 — Buku Bimbingan &amp; Konseling</h1><p>SMP IT ABI Center • Pertemuan 2: Menjelajah Lingkungan Baru</p>
+    <table><tr><th colspan="2">Hasil Ujian</th></tr>${rows}</table>
+    <p style="margin-top:20px;font-size:12px">Dokumen ini dihasilkan otomatis dari e-book. Gunakan "Print → Save as PDF".</p>
+    </body></html>`);
+  w.document.close(); w.focus(); setTimeout(()=>w.print(),400);
+}
+
+/* ---------- UNDUH SKOR (TXT) ---------- */
+function downloadScore(){
+  if(skorPG===null){if(!validate(true))return; score();}
+  const d=collect();
+  const txt=`HASIL UJI FORMATIF 2 — Buku BK Pesantren\n${'='.repeat(40)}\nNama: ${d['Nama']} | NIS: ${d['NIS']} | Kelas: ${d['Kelas']}\nSkor PG: ${skorPG}/100\nEssay: dinilai Guru BK\nTanggal: ${d['Tanggal']}`;
+  const a=document.createElement('a');
+  a.href=URL.createObjectURL(new Blob([txt],{type:'text/plain'}));
+  a.download=`Skor_Uji2_${d['Nama'].replace(/\s+/g,'_')}.txt`; a.click();
+}
+
+/* ---------- RESET ---------- */
+function resetAll(){
+  if(!confirm('Mulai ulang ujian? Semua jawaban akan terhapus.'))return;
+  document.getElementById('quizForm').reset();
+  document.querySelectorAll('.q').forEach(b=>b.classList.remove('done'));
+  document.querySelectorAll('.opt').forEach(o=>o.classList.remove('correct','wrong'));
+  document.getElementById('result').style.display='none'; skorPG=null;
+  document.getElementById('tanggal').valueAsDate=new Date();
+  window.scrollTo({top:document.getElementById('uji').offsetTop-70,behavior:'smooth'});
+}
+</script>
+</body>
+</html>

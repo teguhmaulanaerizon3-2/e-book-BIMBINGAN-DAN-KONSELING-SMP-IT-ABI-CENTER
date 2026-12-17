@@ -1,0 +1,577 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Pertemuan 7 — Problem Solving Santri: Menyelesaikan Masalah &amp; Mengambil Keputusan | Buku BK</title>
+<style>
+  :root{
+    --green:#0b6e4f; --dark:#06342a; --gold:#e0a82e; --cream:#faf6ef;
+    --ink:#22302c; --muted:#5c6f68; --line:#e5ded2; --red:#b3402f;
+  }
+  *{margin:0;padding:0;box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{font-family:'Segoe UI',system-ui,-apple-system,sans-serif;color:var(--ink);background:var(--cream);line-height:1.75}
+  a{color:var(--green);text-decoration:none}
+  .wrap{max-width:1000px;margin:0 auto;padding:0 22px}
+
+  header{position:sticky;top:0;z-index:50;background:var(--dark);box-shadow:0 2px 14px rgba(0,0,0,.25)}
+  .nav{display:flex;justify-content:space-between;align-items:center;padding:12px 22px;max-width:1000px;margin:0 auto;flex-wrap:wrap;gap:8px}
+  .brand{color:#fff;font-weight:700}
+  .brand span{color:var(--gold)}
+  nav ul{display:flex;gap:16px;list-style:none;flex-wrap:wrap}
+  nav a{color:#dfe9e4;font-size:.9rem}
+  nav a:hover{color:var(--gold)}
+
+  .hero{background:linear-gradient(135deg,var(--dark),var(--green));color:#fff;padding:56px 0 64px;text-align:center}
+  .hero .badge{display:inline-block;background:var(--gold);color:#2b2100;font-weight:700;padding:6px 18px;border-radius:999px;letter-spacing:1.5px;font-size:.8rem;text-transform:uppercase;margin-bottom:16px}
+  .hero h1{font-size:2.1rem;line-height:1.25;margin-bottom:10px}
+  .hero p{max-width:720px;margin:0 auto 24px;color:#cfe3d8}
+  .btn{display:inline-block;padding:12px 24px;border-radius:10px;font-weight:600;margin:6px;transition:.25s;cursor:pointer;border:none;font-size:.95rem}
+  .btn-gold{background:var(--gold);color:#2b2100}
+  .btn-gold:hover{transform:translateY(-3px);box-shadow:0 8px 20px rgba(224,168,46,.4)}
+  .btn-ghost{border:2px solid rgba(255,255,255,.55);color:#fff;background:transparent}
+  .btn-ghost:hover{background:rgba(255,255,255,.12)}
+  .btn-green{background:var(--green);color:#fff}
+  .btn-green:hover{transform:translateY(-3px);box-shadow:0 8px 20px rgba(11,110,79,.35)}
+  .btn-outline{border:2px solid var(--green);color:var(--green);background:#fff}
+  .btn-outline:hover{background:var(--green);color:#fff}
+  .btn-dark{background:var(--dark);color:#fff}
+  .btn-dark:hover{transform:translateY(-3px)}
+  .btn-red{background:var(--red);color:#fff}
+  .btn-red:hover{transform:translateY(-3px)}
+
+  section.content{padding:48px 0}
+  h2.sec{color:var(--dark);font-size:1.6rem;border-left:6px solid var(--gold);padding-left:14px;margin-bottom:18px}
+  h3{color:var(--green);font-size:1.25rem;margin:28px 0 12px}
+  h4{color:var(--dark);margin:18px 0 8px}
+  p{margin-bottom:14px}
+  ul.plain{margin:0 0 14px 22px}
+  ul.plain li{margin-bottom:6px}
+
+  table{width:100%;border-collapse:collapse;margin:18px 0;background:#fff;font-size:.92rem}
+  th{background:var(--dark);color:var(--gold);padding:11px 14px;text-align:left}
+  td{padding:11px 14px;border-bottom:1px solid var(--line);vertical-align:top}
+  tr:nth-child(even) td{background:#f6f1e7}
+  .table-scroll{overflow-x:auto}
+
+  .box{border-radius:14px;padding:22px;margin:22px 0}
+  .box h4{margin-top:0}
+  .key{background:#eaf4ee;border:1px solid var(--green)}
+  .case{background:#fff8e8;border:1px solid var(--gold)}
+  .reflect{background:#f0e9f7;border:1px solid #7b5ea7}
+  .tips{background:#e8f1f5;border:1px solid #4a89a8}
+  .warn{background:#fdecea;border:1px solid var(--red)}
+  .dalil{background:#06342a;color:#fff;border-left:6px solid var(--gold)}
+  .dalil .ar{font-size:1.45rem;text-align:right;font-family:'Traditional Arabic','Amiri',serif;line-height:2;margin:10px 0;color:var(--gold)}
+  .dalil .tr{font-style:italic;color:#cfe3d8}
+  .dalil .src{font-size:.85rem;color:var(--gold);margin-top:8px}
+
+  .video{background:#fff;border:2px dashed var(--line);border-radius:14px;padding:26px;text-align:center;margin:24px 0}
+  .video .ph{background:var(--dark);color:#fff;border-radius:10px;padding:44px 20px;margin-bottom:12px;font-size:1.05rem}
+  .video .ph span{font-size:2.2rem;display:block;margin-bottom:8px}
+
+  .pager{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;margin:34px 0}
+
+  #uji{background:#f1ead9}
+  .quiz-card{background:#fff;border-radius:18px;box-shadow:0 10px 30px rgba(6,52,42,.12);padding:30px;margin-top:26px}
+  .quiz-head{background:var(--dark);color:#fff;border-radius:14px 14px 0 0;padding:20px 26px;margin:-30px -30px 22px}
+  .quiz-head h2{color:var(--gold);font-size:1.4rem}
+  .quiz-head p{margin:4px 0 0;font-size:.9rem;color:#cfe3d8}
+  .warnline{background:#fdecea;border:1px solid var(--red);color:var(--red);padding:10px 16px;border-radius:10px;font-size:.9rem;margin:14px 0}
+  fieldset{border:1px solid var(--line);border-radius:12px;padding:18px;margin:18px 0}
+  legend{font-weight:700;color:var(--dark);padding:0 10px}
+  .grid2{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+  label.f{display:block;font-weight:600;font-size:.88rem;margin-bottom:4px;color:var(--dark)}
+  input.t,select.t,textarea.t{width:100%;padding:10px 12px;border:1px solid var(--line);border-radius:8px;font:inherit;background:#fdfbf7}
+  input.t:focus,select.t:focus,textarea.t:focus{outline:2px solid var(--green);border-color:transparent}
+  textarea.t{min-height:90px;resize:vertical}
+  .q{border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:14px 0;background:#fdfbf7}
+  .q .qt{font-weight:600;margin-bottom:10px}
+  .q .opt{display:block;padding:8px 12px;border-radius:8px;cursor:pointer;transition:.15s}
+  .q .opt:hover{background:#eaf4ee}
+  .q .opt input{margin-right:8px;accent-color:var(--green)}
+  .q .opt.correct{background:#e2f3e8;border:1px solid var(--green)}
+  .q .opt.wrong{background:#fdecea;border:1px solid var(--red)}
+  .q .fb{display:none;margin-top:8px;font-size:.85rem;font-weight:600}
+  .q.done .fb{display:block}
+  .q.done .opt{pointer-events:none;opacity:.92}
+
+  .result{display:none;text-align:center;margin-top:26px}
+  .score-circle{width:150px;height:150px;border-radius:50%;margin:0 auto 12px;display:flex;flex-direction:column;justify-content:center;align-items:center;background:conic-gradient(#ddd 0);font-size:2.2rem;font-weight:800;color:var(--dark)}
+  .score-circle small{font-size:.72rem;font-weight:600;color:var(--muted)}
+  .result .detail{font-weight:600;color:var(--muted)}
+  .status{margin:14px auto;max-width:560px;padding:12px 16px;border-radius:10px;font-weight:600;display:none}
+  .status.ok{display:block;background:#e2f3e8;color:var(--green);border:1px solid var(--green)}
+  .status.err{display:block;background:#fdecea;color:var(--red);border:1px solid var(--red)}
+  .actions{display:flex;flex-wrap:wrap;justify-content:center;gap:8px;margin-top:18px}
+
+  footer{background:var(--dark);color:#cfe3d8;text-align:center;padding:28px 22px;font-size:.9rem}
+  footer a{color:var(--gold)}
+  @media(max-width:700px){.grid2{grid-template-columns:1fr}.hero h1{font-size:1.5rem}}
+  @media print{header,.hero,.pager,#cta-print,.actions{display:none!important}}
+</style>
+</head>
+<body id="top">
+
+<header>
+  <div class="nav">
+    <div class="brand">📘 Buku BK <span>ABI Center</span></div>
+    <nav><ul>
+      <li><a href="index.html">Beranda</a></li>
+      <li><a href="index.html#about">Tentang</a></li>
+      <li><a href="index.html#toc">Daftar Bab</a></li>
+      <li><a href="index.html#author">Penulis</a></li>
+      <li><a href="mailto:teguhmaulana32@gmail.com">Penulis</a></li>
+    </ul></nav>
+  </div>
+</header>
+
+<div class="hero">
+  <div class="wrap">
+    <span class="badge">Bab 3 • Pertemuan 7</span>
+    <h1>Problem Solving Santri:<br>Menyelesaikan Masalah &amp; Mengambil Keputusan</h1>
+    <p>Topik: <b>Menjadi Santri yang Mandiri.</b> Mempelajari langkah sistematis menyelesaikan masalah (model IDEAL &amp; DECIDE), menghindari <i>cognitive distortion</i>, mengambil keputusan bijak dengan musyawarah, dan membangun <i>resiliensi</i> menghadapi tantangan hidup di pesantren.</p>
+    <a class="btn btn-outline" style="border-color:#fff;color:#fff" href="index.html">← Kembali ke Daftar Bab</a>
+    <a class="btn btn-gold" href="#sub1">📖 Mulai Membaca</a>
+    <a class="btn btn-ghost" href="8.html">Pertemuan 8 (Refleksi UTS) →</a>
+  </div>
+</div>
+
+<section class="content"><div class="wrap">
+
+<h2 class="sec">Pendahuluan</h2>
+<p>Seorang santri yang mandiri bukan hanya santri yang bisa mengurus dirinya sendiri, tetapi santri yang <b>mampu menghadapi dan menyelesaikan masalah</b> dengan bijak. Di pesantren, masalah datang dari berbagai arah: konflik dengan teman sekamar, kesulitan memahami pelajaran, godaan melanggar aturan, kerinduan pada rumah, hingga kebingungan memilih jalan hidup. Bagaimana santri merespons masalah-masalah ini akan menentukan apakah ia tumbuh menjadi pribadi yang <i>resilien</i> atau justru <i>rapuh</i>.</p>
+<p>Pertemuan ketujuh ini menutup Bab 3 tentang kemandirian santri. Setelah santri mengenal diri (Pertemuan 5) dan menguasai life skill dasar (Pertemuan 6), kini ia perlu belajar <b>menerapkan keterampilan itu untuk menyelesaikan masalah nyata</b>. Problem solving bukan bakat bawaan — ia adalah <b>keterampilan yang bisa dipelajari</b>, dilatih, dan disempurnakan.</p>
+<p>Dalam kerangka <b>ASCA</b>, pertemuan ini berada pada domain <i>Social-Emotional</i> dan <i>Akademik</i> dengan kompetensi <b>M1.4: menggunakan keterampilan pemecahan masalah</b> dan <b>M2.3: mengambil keputusan yang bertanggung jawab</b> — khususnya perilaku <b>M1.4.B1: mengidentifikasi masalah secara objektif</b>, <b>M1.4.B2: menghasilkan alternatif solusi</b>, dan <b>M2.3.B1: mempertimbangkan konsekuensi sebelum bertindak</b>.</p>
+
+<div class="video">
+  <div class="ph"><span>▶️</span>Video: Mengapa Problem Solving adalah Keterampilan Hidup Paling Penting?</div>
+  <p>Simak penjelasan tentang bagaimana kemampuan menyelesaikan masalah menentukan kualitas hidup santri di pesantren dan di masa depan.<br><small><i>Sumber: Youtube / Kanal BK SMP IT ABI Center — (ganti dengan embed video Anda)</i></small></p>
+</div>
+
+<div class="box key">
+  <h4>🔑 Konsep Kunci</h4>
+  <p><b>Problem Solving (Pemecahan Masalah):</b> proses kognitif dan behavioral untuk mengidentifikasi, menganalisis, dan menyelesaikan masalah secara efektif (D'Zurilla &amp; Goldfried, 1971).</p>
+  <p><b>Decision Making (Pengambilan Keputusan):</b> proses memilih alternatif terbaik dari beberapa pilihan berdasarkan pertimbangan rasional dan nilai (Janis &amp; Mann, 1977).</p>
+  <p><b>Model IDEAL:</b> langkah sistematis pemecahan masalah — <i>Identify, Define, Explore, Act, Look back</i> (Bransford &amp; Stein, 1984).</p>
+  <p><b>Model DECIDE:</b> langkah pengambilan keputusan — <i>Define, Explore, Consider, Identify, Decide, Evaluate</i> (Hudson, 1980).</p>
+  <p><b>Cognitive Distortion:</b> pola pikir tidak realistis yang memperburuk masalah (Beck, 1979) — seperti <i>all-or-nothing thinking</i>, <i>catastrophizing</i>, <i>mind reading</i>.</p>
+  <p><b>Resiliensi:</b> kemampuan bangkit dari kesulitan, beradaptasi, dan tumbuh melalui tantangan (Masten, 2001).</p>
+  <p><b>Syura (Musyawarah):</b> prinsip Islam dalam pengambilan keputusan kolektif yang bijak (QS. Asy-Syura: 38).</p>
+</div>
+
+<div class="box case">
+  <h4>📖 Studi Kasus 1: "Konflik Kamar yang Tidak Kunjung Selesai"</h4>
+  <p>Di kamar 7 asrama putra, terjadi ketegangan antara Raka dan Dimas. Raka merasa Dimas sering menggunakan barangnya tanpa izin. Dimas merasa Raka "pelit" dan "tidak ikhlas berbagi". Konflik ini sudah berlangsung 2 minggu: mereka tidak saling sapa, suasana kamar jadi canggung, dan teman sekamar lain merasa tidak nyaman. Musyrif sudah menasihati keduanya, tapi masalah tidak selesai — hanya "dipendam".</p>
+  <p><b>Penyelesaian:</b> Guru BK memfasilitasi sesi <b>problem solving terstruktur</b> menggunakan model IDEAL. Raka dan Dimas diajak: (1) mengidentifikasi masalah secara spesifik (bukan "kamu pelit", tapi "saya tidak nyaman ketika sapu saya dipakai tanpa izin"), (2) mengeksplorasi perasaan masing-masing, (3) menghasilkan 3 alternatif solusi, (4) memilih solusi terbaik (kesepakatan "tanya dulu sebelum pakai"), dan (5) mengevaluasi setelah 1 minggu. Konflik selesai, dan keduanya belajar keterampilan yang bisa dipakai seumur hidup.</p>
+  <p><b>Pembelajaran:</b> Masalah tidak selesai dengan "nasihat satu arah" atau "dipendam". Ia perlu <b>proses terstruktur</b> yang melibatkan kedua pihak secara adil.</p>
+</div>
+
+<div class="box case">
+  <h4>📖 Studi Kasus 2: "Santri yang Bingung Pilih Ekstrakurikuler"</h4>
+  <p>Salsabila, santri kelas VIII, ingin ikut 4 ekstrakurikuler sekaligus: tahfidz, jurnalistik, pramuka, dan basket. Ia takut "ketinggalan" jika tidak ikut semuanya. Namun, jadwalnya bentrok, dan ia sudah merasa kelelahan. Ia bingung harus memilih mana, dan takut mengecewakan pelatih atau pembina jika mengundurkan diri.</p>
+  <p><b>Penyelesaian:</b> Guru BK mengajarkannya <b>model DECIDE</b>: (1) Define: "Saya butuh memilih 2 ekskul yang paling sesuai"; (2) Explore: daftar semua opsi dan konsekuensinya; (3) Consider: nilai pribadi (ingin hafal Qur'an 3 juz, suka menulis); (4) Identify: pilih tahfidz + jurnalistik; (5) Decide: komitmen 1 tahun; (6) Evaluate: cek setelah 3 bulan. Salsabila lega: ia punya alasan jelas untuk memilih, bukan sekadar ikut-ikutan.</p>
+  <p><b>Pembelajaran:</b> Keputusan yang baik bukan yang "sempurna", melainkan yang <b>dipikirkan matang dan sesuai nilai diri</b>.</p>
+</div>
+
+<div class="box reflect">
+  <h4>💭 Refleksi untuk Guru BK &amp; Pengasuh Pesantren Indonesia</h4>
+  <p>Di Indonesia, budaya <i>"asal bapak senang"</i> dan <i>"asal tidak masalah"</i> sering menghambat problem solving yang sehat. Santri diajarkan "tutup mata, tutup telinga" terhadap masalah, atau "serahkan pada senior/guru". Padahal, Islam mengajarkan <b>musyawarah</b> dan <b>ijtihad</b> — berpikir kritis dan mencari solusi terbaik. Guru BK perlu mengubah budaya ini: <b>masalah bukan aib, melainkan peluang belajar</b>. Santri yang terbiasa menyelesaikan masalah akan tumbuh menjadi pemimpin yang bijak, bukan pengikut yang pasif.</p>
+</div>
+
+<h3 id="sub1">1.1 Landasan Teoretis: Mengapa Problem Solving Itu Penting?</h3>
+<p>Empat pilar teoretis menjelaskan mekanisme problem solving dan pengambilan keputusan yang efektif.</p>
+
+<h4>1.1.1 Model Problem Solving — D'Zurilla &amp; Goldfried (1971)</h4>
+<p>D'Zurilla &amp; Goldfried merumuskan bahwa problem solving efektif melewati 4 tahap: (1) <b>Problem Orientation</b> — sikap positif terhadap masalah ("Ini bisa diatasi"), (2) <b>Problem Definition</b> — merumuskan masalah secara spesifik dan objektif, (3) <b>Generation of Alternatives</b> — menghasilkan banyak alternatif solusi tanpa menghakimi, dan (4) <b>Decision Making &amp; Implementation</b> — memilih solusi terbaik dan melaksanakannya. Santri yang terlatih dalam model ini akan menghadapi masalah dengan <b>tenang dan sistematis</b>, bukan panik atau menghindar.</p>
+
+<h4>1.1.2 Model IDEAL — Bransford &amp; Stein (1984)</h4>
+<p>Bransford &amp; Stein menyederhanakan problem solving menjadi 5 langkah mudah diingat: <b>I</b>dentify (kenali masalah), <b>D</b>efine (rumuskan dengan jelas), <b>E</b>xplore (cari alternatif), <b>A</b>ct (laksanakan solusi terbaik), <b>L</b>ook back (evaluasi hasil). Model ini sangat cocok untuk santri SMP karena mudah diingat dan diterapkan dalam kehidupan sehari-hari.</p>
+
+<h4>1.1.3 Model DECIDE — Hudson (1980)</h4>
+<p>Untuk pengambilan keputusan yang lebih kompleks, Hudson merumuskan 6 langkah: <b>D</b>efine (tentukan keputusan yang harus dibuat), <b>E</b>xplore (kumpulkan informasi &amp; alternatif), <b>C</b>onsider (pertimbangkan konsekuensi setiap alternatif), <b>I</b>dentify (pilih alternatif terbaik sesuai nilai), <b>D</b>ecide (ambil keputusan &amp; komitmen), <b>E</b>valuate (evaluasi hasil setelah waktu tertentu). Model ini mengajarkan santri bahwa keputusan baik = keputusan yang <b>dipikirkan, bukan impulsif</b>.</p>
+
+<h4>1.1.4 Cognitive Behavioral Theory — Beck (1979)</h4>
+<p>Aaron Beck menjelaskan bahwa <b>cara kita memikirkan masalah</b> menentukan <b>cara kita merespons masalah</b>. <i>Cognitive distortion</i> (pola pikir tidak realistis) memperburuk masalah. Contoh distorsi yang sering dialami santri:</p>
+<div class="table-scroll"><table>
+<tr><th>Cognitive Distortion</th><th>Contoh Pikiran Santri</th><th>Pikiran yang Lebih Realistis</th></tr>
+<tr><td><b>All-or-Nothing</b> (Hitam-Putih)</td><td>"Kalau nilai saya tidak 100, saya gagal total"</td><td>"Nilai 80 tetap bagus, saya bisa belajar dari kesalahan"</td></tr>
+<tr><td><b>Catastrophizing</b> (Membesar-besarkan)</td><td>"Kalau saya tidak hafal hari ini, saya tidak akan pernah lulus tahfidz"</td><td>"Hari ini sulit, tapi saya bisa coba lagi besok"</td></tr>
+<tr><td><b>Mind Reading</b> (Membaca Pikiran)</td><td>"Teman-teman pasti membenci saya"</td><td>"Saya tidak tahu apa yang mereka pikirkan, saya bisa tanya langsung"</td></tr>
+<tr><td><b>Should Statements</b> (Harusnya)</td><td>"Saya seharusnya tidak pernah sedih"</td><td>"Wajar merasa sedih, yang penting saya tahu cara mengelolanya"</td></tr>
+<tr><td><b>Personalization</b> (Menyalahkan Diri)</td><td>"Konflik kamar pasti karena saya"</td><td>"Konflik melibatkan banyak pihak, saya hanya bertanggung jawab atas bagian saya"</td></tr>
+</table></div>
+<p>Tugas guru BK: membantu santri <b>mengenali</b> distorsi ini dan <b>menggantinya</b> dengan pikiran yang lebih realistis dan seimbang.</p>
+
+<div class="box dalil">
+  <h4>🕌 Landasan Al-Qur'an &amp; Hadits</h4>
+  <p><b>1. Musyawarah dalam Pengambilan Keputusan — QS. Ali 'Imran: 159</b></p>
+  <div class="ar">وَشَاوِرْهُمْ فِي الْأَمْرِ ۖ فَإِذَا عَزَمْتَ فَتَوَكَّلْ عَلَى اللَّهِ</div>
+  <p class="tr">"Dan bermusyawarahlah dengan mereka dalam urusan itu. Kemudian apabila kamu telah membulatkan tekad, bertawakkallah kepada Allah."</p>
+  <p class="src">📌 Ayat ini adalah "model induk" pengambilan keputusan Islami: <b>mikir (musyawarah) → putuskan → tawakkal</b>. Bukan impulsif, bukan pasrah tanpa usaha.</p>
+  <p style="margin-top:14px"><b>2. Ciri Orang Beriman: Musyawarah — QS. Asy-Syura: 38</b></p>
+  <div class="ar">وَأَمْرُهُمْ شُورَىٰ بَيْنَهُمْ</div>
+  <p class="tr">"Dan urusan mereka (diputuskan) dengan musyawarah antara mereka."</p>
+  <p class="src">📌 Musyawarah bukan sekadar tradisi, melainkan <b>ciri orang beriman</b>. Santri yang menyelesaikan masalah dengan musyawarah = mengamalkan sunnah.</p>
+  <p style="margin-top:14px"><b>3. Boleh Jadi Kamu Tidak Menyukai Sesuatu, Padahal Itu Baik — QS. Al-Baqarah: 216</b></p>
+  <div class="ar">وَعَسَىٰ أَن تَكْرَهُوا شَيْئًا وَهُوَ خَيْرٌ لَّكُمْ ۖ وَعَسَىٰ أَن تُحِبُّوا شَيْئًا وَهُوَ شَرٌّ لَّكُمْ</div>
+  <p class="tr">"Boleh jadi kamu membenci sesuatu, padahal ia amat baik bagimu, dan boleh jadi kamu menyukai sesuatu, padahal ia amat buruk bagimu."</p>
+  <p class="src">📌 Ayat ini mengajarkan <b>perspektif jangka panjang</b> dalam pengambilan keputusan — tidak semua yang "enak" itu baik, tidak semua yang "sulit" itu buruk.</p>
+  <p style="margin-top:14px"><b>4. Tawakkal Setelah Berusaha — Hadits Riwayat Tirmidzi</b></p>
+  <div class="ar">اعْقِلْهَا وَتَوَكَّلْ</div>
+  <p class="tr">"Ikatlah (untamu), kemudian bertawakkallah."</p>
+  <p class="src">📌 Hadits ini merangkum整个问题 solving Islami: <b>usaha maksimal (problem solving) + tawakkal (serahkan hasil pada Allah)</b>. Bukan salah satu, tapi keduanya.</p>
+  <p style="margin-top:14px"><b>5. Kesulitan dan Kemudahan — QS. Al-Insyirah: 5–6</b></p>
+  <div class="ar">فَإِنَّ مَعَ الْعُسْرِ يُسْرًا ۝ إِنَّ مَعَ الْعُسْرِ يُسْرًا</div>
+  <p class="tr">"Karena sesungguhnya sesudah kesulitan itu ada kemudahan."</p>
+  <p class="src">📌 Ayat ini membangun <b>problem orientation positif</b> (D'Zurilla): masalah pasti ada solusinya, kemudahan pasti datang.</p>
+  <p style="margin-top:14px"><b>6. Kaidah Fiqih: Keyakinan Tidak Hilang karena Keraguan</b></p>
+  <div class="ar">الْيَقِينُ لَا يُزَالُ بِالشَّكِّ</div>
+  <p class="tr">"Keyakinan tidak bisa dihilangkan oleh keraguan."</p>
+  <p class="src">📌 Kaidah ini mengajarkan santri untuk <b>tidak overthinking</b> — jika sudah memutuskan dengan yakin, jangan ragu-ragu lagi.</p>
+  <p style="margin-top:14px"><b>7. Setiap Masalah Ada Solusinya — Hadits Riwayat Ahmad</b></p>
+  <div class="ar">لَا يُنَزِّلُ اللَّهُ دَاءً إِلَّا أَنْزَلَ لَهُ شِفَاءً</div>
+  <p class="tr">"Allah tidak menurunkan penyakit kecuali menurunkan pula obatnya."</p>
+  <p class="src">📌 Prinsip universal: <b>setiap masalah ada solusinya</b>. Tugas kita: mencari dengan sabar dan cerdas.</p>
+</div>
+
+<div class="video">
+  <div class="ph"><span>▶️</span>Video: Model IDEAL &amp; DECIDE dalam Kehidupan Santri</div>
+  <p><small><i>Sumber: Youtube / Kanal Pendidikan — (ganti dengan embed video Anda)</i></small></p>
+</div>
+
+<h3>1.2 Komponen Layanan Pertemuan Ketujuh</h3>
+<p>Merujuk struktur ASCA, pertemuan 7 dijabarkan menjadi empat komponen kegiatan yang saling terkait.</p>
+
+<h4>1.2.1 Psikoedukasi: Mengenali Masalah &amp; Menghindari Cognitive Distortion</h4>
+<p>Santri diajak mengenali bahwa <b>masalah adalah bagian normal dari kehidupan</b>, bukan tanda kegagalan. Guru BK memperkenalkan <b>cognitive distortion</b> (Beck) dan mengajak santri mengidentifikasi pola pikir tidak realistis yang sering mereka alami. Santri belajar <b>"thought record"</b> sederhana: (1) situasi, (2) pikiran otomatis, (3) emosi, (4) pikiran alternatif yang lebih realistis.</p>
+
+<h4>1.2.2 Praktik Model IDEAL: Problem Solving Terstruktur</h4>
+<p>Santri bekerja dalam kelompok kecil (4–5 orang) untuk menyelesaikan <b>studi kasus nyata</b> menggunakan model IDEAL. Setiap kelompok mendapat kasus berbeda (konflik kamar, kesulitan belajar, godaan melanggar aturan, dll) dan diminta: (1) <b>Identify</b> — apa masalahnya?, (2) <b>Define</b> — rumuskan dengan spesifik, (3) <b>Explore</b> — brainstorming 5 alternatif solusi, (4) <b>Act</b> — pilih 1 solusi terbaik dan buat rencana pelaksanaan, (5) <b>Look back</b> — bagaimana cara mengevaluasi?</p>
+
+<div class="box case">
+  <h4>📖 Studi Kasus 3: "Santri yang Ingin Pulang karena Dinilai Nakal"</h4>
+  <p>Fahri, santri kelas VII, dihukum karena terlambat shalat berjamaah 3 kali dalam seminggu. Ia merasa "diperlakukan tidak adil" karena teman-temannya juga terlambat tapi tidak dihukum. Ia marah, menulis surat untuk orang tua minta dipulangkan, dan tidak mau ikut kegiatan. Musyrif bingung harus bagaimana.</p>
+  <p><b>Penyelesaian dengan IDEAL:</b> (I) Masalah: Fahri merasa diperlakukan tidak adil. (D) Rumusan: "Saya marah karena saya dihukum, tapi teman yang sama-sama terlambat tidak." (E) Alternatif: (a) protes ke pengasuh, (b) bicara dengan guru BK, (c) terima hukuman dan perbaiki diri, (d) ajak teman yang terlambat untuk jujur bersama. (A) Pilih (b) + (d): Fahri bicara dengan guru BK, lalu mengajak teman-temannya untuk komitmen tepat waktu bersama. (L) Evaluasi 1 minggu: Fahri tidak terlambat lagi, teman-temannya juga lebih disiplin.</p>
+  <p><b>Pembelajaran:</b> Masalah "diperlakukan tidak adil" sering lahir dari <i>mind reading</i> ("teman saya tidak dihukum") — perlu klarifikasi fakta sebelum bereaksi.</p>
+</div>
+
+<h4>1.2.3 Praktik Model DECIDE: Pengambilan Keputusan Bijak</h4>
+<p>Santri diajak menerapkan model DECIDE pada <b>keputusan pribadi</b>: memilih ekskul, memilih teman dekat, memilih cara menghabiskan waktu luang, atau bahkan keputusan kecil seperti "apakah saya akan jujur ketika tidak mengerjakan PR?". Setiap santri mengisi <b>"Lembar DECIDE Pribadi"</b> dan mempresentasikannya di kelompok.</p>
+
+<h4>1.2.4 Role Play &amp; Refleksi: "Apa yang Akan Kamu Lakukan?"</h4>
+<p>Santri bermain peran dalam <b>5 skenario masalah khas pesantren</b>: (1) teman mengajak bolos, (2) melihat teman menyontek, (3) dipaksa ikut geng tertentu, (4) menemukan barang hilang yang diduga dicuri teman, (5) godaan menggunakan HP saat jam belajar. Setiap skenario dimainkan dengan 2 ending: <b>ending impulsif</b> (tanpa problem solving) dan <b>ending bijak</b> (dengan IDEAL/DECIDE). Santri mendiskusikan perbedaan konsekuensi dari kedua ending.</p>
+
+<div class="box case">
+  <h4>📖 Studi Kasus 4: "Keputusan untuk Jujur"</h4>
+  <p>Aisyah tidak mengerjakan PR matematika karena sakit. Saat guru bertanya, ia ragu: jujur dan risiko dimarahi, atau bohong dan bilang "saya lupa"? Ia ingat model DECIDE: (D) keputusan: apakah saya jujur? (E) alternatif: jujur atau bohong. (C) konsekuensi: jujur → dimarahi tapi hati tenang, bohong → tidak dimarahi tapi hati gelisah dan dosa. (I) sesuai nilai: saya ingin jadi santri jujur. (D) decide: jujur. (E) evaluate: guru memaklumi karena ada surat sakit, hati Aisyah tenang.</p>
+  <p><b>Pembelajaran:</b> Keputusan jujur memang sulit di awal, tapi <b>konsekuensi jangka panjangnya selalu lebih baik</b>.</p>
+</div>
+
+<h3>1.3 Tabel Perbandingan</h3>
+<h4>1.3.1 Problem Solving Sehat vs Tidak Sehat</h4>
+<div class="table-scroll"><table>
+<tr><th>Aspek</th><th>✅ Problem Solving Sehat</th><th>⚠️ Problem Solving Tidak Sehat</th></tr>
+<tr><td>Sikap terhadap masalah</td><td>"Ini tantangan yang bisa diatasi"</td><td>"Ini bencana, saya tidak bisa"</td></tr>
+<tr><td>Definisi masalah</td><td>Spesifik, objektif, berdasarkan fakta</td><td>General, subjektif, berdasarkan asumsi</td></tr>
+<tr><td>Alternatif solusi</td><td>Menghasilkan 3–5 alternatif sebelum memilih</td><td>Langsung bertindak tanpa pertimbangan</td></tr>
+<tr><td>Pertimbangan konsekuensi</td><td>Memikirkan jangka pendek &amp; panjang</td><td>Hanya memikirkan "enak sekarang"</td></tr>
+<tr><td>Keterlibatan orang lain</td><td>Musyawarah, minta nasihat, kolaborasi</td><td>Menyimpan sendiri atau bertindak sendiri</td></tr>
+<tr><td>Evaluasi</td><td>Refleksi hasil, belajar dari pengalaman</td><td>Tidak refleksi, mengulangi kesalahan sama</td></tr>
+<tr><td>Emosi</td><td>Tenang, fokus, percaya diri</td><td>Panik, cemas, marah, putus asa</td></tr>
+</table></div>
+
+<h4>1.3.2 Model IDEAL vs DECIDE: Kapan Menggunakan yang Mana?</h4>
+<div class="table-scroll"><table>
+<tr><th>Aspek</th><th>🔧 Model IDEAL</th><th>🧭 Model DECIDE</th></tr>
+<tr><td>Fokus</td><td>Menyelesaikan masalah yang SUDAH terjadi</td><td>Mengambil keputusan untuk masa DEPAN</td></tr>
+<tr><td>Contoh</td><td>Konflik kamar, nilai jelek, barang hilang</td><td>Pilih ekskul, pilih teman dekat, pilih jurusan</td></tr>
+<tr><td>Langkah</td><td>Identify → Define → Explore → Act → Look back</td><td>Define → Explore → Consider → Identify → Decide → Evaluate</td></tr>
+<tr><td>Kompleksitas</td><td>Sederhana, untuk masalah sehari-hari</td><td>Lebih kompleks, untuk keputusan penting</td></tr>
+<tr><td>Waktu</td><td>Bisa cepat (15–30 menit)</td><td>Butuh waktu lebih lama (bisa berhari-hari)</td></tr>
+<tr><td>Kaitan dengan nilai</td><td>Fokus pada solusi teknis</td><td>Fokus pada keselarasan dengan nilai diri</td></tr>
+</table></div>
+
+<h4>1.3.3 Cognitive Distortion vs Pikiran Realistis</h4>
+<div class="table-scroll"><table>
+<tr><th>Cognitive Distortion</th><th>Contoh Pikiran Santri</th><th>Pikiran Realistis Pengganti</th><th>Dalil Pendukung</th></tr>
+<tr><td>All-or-Nothing</td><td>"Kalau tidak juara, saya gagal"</td><td>"Juara itu bonus, usaha itu wajib"</td><td>QS. An-Najm: 39 — "Manusia hanya mendapat sesuai usahanya"</td></tr>
+<tr><td>Catastrophizing</td><td>"Kalau dihukum, hidup saya hancur"</td><td>"Hukuman adalah pelajaran, bukan akhir dunia"</td><td>QS. Al-Insyirah: 5–6 — "Sesudah kesulitan ada kemudahan"</td></tr>
+<tr><td>Mind Reading</td><td>"Mereka pasti membenci saya"</td><td>"Saya tidak tahu, saya bisa tanya langsung"</td><td>QS. Al-Hujurat: 12 — "Jauhilah banyak prasangka"</td></tr>
+<tr><td>Should Statements</td><td>"Saya seharusnya tidak pernah sedih"</td><td>"Sedih itu wajar, yang penting saya tahu cara mengelolanya"</td><td>QS. Yusuf: 86 — Nabi Ya'qub menangis rindu Yusuf</td></tr>
+<tr><td>Personalization</td><td>"Semua masalah karena saya"</td><td>"Saya bertanggung jawab atas bagian saya, bukan semua"</td><td>QS. Al-An'am: 164 — "Seseorang tidak menanggung dosa orang lain"</td></tr>
+</table></div>
+
+<div class="box tips">
+  <h4>💡 Tips Praktis untuk Guru BK</h4>
+  <ul class="plain">
+    <li><b>Normalisasi masalah:</b> "Wajar kok punya masalah — itu tanda kamu sedang hidup dan bertumbuh."</li>
+    <li><b>Ajarkan bahasa "saya":</b> "Saya merasa..." bukan "Kamu selalu..." — mengurangi defensif dalam konflik.</li>
+    <li><b>Gunakan studi kasus nyata:</b> masalah yang relevan dengan kehidupan santri lebih mudah dipahami daripada teori abstrak.</li>
+    <li><b>Latihan role play:</b> santri belajar problem solving lewat simulasi, bukan ceramah.</li>
+    <li><b>Dokumentasikan keberhasilan:</b> "Lembar DECIDE" yang sudah diisi bisa disimpan sebagai portofolio pertumbuhan.</li>
+    <li><b>Libatkan musyrif:</b> musyrif adalah "coach problem solving" pertama di asrama — beri mereka pelatihan dasar.</li>
+    <li><b>Rayakan usaha, bukan hanya hasil:</b> "Kamu sudah berani bicara, itu hebat!" — meskipun hasilnya belum sempurna.</li>
+  </ul>
+</div>
+
+<div class="box warn">
+  <h4>⚠️ Kesalahan yang Sering Terjadi</h4>
+  <ul class="plain">
+    <li>Menyelesaikan masalah SANTRI tanpa melibatkan santri — guru BK "menyelamatkan", bukan "memberdayakan".</li>
+    <li>Menghakimi masalah sebagai "dosa" atau "kurang iman" — santri jadi takut bercerita.</li>
+    <li>Memaksakan solusi "satu ukuran untuk semua" — padahal setiap santri punya konteks berbeda.</li>
+    <li>Mengabaikan cognitive distortion — santri diajarkan "teknik" tapi tidak diajarkan "berpikir sehat".</li>
+    <li>Tidak mengajarkan evaluasi (Look back/Evaluate) — santri tidak belajar dari pengalaman.</li>
+    <li>Memisahkan problem solving dari nilai Islam — padahal musyawarah dan tawakkal adalah inti problem solving Islami.</li>
+    <li>Tidak melibatkan orang tua dalam masalah besar — padahal mereka adalah mitra penting.</li>
+  </ul>
+</div>
+
+<div class="video">
+  <div class="ph"><span>▶️</span>Video: Role Play Problem Solving — 5 Skenario Khas Pesantren</div>
+  <p><small><i>Sumber: Youtube / Kanal Pendidikan — (ganti dengan embed video Anda)</i></small></p>
+</div>
+
+<h3>1.4 Kesimpulan</h3>
+<p>Pertemuan ketujuh menegaskan bahwa <b>problem solving dan pengambilan keputusan adalah keterampilan inti kemandirian santri</b>. Dengan model <b>IDEAL</b>, santri belajar menyelesaikan masalah yang sudah terjadi secara sistematis; dengan model <b>DECIDE</b>, santri belajar mengambil keputusan masa depan dengan bijak; dengan teori <b>Beck</b>, santri belajar mengenali dan mengganti <i>cognitive distortion</i> dengan pikiran realistis; dan dengan <b>musyawarah &amp; tawakkal</b>, santri belajar bahwa problem solving Islami = usaha maksimal + penyerahan hasil pada Allah.</p>
+<p>Dalil Al-Qur'an dan Sunnah memperkuat semuanya: QS. Ali 'Imran: 159 mengajarkan <b>mikir → putuskan → tawakkal</b>; QS. Asy-Syura: 38 menjadikan musyawarah sebagai <b>ciri orang beriman</b>; QS. Al-Baqarah: 216 mengajarkan <b>perspektif jangka panjang</b>; hadits <b>"ikatlah untamu, kemudian bertawakkallah"</b> merangkum整个问题 solving Islami; serta kaidah fiqih <b>"keyakinan tidak hilang karena keraguan"</b> mengajarkan santri untuk tidak overthinking. Santri yang menguasai problem solving akan tumbuh menjadi pribadi yang <b>resilien, bijak, dan berakhlak</b> — siap menghadapi UTS (Pertemuan 8) dan melanjutkan ke Bab 4 tentang kedisiplinan.</p>
+
+<h3>📚 Daftar Pustaka</h3>
+<ul class="plain">
+  <li>American School Counselor Association. (2019). <i>The ASCA National Model: A Framework for School Counseling Programs</i> (4th ed.). Alexandria, VA: ASCA.</li>
+  <li>American School Counselor Association. (2022). <i>ASCA Mindsets &amp; Behaviors for Student Success.</i> Alexandria, VA: ASCA.</li>
+  <li>Beck, A. T. (1979). <i>Cognitive Therapy and the Emotional Disorders.</i> New York: Penguin.</li>
+  <li>Bransford, J. D. &amp; Stein, B. S. (1984). <i>The IDEAL Problem Solver.</i> New York: Freeman.</li>
+  <li>D'Zurilla, T. J. &amp; Goldfried, M. R. (1971). Problem solving and behavior modification. <i>Journal of Abnormal Psychology, 78</i>(1), 107–126.</li>
+  <li>Hudson, F. M. (1980). <i>Handbook for the Art of Self-Management.</i> La Jolla: University Associates.</li>
+  <li>Janis, I. L. &amp; Mann, L. (1977). <i>Decision Making: A Psychological Analysis of Conflict, Choice, and Commitment.</i> New York: Free Press.</li>
+  <li>Masten, A. S. (2001). Ordinary magic: Resilience processes in development. <i>American Psychologist, 56</i>(3), 227–238.</li>
+  <li>Prayitno &amp; Amti, E. (2004). <i>Dasar-Dasar Bimbingan dan Konseling.</i> Jakarta: Rineka Cipta.</li>
+  <li>Yusuf, S. &amp; Nurihsan, J. (2010). <i>Landasan Bimbingan dan Konseling.</i> Bandung: PT Remaja Rosdakarya.</li>
+  <li>Al-Qur'an Al-Karim (QS. Ali 'Imran: 159; Asy-Syura: 38; Al-Baqarah: 216; Al-Insyirah: 5–6; Al-Hujurat: 12; Yusuf: 86; An-Najm: 39; Al-An'am: 164).</li>
+  <li>Imam Bukhari, Muslim, Tirmidzi, Ahmad. <i>Shahih &amp; Musnad</i> (hadits tawakkal, musyawarah, obat penyakit).</li>
+  <li>Erizon, T. M. (2026). <i>Buku Bimbingan dan Konseling.</i> SMP IT ABI Center.</li>
+</ul>
+
+<div class="pager">
+  <a class="btn btn-outline" href="6.html">← Pertemuan 6</a>
+  <a class="btn btn-dark" href="#top">↑ Ke Atas</a>
+  <a class="btn btn-green" href="8.html">Pertemuan 8: Refleksi Ujian Tengah Semester →</a>
+</div>
+
+<!-- =================== UJI FORMATIF =================== -->
+<section id="uji"><div class="wrap">
+  <div class="quiz-card">
+    <div class="quiz-head">
+      <h2>📋 Uji Formatif 7: Problem Solving Santri — Menyelesaikan Masalah &amp; Mengambil Keputusan</h2>
+      <p>📝 Bagian A: Pilihan Ganda (10 soal, skor 10/soal) &nbsp;|&nbsp; ✍️ Bagian B: Essay (5 soal, skor 20/soal)<br>
+      📚 Materi: Model IDEAL, DECIDE, Cognitive Distortion (Beck), Musyawarah, dalil problem solving Islami</p>
+    </div>
+    <div class="warnline">⚠️ Mohon lengkapi semua data dan jawaban terlebih dahulu sebelum mengirim!</div>
+
+    <form id="quizForm" onsubmit="return false">
+      <fieldset>
+        <legend>👤 Data Santri / Peserta</legend>
+        <div class="grid2">
+          <div><label class="f">* Nama Lengkap</label><input class="t" id="nama" required placeholder="Nama lengkap Anda"></div>
+          <div><label class="f">* NIS / NISN</label><input class="t" id="nis" required placeholder="Nomor induk santri"></div>
+          <div><label class="f">* Kelas / Rombel</label><input class="t" id="kelas" required placeholder="Contoh: VII A"></div>
+          <div><label class="f">Asrama / Kamar</label><input class="t" id="asrama" placeholder="Contoh: Asrama Al-Fatih / Kamar 7"></div>
+          <div><label class="f">Wali Kelas / Musyrif</label><input class="t" id="wali" placeholder="Nama wali kelas / musyrif"></div>
+          <div><label class="f">📅 Tanggal Ujian</label><input class="t" type="date" id="tanggal"></div>
+          <div><label class="f">Semester</label>
+            <select class="t" id="semester">
+              <option>Semester 1 (Ganjil)</option><option>Semester 2 (Genap)</option>
+              <option>Semester 3 (Ganjil)</option><option>Semester 4 (Genap)</option>
+              <option>Semester 5 (Ganjil)</option><option>Semester 6 (Genap)</option>
+            </select>
+          </div>
+          <div><label class="f">Guru BK</label><input class="t" id="gurubk" value="Teguh Maulana Erizon"></div>
+        </div>
+      </fieldset>
+
+      <fieldset>
+        <legend>📋 Bagian A – Pilihan Ganda</legend>
+        <div id="pgArea"></div>
+      </fieldset>
+
+      <fieldset>
+        <legend>✍️ Bagian B – Essay</legend>
+        <div id="esArea"></div>
+      </fieldset>
+
+      <div class="result" id="result">
+        <div class="score-circle" id="circle"><span id="scoreNum">0</span><small>SKOR PG /100</small></div>
+        <div class="detail" id="scoreDetail">Bagian A (PG): 0/100 | Bagian B (Essay): dinilai Guru BK</div>
+        <div class="status" id="status"></div>
+      </div>
+
+      <div class="actions" id="cta-print">
+        <button class="btn btn-gold" type="button" onclick="submitAll()">✉️ KIRIM JAWABAN &amp; LIHAT HASIL</button>
+        <button class="btn btn-dark" type="button" onclick="downloadPDF()">📥 UNDUH PDF LENGKAP</button>
+        <button class="btn btn-outline" type="button" onclick="downloadScore()">📊 UNDUH SKOR SAJA</button>
+        <button class="btn btn-green" type="button" onclick="sendEmail()">✉️ KIRIM EMAIL GURU BK</button>
+        <button class="btn btn-red" type="button" onclick="resetAll()">🔄 MULAI ULANG</button>
+      </div>
+    </form>
+  </div>
+</div></section>
+
+</div></section>
+
+<footer>
+  © 2026 Teguh Maulana Erizon — SMP IT ABI Center |
+  <a href="mailto:teguhmaulana32@gmail.com">teguhmaulana32@gmail.com</a><br>
+  <i>"Membimbing adalah menanam adab, memanen akhlak."</i>
+</footer>
+
+<script>
+/* =====================================================================
+   KONFIGURASI EMAIL — formSubmit.co
+   ⚠️ CATATAN: Pengiriman PERTAMA akan memicu email aktivasi dari
+   formSubmit ke teguhmaulana32@gmail.com. Klik tombol aktivasi
+   satu kali, setelah itu semua hasil ujian masuk sebagai email baru
+   berformat tabel rapi.
+   ===================================================================== */
+const EMAIL = "teguhmaulana32@gmail.com";
+const SUBJECT = "📩 Hasil Uji Formatif Pertemuan 7 — Buku BK Pesantren (ABI Center)";
+
+/* ---------- BANK SOAL ---------- */
+const PG = [
+ {q:"Model problem solving yang terdiri dari Identify, Define, Explore, Act, Look back dikembangkan oleh...", o:["D'Zurilla & Goldfried","Bransford & Stein (IDEAL)","Beck","Hudson"], a:1},
+ {q:"Model DECIDE untuk pengambilan keputusan terdiri dari 6 langkah, yaitu...", o:["Define, Explore, Consider, Identify, Decide, Evaluate","Dream, Execute, Create, Implement, Deliver, End","Define, Execute, Check, Improve, Do, Exit","Tidak ada yang benar"], a:0},
+ {q:"Cognitive distortion 'All-or-Nothing' (hitam-putih) pada santri contohnya...", o:["'Saya sedih hari ini'","'Kalau nilai saya tidak 100, saya gagal total'","'Saya perlu bantuan teman'","'Saya akan coba lagi besok'"], a:1},
+ {q:"Ayat Al-Qur'an yang mengajarkan 'bermusyawarahlah dalam urusan itu, kemudian bertawakkallah' adalah...", o:["QS. Al-Baqarah: 216","QS. Ali 'Imran: 159","QS. Asy-Syura: 38","QS. Al-Insyirah: 5"], a:1},
+ {q:"Hadits 'Ikatlah (untamu), kemudian bertawakkallah' (HR. Tirmidzi) merangkum problem solving Islami sebagai...", o:["Tawakkal saja tanpa usaha","Usaha maksimal (problem solving) + tawakkal (serahkan hasil pada Allah)","Usaha saja tanpa tawakkal","Pasrah total tanpa berpikir"], a:1},
+ {q:"Kaidah fiqih 'Al-yaqinu la yuzalu bisysyakk' bermakna...", o:["Keyakinan tidak bisa dihilangkan oleh keraguan","Keraguan lebih penting dari keyakinan","Semua keputusan harus ragu-ragu","Tidak boleh yakin dalam keputusan"], a:0},
+ {q:"Model problem solving D'Zurilla & Goldfried (1971) terdiri dari 4 tahap, yaitu...", o:["Problem Orientation, Definition, Generation of Alternatives, Decision Making & Implementation","Identify, Define, Explore, Act","Dream, Plan, Do, Check","Tidak ada yang benar"], a:0},
+ {q:"QS. Al-Baqarah: 216 ('boleh jadi kamu membenci sesuatu padahal ia baik bagimu') mengajarkan santri untuk...", o:["Menyukai semua hal","Berperspektif jangka panjang dalam pengambilan keputusan","Tidak pernah membenci apapun","Pasrah tanpa berpikir"], a:1},
+ {q:"Cognitive distortion 'Catastrophizing' (membesar-besarkan) pada santri contohnya...", o:["'Hari ini sulit, tapi saya bisa coba lagi'","'Kalau saya tidak hafal hari ini, saya tidak akan pernah lulus tahfidz'","'Saya perlu istirahat dulu'","'Saya akan minta bantuan ustadz'"], a:1},
+ {q:"Kesalahan guru BK yang HARUS DIHINDARI dalam mengajarkan problem solving adalah...", o:["Mengajarkan model IDEAL","Menyelesaikan masalah santri TANPA melibatkan santri (menyelamatkan, bukan memberdayakan)","Menggunakan role play","Mengajarkan musyawarah"], a:1}
+];
+const ES = [
+ "Jelaskan model IDEAL (Bransford & Stein) dan terapkan pada Studi Kasus 1 (konflik Raka-Dimas)! Mengapa model ini efektif untuk santri SMP?",
+ "Bandingkan model IDEAL dan DECIDE! Kapan menggunakan yang mana? Berikan contoh konkret dari kehidupan pesantren untuk masing-masing model!",
+ "Identifikasi 3 cognitive distortion (Beck) yang sering dialami santri! Berikan contoh pikiran distorsi dan pikiran realistis penggantinya, lengkap dengan dalil pendukung!",
+ "Analisis Studi Kasus 2 (Salsabila bingung pilih ekskul) menggunakan model DECIDE! Tunjukkan setiap langkah dan mengapa keputusan akhirnya bijak!",
+ "Hubungkan QS. Ali 'Imran: 159 (musyawarah + tawakkal) dengan hadits 'ikatlah untamu' (HR. Tirmidzi)! Mengapa problem solving Islami = usaha maksimal + tawakkal? Berikan contoh dari kehidupan santri!"
+];
+
+/* ---------- RENDER SOAL ---------- */
+const pgArea=document.getElementById('pgArea'), esArea=document.getElementById('esArea');
+PG.forEach((p,i)=>{
+  let h=`<div class="q" id="q${i}"><div class="qt">${i+1}. ${p.q}</div>`;
+  p.o.forEach((op,j)=>{h+=`<label class="opt"><input type="radio" name="pg${i}" value="${j}"> ${String.fromCharCode(97+j)}. ${op}</label>`});
+  h+=`<div class="fb" id="fb${i}"></div></div>`; pgArea.innerHTML+=h;
+});
+ES.forEach((q,i)=>{esArea.innerHTML+=`<div class="q"><div class="qt">${i+1}. ${q}</div><textarea class="t" id="es${i}" placeholder="Tuliskan jawaban Anda (min. 10 karakter)..."></textarea></div>`});
+document.getElementById('tanggal').valueAsDate=new Date();
+
+/* ---------- VALIDASI ---------- */
+function validate(show){
+  let miss=[];
+  if(!nama.value.trim())miss.push("Nama"); if(!nis.value.trim())miss.push("NIS"); if(!kelas.value.trim())miss.push("Kelas");
+  let pgUn=0; PG.forEach((_,i)=>{if(!document.querySelector(`input[name="pg${i}"]:checked`))pgUn++;});
+  if(pgUn)miss.push(`${pgUn} soal PG belum dijawab`);
+  let esUn=0; ES.forEach((_,i)=>{if(document.getElementById('es'+i).value.trim().length<10)esUn++;});
+  if(esUn)miss.push(`${esUn} essay belum diisi lengkap`);
+  if(miss.length&&show)alert("⚠️ Mohon lengkapi:\n• "+miss.join("\n• "));
+  return miss.length===0;
+}
+
+/* ---------- SKOR ---------- */
+let skorPG=null;
+function score(){
+  let c=0;
+  PG.forEach((p,i)=>{
+    const sel=document.querySelector(`input[name="pg${i}"]:checked`);
+    const box=document.getElementById('q'+i);
+    box.classList.add('done');
+    box.querySelectorAll('.opt').forEach((lb,j)=>{
+      lb.classList.remove('correct','wrong');
+      if(j===p.a)lb.classList.add('correct');
+      if(sel&&+sel.value===j&&j!==p.a)lb.classList.add('wrong');
+    });
+    const fb=document.getElementById('fb'+i);
+    if(sel&&+sel.value===p.a){c++;fb.textContent="✅ Benar (+10)";fb.style.color="var(--green)";}
+    else{fb.textContent="❌ Kurang tepat — jawaban: "+String.fromCharCode(97+p.a)+". "+p.o[p.a];fb.style.color="var(--red)";}
+  });
+  skorPG=c*10;
+  document.getElementById('result').style.display='block';
+  document.getElementById('scoreNum').textContent=skorPG;
+  document.getElementById('scoreDetail').textContent=`Bagian A (PG): ${skorPG}/100 | Bagian B (Essay): dinilai Guru BK | Benar ${c} dari 10 soal`;
+  document.getElementById('circle').style.background=`conic-gradient(var(--gold) ${skorPG*3.6}deg, #e5ded2 0)`;
+  document.getElementById('result').scrollIntoView({behavior:'smooth',block:'center'});
+}
+
+/* ---------- DATA ---------- */
+function collect(){
+  const d={_subject:SUBJECT,_template:"table",_captcha:"false",
+    "Nama":nama.value,"NIS":nis.value,"Kelas":kelas.value,"Asrama/Kamar":asrama.value,
+    "Wali/Musyrif":wali.value,"Tanggal":tanggal.value,"Semester":semester.value,"Guru BK":gurubk.value,
+    "Skor PG (dari 100)":skorPG??""};
+  PG.forEach((p,i)=>{const s=document.querySelector(`input[name="pg${i}"]:checked`);
+    d[`PG-${i+1}`]=s?`${p.o[s.value]} ${+s.value===p.a?'✔':'✘ (jwb: '+p.o[p.a]+')'}`:'(kosong)';});
+  ES.forEach((q,i)=>{d[`Essay-${i+1}`]=document.getElementById('es'+i).value;});
+  return d;
+}
+
+/* ---------- KIRIM EMAIL (formSubmit.co AJAX) ---------- */
+function sendEmail(force){
+  if(skorPG===null){score();}
+  if(!validate(true))return;
+  const st=document.getElementById('status');
+  st.className='status'; st.style.display='none';
+  const fd=new FormData();
+  Object.entries(collect()).forEach(([k,v])=>fd.append(k,v));
+  st.className='status'; st.textContent='⏳ Mengirim ke email guru BK...'; st.style.display='block';
+  fetch(`https://formsubmit.co/ajax/${EMAIL}`,{method:'POST',body:fd})
+   .then(r=>r.json()).then(()=>{
+     st.className='status ok'; st.textContent='✅ Jawaban terkirim sebagai email baru ke '+EMAIL;
+   }).catch(()=>{
+     st.className='status err'; st.textContent='❌ Gagal mengirim. Pastikan koneksi internet / aktivasi formSubmit sudah dilakukan.';
+   });
+}
+function submitAll(){ if(!validate(true))return; score(); sendEmail(); }
+
+/* ---------- UNDUH PDF (jendela cetak → Save as PDF) ---------- */
+function downloadPDF(){
+  if(!validate(true))return; if(skorPG===null)score();
+  const d=collect();
+  let rows=''; Object.entries(d).forEach(([k,v])=>{if(!k.startsWith('_'))rows+=`<tr><td><b>${k}</b></td><td>${String(v).replace(/\n/g,'<br>')||'-'}</td></tr>`;});
+  const w=window.open('','_blank');
+  w.document.write(`<html><head><title>Uji Formatif 7 - ${d['Nama']}</title><style>
+    body{font-family:Arial;padding:30px;color:#222}h1{color:#0b6e4f}table{width:100%;border-collapse:collapse;font-size:13px}
+    td,th{border:1px solid #999;padding:8px}th{background:#06342a;color:#e0a82e}</style></head><body>
+    <h1>Uji Formatif 7 — Buku Bimbingan &amp; Konseling</h1><p>SMP IT ABI Center • Pertemuan 7: Problem Solving Santri</p>
+    <table><tr><th colspan="2">Hasil Ujian</th></tr>${rows}</table>
+    <p style="margin-top:20px;font-size:12px">Dokumen ini dihasilkan otomatis dari e-book. Gunakan "Print → Save as PDF".</p>
+    </body></html>`);
+  w.document.close(); w.focus(); setTimeout(()=>w.print(),400);
+}
+
+/* ---------- UNDUH SKOR (TXT) ---------- */
+function downloadScore(){
+  if(skorPG===null){if(!validate(true))return; score();}
+  const d=collect();
+  const txt=`HASIL UJI FORMATIF 7 — Buku BK Pesantren\n${'='.repeat(40)}\nNama: ${d['Nama']} | NIS: ${d['NIS']} | Kelas: ${d['Kelas']}\nSkor PG: ${skorPG}/100\nEssay: dinilai Guru BK\nTanggal: ${d['Tanggal']}`;
+  const a=document.createElement('a');
+  a.href=URL.createObjectURL(new Blob([txt],{type:'text/plain'}));
+  a.download=`Skor_Uji7_${d['Nama'].replace(/\s+/g,'_')}.txt`; a.click();
+}
+
+/* ---------- RESET ---------- */
+function resetAll(){
+  if(!confirm('Mulai ulang ujian? Semua jawaban akan terhapus.'))return;
+  document.getElementById('quizForm').reset();
+  document.querySelectorAll('.q').forEach(b=>b.classList.remove('done'));
+  document.querySelectorAll('.opt').forEach(o=>o.classList.remove('correct','wrong'));
+  document.getElementById('result').style.display='none'; skorPG=null;
+  document.getElementById('tanggal').valueAsDate=new Date();
+  window.scrollTo({top:document.getElementById('uji').offsetTop-70,behavior:'smooth'});
+}
+</script>
+</body>
+</html>

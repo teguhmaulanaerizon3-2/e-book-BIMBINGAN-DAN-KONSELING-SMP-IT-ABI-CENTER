@@ -1,0 +1,566 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Pertemuan 4 — Adaptasi Budaya Pesantren: Menyesuaikan Ritme Hidup di Asrama | Buku BK</title>
+<style>
+  :root{
+    --green:#0b6e4f; --dark:#06342a; --gold:#e0a82e; --cream:#faf6ef;
+    --ink:#22302c; --muted:#5c6f68; --line:#e5ded2; --red:#b3402f;
+  }
+  *{margin:0;padding:0;box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{font-family:'Segoe UI',system-ui,-apple-system,sans-serif;color:var(--ink);background:var(--cream);line-height:1.75}
+  a{color:var(--green);text-decoration:none}
+  .wrap{max-width:1000px;margin:0 auto;padding:0 22px}
+
+  header{position:sticky;top:0;z-index:50;background:var(--dark);box-shadow:0 2px 14px rgba(0,0,0,.25)}
+  .nav{display:flex;justify-content:space-between;align-items:center;padding:12px 22px;max-width:1000px;margin:0 auto;flex-wrap:wrap;gap:8px}
+  .brand{color:#fff;font-weight:700}
+  .brand span{color:var(--gold)}
+  nav ul{display:flex;gap:16px;list-style:none;flex-wrap:wrap}
+  nav a{color:#dfe9e4;font-size:.9rem}
+  nav a:hover{color:var(--gold)}
+
+  .hero{background:linear-gradient(135deg,var(--dark),var(--green));color:#fff;padding:56px 0 64px;text-align:center}
+  .hero .badge{display:inline-block;background:var(--gold);color:#2b2100;font-weight:700;padding:6px 18px;border-radius:999px;letter-spacing:1.5px;font-size:.8rem;text-transform:uppercase;margin-bottom:16px}
+  .hero h1{font-size:2.1rem;line-height:1.25;margin-bottom:10px}
+  .hero p{max-width:720px;margin:0 auto 24px;color:#cfe3d8}
+  .btn{display:inline-block;padding:12px 24px;border-radius:10px;font-weight:600;margin:6px;transition:.25s;cursor:pointer;border:none;font-size:.95rem}
+  .btn-gold{background:var(--gold);color:#2b2100}
+  .btn-gold:hover{transform:translateY(-3px);box-shadow:0 8px 20px rgba(224,168,46,.4)}
+  .btn-ghost{border:2px solid rgba(255,255,255,.55);color:#fff;background:transparent}
+  .btn-ghost:hover{background:rgba(255,255,255,.12)}
+  .btn-green{background:var(--green);color:#fff}
+  .btn-green:hover{transform:translateY(-3px);box-shadow:0 8px 20px rgba(11,110,79,.35)}
+  .btn-outline{border:2px solid var(--green);color:var(--green);background:#fff}
+  .btn-outline:hover{background:var(--green);color:#fff}
+  .btn-dark{background:var(--dark);color:#fff}
+  .btn-dark:hover{transform:translateY(-3px)}
+  .btn-red{background:var(--red);color:#fff}
+  .btn-red:hover{transform:translateY(-3px)}
+
+  section.content{padding:48px 0}
+  h2.sec{color:var(--dark);font-size:1.6rem;border-left:6px solid var(--gold);padding-left:14px;margin-bottom:18px}
+  h3{color:var(--green);font-size:1.25rem;margin:28px 0 12px}
+  h4{color:var(--dark);margin:18px 0 8px}
+  p{margin-bottom:14px}
+  ul.plain{margin:0 0 14px 22px}
+  ul.plain li{margin-bottom:6px}
+
+  table{width:100%;border-collapse:collapse;margin:18px 0;background:#fff;font-size:.92rem}
+  th{background:var(--dark);color:var(--gold);padding:11px 14px;text-align:left}
+  td{padding:11px 14px;border-bottom:1px solid var(--line);vertical-align:top}
+  tr:nth-child(even) td{background:#f6f1e7}
+  .table-scroll{overflow-x:auto}
+
+  .box{border-radius:14px;padding:22px;margin:22px 0}
+  .box h4{margin-top:0}
+  .key{background:#eaf4ee;border:1px solid var(--green)}
+  .case{background:#fff8e8;border:1px solid var(--gold)}
+  .reflect{background:#f0e9f7;border:1px solid #7b5ea7}
+  .tips{background:#e8f1f5;border:1px solid #4a89a8}
+  .warn{background:#fdecea;border:1px solid var(--red)}
+  .dalil{background:#06342a;color:#fff;border-left:6px solid var(--gold)}
+  .dalil .ar{font-size:1.45rem;text-align:right;font-family:'Traditional Arabic','Amiri',serif;line-height:2;margin:10px 0;color:var(--gold)}
+  .dalil .tr{font-style:italic;color:#cfe3d8}
+  .dalil .src{font-size:.85rem;color:var(--gold);margin-top:8px}
+
+  .video{background:#fff;border:2px dashed var(--line);border-radius:14px;padding:26px;text-align:center;margin:24px 0}
+  .video .ph{background:var(--dark);color:#fff;border-radius:10px;padding:44px 20px;margin-bottom:12px;font-size:1.05rem}
+  .video .ph span{font-size:2.2rem;display:block;margin-bottom:8px}
+
+  .pager{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;margin:34px 0}
+
+  #uji{background:#f1ead9}
+  .quiz-card{background:#fff;border-radius:18px;box-shadow:0 10px 30px rgba(6,52,42,.12);padding:30px;margin-top:26px}
+  .quiz-head{background:var(--dark);color:#fff;border-radius:14px 14px 0 0;padding:20px 26px;margin:-30px -30px 22px}
+  .quiz-head h2{color:var(--gold);font-size:1.4rem}
+  .quiz-head p{margin:4px 0 0;font-size:.9rem;color:#cfe3d8}
+  .warnline{background:#fdecea;border:1px solid var(--red);color:var(--red);padding:10px 16px;border-radius:10px;font-size:.9rem;margin:14px 0}
+  fieldset{border:1px solid var(--line);border-radius:12px;padding:18px;margin:18px 0}
+  legend{font-weight:700;color:var(--dark);padding:0 10px}
+  .grid2{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+  label.f{display:block;font-weight:600;font-size:.88rem;margin-bottom:4px;color:var(--dark)}
+  input.t,select.t,textarea.t{width:100%;padding:10px 12px;border:1px solid var(--line);border-radius:8px;font:inherit;background:#fdfbf7}
+  input.t:focus,select.t:focus,textarea.t:focus{outline:2px solid var(--green);border-color:transparent}
+  textarea.t{min-height:90px;resize:vertical}
+  .q{border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:14px 0;background:#fdfbf7}
+  .q .qt{font-weight:600;margin-bottom:10px}
+  .q .opt{display:block;padding:8px 12px;border-radius:8px;cursor:pointer;transition:.15s}
+  .q .opt:hover{background:#eaf4ee}
+  .q .opt input{margin-right:8px;accent-color:var(--green)}
+  .q .opt.correct{background:#e2f3e8;border:1px solid var(--green)}
+  .q .opt.wrong{background:#fdecea;border:1px solid var(--red)}
+  .q .fb{display:none;margin-top:8px;font-size:.85rem;font-weight:600}
+  .q.done .fb{display:block}
+  .q.done .opt{pointer-events:none;opacity:.92}
+
+  .result{display:none;text-align:center;margin-top:26px}
+  .score-circle{width:150px;height:150px;border-radius:50%;margin:0 auto 12px;display:flex;flex-direction:column;justify-content:center;align-items:center;background:conic-gradient(#ddd 0);font-size:2.2rem;font-weight:800;color:var(--dark)}
+  .score-circle small{font-size:.72rem;font-weight:600;color:var(--muted)}
+  .result .detail{font-weight:600;color:var(--muted)}
+  .status{margin:14px auto;max-width:560px;padding:12px 16px;border-radius:10px;font-weight:600;display:none}
+  .status.ok{display:block;background:#e2f3e8;color:var(--green);border:1px solid var(--green)}
+  .status.err{display:block;background:#fdecea;color:var(--red);border:1px solid var(--red)}
+  .actions{display:flex;flex-wrap:wrap;justify-content:center;gap:8px;margin-top:18px}
+
+  footer{background:var(--dark);color:#cfe3d8;text-align:center;padding:28px 22px;font-size:.9rem}
+  footer a{color:var(--gold)}
+  @media(max-width:700px){.grid2{grid-template-columns:1fr}.hero h1{font-size:1.5rem}}
+  @media print{header,.hero,.pager,#cta-print,.actions{display:none!important}}
+</style>
+</head>
+<body id="top">
+
+<header>
+  <div class="nav">
+    <div class="brand">📘 Buku BK <span>ABI Center</span></div>
+    <nav><ul>
+      <li><a href="index.html">Beranda</a></li>
+      <li><a href="index.html#about">Tentang</a></li>
+      <li><a href="index.html#toc">Daftar Bab</a></li>
+      <li><a href="index.html#author">Penulis</a></li>
+      <li><a href="mailto:teguhmaulana32@gmail.com">Penulis</a></li>
+    </ul></nav>
+  </div>
+</header>
+
+<div class="hero">
+  <div class="wrap">
+    <span class="badge">Bab 2 • Pertemuan 4</span>
+    <h1>Adaptasi Budaya Pesantren:<br>Menyesuaikan Ritme Hidup di Asrama</h1>
+    <p>Topik: <b>Adaptasi Kehidupan di Pesantren.</b> Memahami <i>culture shock</i> sebagai proses wajar, mengenali model akulturasi Berry, membangun ritme harian melalui <i>habit loop</i>, dan menjadikan kisah Muhajirin–Anshar sebagai teladan saling menerima dalam keberagaman budaya santri.</p>
+    <a class="btn btn-outline" style="border-color:#fff;color:#fff" href="index.html">← Kembali ke Daftar Bab</a>
+    <a class="btn btn-gold" href="#sub1">📖 Mulai Membaca</a>
+    <a class="btn btn-ghost" href="5.html">Pertemuan 5 →</a>
+  </div>
+</div>
+
+<section class="content"><div class="wrap">
+
+<h2 class="sec">Pendahuluan</h2>
+<p>Jika <b>homesick</b> (Pertemuan 3) adalah rindu pada <i>orang</i> dan <i>tempat</i>, maka <b>adaptasi budaya</b> adalah rindu pada <i>cara hidup</i> — ritme, bahasa, gestur, dan aturan tak tertulis yang dulu terasa "normal" di rumah. Seorang santri dari kota terbiasa bangun pukul 06.00, kini harus bangun pukul 03.30 untuk tahajud. Seorang santri dari Jawa terbiasa bicara halus dengan intonasi pelan, kini berada di lingkungan yang komunikasinya lebih ekspresif. Seorang santri yang terbiasa makan kapan saja kini harus mengikuti jadwal makan bersama. Perubahan-perubahan kecil ini, bila menumpuk, menimbulkan <b>kelelahan budaya</b> (<i>cultural fatigue</i>) yang sering disalahpahami sebagai "malas", "tidak disiplin", atau "kurang semangat".</p>
+<p>Pesantren adalah sebuah <b>subkultur</b> dengan nilai, simbol, dan rutinitasnya sendiri. Masuk pesantren sama dengan "bermigrasi ke negara baru" tanpa paspor — dan seperti migran, santri mengalami <b>culture shock</b> (Oberg, 1960). Pertemuan keempat ini melanjutkan Bab 2 dengan fokus pada <b>menyesuaikan ritme hidup di asrama</b>: memahami tahapan guncangan budaya, memilih strategi akulturasi yang sehat, dan membangun kebiasaan baru yang berkelanjutan.</p>
+<p>Dalam kerangka <b>ASCA</b>, kegiatan ini berada pada domain <i>Social-Emotional</i> dengan kompetensi <b>M3.1: berpartisipasi dalam komunitas sekolah secara konstruktif</b> dan <b>M1.2: menghubungkan usaha dengan hasil</b> — khususnya perilaku <b>M3.1.B2: menunjukkan penghargaan terhadap perbedaan</b> dan <b>M1.2.B3: menetapkan tujuan jangka pendek yang realistis</b>. Pesantren Indonesia yang majemuk — dengan santri dari berbagai suku, bahasa, dan tradisi — menjadikan pertemuan ini sangat relevan dan kontekstual.</p>
+
+<div class="video">
+  <div class="ph"><span>▶️</span>Video: Culture Shock di Pesantren — Mengapa Ritme Baru Terasa Berat?</div>
+  <p>Simak penjelasan tentang tahapan guncangan budaya dan bagaimana santri melewatinya dengan sehat.<br><small><i>Sumber: Youtube / Kanal BK SMP IT ABI Center — (ganti dengan embed video Anda)</i></small></p>
+</div>
+
+<div class="box key">
+  <h4>🔑 Konsep Kunci</h4>
+  <p><b>Culture Shock (Guncangan Budaya):</b> rasa cemas dan disorientasi saat seseorang berpindah ke lingkungan budaya baru; terdiri dari 4 tahap — <i>honeymoon, crisis/frustration, adjustment, mastery</i> (Oberg, 1960).</p>
+  <p><b>Akulturasi (Berry, 1997):</b> proses menyesuaikan budaya asal dengan budaya baru. Empat strategi: <i>integration</i> (menerima keduanya), <i>assimilation</i> (melebur), <i>separation</i> (menolak), <i>marginalization</i> (terasing). Yang paling sehat: <b>integration</b>.</p>
+  <p><b>Habit Loop (Duhigg, 2012):</b> siklus kebiasaan <i>cue → routine → reward</i>. Membangun ritme pesantren = membentuk rangkaian kebiasaan baru.</p>
+  <p><b>Ritme Hidup (Daily Rhythm):</b> pola harian pesantren (bangun–ibadah–belajar–istirahat) yang menjadi "jam biologis" kolektif santri.</p>
+  <p><b>Ta'awun:</b> tolong-menolong dalam kebaikan (QS. Al-Maidah: 2) — dasar akulturasi pesantren; senior menjadi "Anshar" bagi santri baru "Muhajirin".</p>
+</div>
+
+<div class="box case">
+  <h4>📖 Studi Kasus 1: "Santri Kota yang Kewalahan dengan Pukul 03.30"</h4>
+  <p>Dimas, santri baru dari Jakarta, terbiasa bangun pukul 06.00. Di pesantren, ia harus bangun pukul 03.30 untuk tahajud dan subuh. Minggu pertama, ia selalu telat, ketiduran di kelas, dan merasa "sistem ini tidak manusiawi". Ia mulai membandingkan: "Di sekolah lamaku tidak begini." Akibatnya ia sering dihukum karena tidur di kelas dan semakin frustrasi.</p>
+  <p><b>Penyelesaian:</b> Guru BK tidak menghakimi, tetapi menjelaskan bahwa ini adalah tahap <i>crisis</i> dalam culture shock — wajar dan sementara. Disepakati strategi bertahap: Dimas mulai dengan bangun untuk subuh saja (menunda tahajud), tidur lebih awal 30 menit, dan diberi "reward" kecil berupa waktu membaca komik favoritnya di akhir pekan. Setelah 3 minggu, tubuhnya menyesuaikan, lalu ia mulai ikut tahajud secara sukarela.</p>
+  <p><b>Pembelajaran:</b> Adaptasi ritme bukan soal "paksa kuat", melainkan <b>perubahan bertahap</b> yang menghormati jam biologis. Guru BK menjadi "arsitek kebiasaan", bukan "polisi waktu".</p>
+</div>
+
+<div class="box reflect">
+  <h4>💭 Refleksi untuk Guru BK &amp; Pengasuh Pesantren Indonesia</h4>
+  <p>Indonesia adalah negeri 1.300 suku. Pesantren kita menampung santri dari Aceh sampai Papua, dari kota besar sampai pedalaman. Masing-masing membawa "budaya rumah" — bahasa, cara menghormati, cara mengekspresikan emosi, bahkan cara makan. Tantangan guru BK: <b>jangan memaksakan satu budaya pesantren yang seragam dengan cara menindas budaya asal</b>. Yang ideal adalah <i>integration</i>: santri tetap bangga dengan akar budayanya, sekaligus mengadopsi nilai pesantren. Hindari melabeli aksen daerah sebagai "lucu" atau gestur sopan dari daerah tertentu sebagai "aneh". Jadikan keberagaman sebagai <b>laboratorium ukhuwah</b>, bukan sumber ejekan.</p>
+</div>
+
+<h3 id="sub1">1.1 Landasan Teoretis: Mengapa Adaptasi Budaya Itu Berat?</h3>
+<p>Empat pilar teoretis menjelaskan mekanisme guncangan budaya dan cara melewatinya.</p>
+
+<h4>1.1.1 Teori Culture Shock — Oberg (1960) &amp; Kurva U/W</h4>
+<p>Kalervo Oberg (1960) pertama kali memperkenalkan istilah <i>culture shock</i>: "penyakit" akibat kehilangan isyarat-isyarat sosial yang biasa. Ia memetakan 4 tahap: <b>honeymoon</b> (semua baru &amp; menarik), <b>crisis/frustration</b> (perbedaan terasa melelahkan, muncul penolakan), <b>adjustment</b> (mulai memahami aturan baru), dan <b>mastery</b> (merasa "di rumah"). Dalam konteks pesantren, kurva ini sering berbentuk <b>W-curve</b> karena santri bisa mengalami guncangan berulang (misalnya saat naik kelas, saat Ramadan, saat ada konflik kamar). Guru BK perlu menormalisasi naik-turunnya emosi ini.</p>
+
+<h4>1.1.2 Model Akulturasi Berry (1997)</h4>
+<p>John Berry merumuskan akulturasi melalui dua pertanyaan: (1) apakah individu <i>mempertahankan budaya asal</i>? (2) apakah ia <i>mengadopsi budaya baru</i>? Dari kombinasi ini lahir 4 strategi:</p>
+<div class="table-scroll"><table>
+<tr><th>Strategi</th><th>Pertahankan Budaya Asal?</th><th>Adopsi Budaya Baru?</th><th>Dampak pada Santri</th></tr>
+<tr><td><b>Integration</b> ✅</td><td>Ya</td><td>Ya</td><td>Sehat: bangga jadi "orang Jawa" sekaligus "santri pesantren". Adaptasi optimal.</td></tr>
+<tr><td><b>Assimilation</b></td><td>Tidak</td><td>Ya</td><td>Melebur total; berisiko kehilangan identitas asal, tapi cepat diterima.</td></tr>
+<tr><td><b>Separation</b></td><td>Ya</td><td>Tidak</td><td>Menutup diri, hanya bergaul dengan sesama daerah; lambat beradaptasi.</td></tr>
+<tr><td><b>Marginalization</b> ⚠️</td><td>Tidak</td><td>Tidak</td><td>Terasing: tidak betah di rumah budaya lama, tidak diterima di budaya baru; risiko depresi.</td></tr>
+</table></div>
+<p>Tujuan BK pesantren adalah mendorong <b>integration</b> — santri mengadopsi ritme &amp; nilai pesantren tanpa kehilangan akar budayanya.</p>
+
+<h4>1.1.3 Model Perubahan Lewin (1951): Unfreeze–Change–Refreeze</h4>
+<p>Kurt Lewin menjelaskan perubahan perilaku dalam 3 tahap: <b>unfreeze</b> (menyadari kebiasaan lama tidak lagi cocok), <b>change</b> (mencoba perilaku baru), dan <b>refreeze</b> (mengonsolidasi perilaku baru menjadi otomatis). Masuk pesantren memaksa santri <i>unfreeze</i> (ritme lama "dibekukan"), lalu <i>change</i> (belajar bangun subuh, makan terjadwal), dan akhirnya <i>refreeze</i> (semua jadi kebiasaan). Kesalahan umum: memaksa <i>refreeze</i> tanpa melewati <i>change</i> yang dibimbing — hasilnya perlawanan atau kepura-puraan.</p>
+
+<h4>1.1.4 Habit Loop — Duhigg (2012)</h4>
+<p>Charles Duhigg merumuskan bahwa setiap kebiasaan bekerja lewat siklus <b>cue (pemicu) → routine (perilaku) → reward (hadiah)</b>. Membangun ritme pesantren berarti "memprogram" banyak habit loop baru: pemicu "adzan subuh" → rutinitas "bangun &amp; wudhu" → hadiah "rasa tenang &amp; pujian teman". Ketika reward-nya positif dan konsisten, rutinitas menjadi otomatis dalam 21–66 hari (Phillippa Lally, 2009). Guru BK membantu santri merancang pemicu dan hadiah yang realistis.</p>
+
+<div class="box dalil">
+  <h4>🕌 Landasan Al-Qur'an &amp; Hadits</h4>
+  <p><b>1. Teladan Akulturasi: Muhajirin &amp; Anshar — QS. Al-Hasyr: 9</b></p>
+  <div class="ar">وَالَّذِينَ تَبَوَّءُوا الدَّارَ وَالْإِيمَانَ مِن قَبْلِهِمْ يُحِبُّونَ مَنْ هَاجَرَ إِلَيْهِمْ وَلَا يَجِدُونَ فِي صُدُورِهِمْ حَاجَةً مِّمَّا أُوتُوا وَيُؤْثِرُونَ عَلَىٰ أَنفُسِهِمْ وَلَوْ كَانَ بِهِمْ خَصَاصَةٌ</div>
+  <p class="tr">"Dan orang-orang (Anshar) yang telah menempati kota Madinah dan telah beriman sebelum (kedatangan) mereka (Muhajirin), mereka mencintai orang yang berhijrah ke tempat mereka, dan mereka tidak menaruh keinginan dalam hati mereka terhadap apa yang diberikan kepada Muhajirin; dan mereka mengutamakan (Muhajirin) atas diri mereka sendiri, sekalipun mereka dalam kesusahan."</p>
+  <p class="src">📌 Ini adalah "model induk" adaptasi budaya: kaum Muhajirin beradaptasi ke budaya Madinah, dan kaum Anshar menyambut tanpa memaksakan "meninggalkan budaya Makkah". Di pesantren, senior = Anshar, santri baru = Muhajirin.</p>
+  <p style="margin-top:14px"><b>2. Tolong-Menolong dalam Kebaikan — QS. Al-Maidah: 2</b></p>
+  <div class="ar">وَتَعَاوَنُوا عَلَى الْبِرِّ وَالتَّقْوَىٰ وَلَا تَعَاوَنُوا عَلَى الْإِثْمِ وَالْعُدْوَانِ</div>
+  <p class="tr">"Dan tolong-menolonglah kamu dalam (mengerjakan) kebajikan dan takwa, dan jangan tolong-menolong dalam berbuat dosa dan permusuhan."</p>
+  <p class="src">📌 Dasar ta'awun: membantu teman beradaptasi adalah kebaikan; mengejek budaya asal teman adalah permusuhan.</p>
+  <p style="margin-top:14px"><b>3. Persaudaraan Lintas Suku — QS. Al-Hujurat: 10 &amp; 13</b></p>
+  <div class="ar">إِنَّمَا الْمُؤْمِنُونَ إِخْوَةٌ</div>
+  <p class="tr">"Sesungguhnya orang-orang mukmin itu bersaudara."</p>
+  <p class="src">📌 "Lita'arafu" (QS. Al-Hujurat: 13) menegaskan perbedaan suku/bahasa adalah sarana saling mengenal, bukan alasan saling merendahkan.</p>
+  <p style="margin-top:14px"><b>4. Menyempurnakan Akhlak — Hadits Riwayat Ahmad</b></p>
+  <div class="ar">إِنَّمَا بُعِثْتُ لِأُتَمِّمَ صَالِحَ الْأَخْلَاقِ</div>
+  <p class="tr">"Sesungguhnya aku diutus untuk menyempurnakan akhlak."</p>
+  <p class="src">📌 Tujuan akhir adaptasi budaya pesantren bukan sekadar "ikut aturan", melainkan menyempurnakan akhlak lintas budaya.</p>
+  <p style="margin-top:14px"><b>5. Menghormati Tetangga — Hadits Riwayat Bukhari–Muslim</b></p>
+  <div class="ar">مَنْ كَانَ يُؤْمِنُ بِاللَّهِ وَالْيَوْمِ الْآخِرِ فَلْيُكْرِمْ جَارَهُ</div>
+  <p class="tr">"Barangsiapa beriman kepada Allah dan hari akhir, hendaklah ia memuliakan tetangganya."</p>
+  <p class="src">📌 Di asrama, "tetangga" = teman sekamar. Memuliakan mereka adalah ibadah, termasuk menghormati perbedaan budaya mereka.</p>
+  <p style="margin-top:14px"><b>6. Perumpamaan Satu Tubuh — Hadits Riwayat Bukhari–Muslim</b></p>
+  <div class="ar">مَثَلُ الْمُؤْمِنِينَ فِي تَوَادِّهِمْ وَتَرَاحُمِهِمْ وَتَعَاطُفِهِمْ مَثَلُ الْجَسَدِ إِذَا اشْتَكَى مِنْهُ عُضْوٌ تَدَاعَى لَهُ سَائِرُ الْجَسَدِ بِالسَّهَرِ وَالْحُمَّى</div>
+  <p class="tr">"Perumpamaan orang-orang mukmin dalam saling mencintai, mengasihi, dan menyayangi bagaikan satu tubuh; bila satu anggota sakit, seluruh tubuh ikut merasakan demam dan tidak bisa tidur."</p>
+  <p class="src">📌 Santri yang kesulitan beradaptasi adalah "anggota tubuh yang sakit" — komunitas pesantren wajib ikut merasakan dan menolong, bukan menghakimi.</p>
+</div>
+
+<div class="video">
+  <div class="ph"><span>▶️</span>Video: Kisah Muhajirin–Anshar sebagai Model Adaptasi Budaya</div>
+  <p><small><i>Sumber: Youtube / Kanal Pendidikan — (ganti dengan embed video Anda)</i></small></p>
+</div>
+
+<h3>1.2 Komponen Layanan Pertemuan Keempat</h3>
+<p>Merujuk struktur ASCA, pertemuan 4 dijabarkan menjadi empat komponen kegiatan yang saling terkait.</p>
+
+<h4>1.2.1 Psikoedukasi: Memahami Culture Shock &amp; Ritme Pesantren</h4>
+<p>Santri diajak mengenali bahwa rasa "aneh", "lelah", dan "ingin menyerah" adalah <b>gejala normal</b> tahap <i>crisis</i>, bukan tanda kegagalan. Guru BK memetakan <b>ritme harian pesantren</b> sebagai "jam kolektif" dan menjelaskan logika di baliknya (mengapa bangun subuh, mengapa makan bersama, mengapa ada muraja'ah malam) — agar santri paham <i>hikmah</i>, bukan sekadar <i>aturan</i>.</p>
+<div class="table-scroll"><table>
+<tr><th>Waktu</th><th>Aktivitas Ritme Pesantren</th><th>Nilai yang Dibentuk</th></tr>
+<tr><td>03.30–04.30</td><td>Tahajud, qiyamul lail, muraja'ah</td><td>Kedekatan spiritual, ketenangan</td></tr>
+<tr><td>04.30–05.30</td><td>Subuh berjamaah, dzikir pagi, setoran hafalan</td><td>Kedisiplinan, amanah hafalan</td></tr>
+<tr><td>05.30–07.00</td><td>Merapikan kamar, mandi, sarapan, jalan ke kelas</td><td>Mandiri, tanggung jawab, adab makan</td></tr>
+<tr><td>07.00–13.00</td><td>Belajar di sekolah/madrasah</td><td>Akademik, komitmen belajar</td></tr>
+<tr><td>13.00–15.30</td><td>Zuhur berjamaah, istirahat, makan siang</td><td>Manajemen energi, ukhuwah</td></tr>
+<tr><td>15.30–17.30</td><td>Kegiatan asrama, olahraga, ekstrakurikuler</td><td>Kesehatan, bakat, teamwork</td></tr>
+<tr><td>17.30–19.30</td><td>Maghrib berjamaah, kajian, makan malam, Isya</td><td>Ilmu, adab, syukur</td></tr>
+<tr><td>19.30–21.30</td><td>Belajar malam, muhasabah, tidur</td><td>Refleksi, kemandirian, istirahat</td></tr>
+</table></div>
+
+<h4>1.2.2 Strategi Akulturasi: "Jaga Akar, Tumbuh di Tanah Baru"</h4>
+<p>Santri diajak memilih strategi <b>integration</b> secara sadar melalui kegiatan <b>"Pohon Budaya"</b>: akar = budaya asal (bahasa, tradisi, makanan, nilai keluarga); batang &amp; daun = nilai pesantren yang diadopsi (disiplin, kemandirian, ukhuwah). Santri menuliskan: "Apa dari rumah yang akan kubawa?" dan "Apa dari pesantren yang akan kutanam?" Ini menumbuhkan rasa bangga sekaligus keterbukaan.</p>
+<div class="box case">
+  <h4>📖 Studi Kasus 2: "Beda Dialek, Beda Sopan Santun"</h4>
+  <p>Sari, santri asal NTT, terbiasa bicara dengan volume lantang dan gestur ekspresif. Di pesantren yang didominasi budaya Jawa, ia dianggap "kasar" dan "tidak sopan" oleh beberapa teman karena volume suaranya. Sari tersinggung dan menarik diri (risiko <i>separation</i>). Guru BK mengadakan sesi <b>"Bahasa Tubuh Kita"</b>: setiap santri mempresentasikan cara sopan santun di daerahnya. Ternyata "sopan" punya banyak wajah. Sari belajar menyesuaikan volume di kelas, teman-temannya belajar menghargai ekspresi Sari. Kasus berubah menjadi <b>laboratorium ukhuwah</b>.</p>
+  <p><b>Pembelajaran:</b> Konflik budaya sering lahir dari <i>asumsi</i> "caraku yang benar". Dialog lintas budaya memecah asumsi itu.</p>
+</div>
+
+<h4>1.2.3 Membangun Kebiasaan Baru dengan Habit Loop</h4>
+<p>Santri merancang <b>"Rencana Ritme Pribadi"</b> menggunakan siklus Duhigg: pilih <b>1 kebiasaan</b> yang paling berat (mis. bangun subuh), tentukan <b>cue</b> (alarm + letakkan sandal di dekat kasur), <b>routine</b> (bangun, wudhu, minum air), dan <b>reward</b> (checklist harian + pujian teman buddy). Kebiasaan lain ditambahkan bertahap setelah yang pertama stabil. Prinsip: <b>satu per satu, konsisten lebih penting daripada cepat</b>.</p>
+<div class="box case">
+  <h4>📖 Studi Kasus 3: "Sistem Buddy Anshar–Muhajirin"</h4>
+  <p>Untuk membantu Dimas (Studi Kasus 1), guru BK memasangkannya dengan Fajar, santri senior asal daerah yang sama yang <i>pernah</i> mengalami kesulitan bangun subuh. Fajar menjadi "Anshar": membangunkan Dimas dengan cara yang ia pelajari dulu (bukan bentakan, tapi ajakan ke masjid). Karena Fajar "pernah di posisi itu", saran-nya diterima Dimas. Setelah 1 bulan, Dimas tidak hanya bangun, tetapi mulai membangunkan santri baru lain.</p>
+  <p><b>Pembelajaran:</b> Peer modeling + empati senior = akulturasi tercepat. Santri yang berhasil beradaptasi menjadi "Anshar" berikutnya — siklus kebaikan yang berkelanjutan.</p>
+</div>
+
+<h4>1.2.4 Refleksi &amp; Perayaan Kemajuan (Satisfaction ASCA)</h4>
+<p>Di akhir sesi, santri melakukan <b>muhasabah ritme</b>: "Kebiasaan apa yang sudah mulai terasa ringan?" dan "Apa yang masih berat?" Guru BK mengapresiasi <b>setiap kemajuan kecil</b> (sesuai prinsip <i>Satisfaction</i> Keller) — mis. "Alhamdulillah, minggu ini kamu berhasil bangun subuh 5x!" Apresiasi mengunci <i>refreeze</i> (Lewin) dan memperkuat <i>reward</i> (Duhigg), sehingga kebiasaan baru bertahan.</p>
+
+<h3>1.3 Tabel Perbandingan</h3>
+<h4>1.3.1 Ritme Hidup: Rumah vs Pesantren</h4>
+<div class="table-scroll"><table>
+<tr><th>Aspek</th><th>🏠 Ritme di Rumah</th><th>🕌 Ritme di Pesantren</th></tr>
+<tr><td>Bangun pagi</td><td>Beberapa — tergantung kebiasaan keluarga</td><td>Terjadwal — subuh berjamaah sebagai "jam nol"</td></tr>
+<tr><td>Makan</td><td>Waktu bebas, menu sesuai selera</td><td>Terjadwal, makan bersama, menu seragam</td></tr>
+<tr><td>Tidur malam</td><td>Bebas, sering larut (gawai/TV)</td><td>Terjadwal, ada piket &amp; lampu dimatikan</td></tr>
+<tr><td>Kebersihan</td><td>Sering dibantu orang tua/ART</td><td>Mandiri — cuci baju, rapikan kamar sendiri</td></tr>
+<tr><td>Aturan</td><td>Longgar, fleksibel, kasual</td><td>Jelas, konsisten, ada konsekuensi &amp; reward</td></tr>
+<tr><td>Sosial</td><td>Terbatas pada keluarga &amp; tetangga</td><td>Padat — hidup bersama 24 jam dengan banyak karakter</td></tr>
+<tr><td>Bahasa</td><td>Bahasa daerah / rumah</td><td>Campuran — bahasa Indonesia, Arab, daerah, pesantren</td></tr>
+</table></div>
+
+<h4>1.3.2 Empat Tahap Culture Shock (Oberg) + Respons BK</h4>
+<div class="table-scroll"><table>
+<tr><th>Tahap</th><th>Gejala</th><th>Respons BK</th></tr>
+<tr><td>1. Honeymoon</td><td>Antusias, semua terasa baru &amp; seru</td><td>Manfaatkan untuk membangun kebiasaan awal &amp; hubungan</td></tr>
+<tr><td>2. Crisis/Frustration</td><td>Merasa "aneh", lelah, mudah marah, ingin menyerah</td><td>Normalisasi, dengarkan, beri strategi bertahap, jangan menghukum</td></tr>
+<tr><td>3. Adjustment</td><td>Mulai paham aturan &amp; ritme, muncul teman dekat</td><td>Penguatan, beri peran kecil, rayakan kemajuan</td></tr>
+<tr><td>4. Mastery</td><td>Merasa "ini rumahku", bisa membantu orang lain</td><td>Jadikan mentor/buddy bagi santri baru (Anshar)</td></tr>
+</table></div>
+
+<h4>1.3.3 Dampak 4 Strategi Akulturasi (Berry) pada Santri</h4>
+<div class="table-scroll"><table>
+<tr><th>Strategi</th><th>Sikap Santri</th><th>Hasil Adaptasi</th><th>Peran Guru BK</th></tr>
+<tr><td>Integration</td><td>Bangga akar + terbuka nilai baru</td><td>Sehat, resilient, diterima</td><td>Dorong lewat Pohon Budaya</td></tr>
+<tr><td>Assimilation</td><td>Menolak budaya asal, melebur total</td><td>Cepat diterima tapi rawan krisis identitas</td><td>Ingatkan untuk tetap menghargai asal</td></tr>
+<tr><td>Separation</td><td>Menolak budaya pesantren, hanya dengan sesama daerah</td><td>Lambat adaptasi, terisolasi</td><td>Mediasi lintas budaya, buddy</td></tr>
+<tr><td>Marginalization</td><td>Terasing dari dua budaya</td><td>Rawan depresi, putus sekolah</td><td>Intervensi intensif, rujukan psikolog</td></tr>
+</table></div>
+
+<div class="box tips">
+  <h4>💡 Tips Praktis untuk Guru BK</h4>
+  <ul class="plain">
+    <li><b>Normalisasi lebih dulu:</b> "Wajar kok merasa berat di bulan pertama" — menurunkan kecemasan sebelum memberi solusi.</li>
+    <li><b>Perubahan bertahap (Lewin):</b> jangan minta santri berubah total sekaligus; satu kebiasaan per minggu.</li>
+    <li><b>Sistem buddy Anshar–Muhajirin:</b> pasangkan santri baru dengan senior yang pernah melewati kesulitan serupa.</li>
+    <li><b>Rancang reward yang bermakna:</b> pujian, tanggung jawab kecil, atau waktu untuk hobi — bukan sekadar hadiah materi.</li>
+    <li><b>Rayakan keberagaman:</b> adakan "Festival Budaya Santri" — setiap daerah menampilkan makanan, tarian, dan cara menghormat.</li>
+    <li><b>Pantau W-curve:</b> antisipasi guncangan ulang saat Ramadan, naik kelas, atau konflik kamar.</li>
+  </ul>
+</div>
+
+<div class="box warn">
+  <h4>⚠️ Kesalahan yang Sering Terjadi</h4>
+  <ul class="plain">
+    <li>Memaksa "sami'na wa atha'na" sebagai kepatuhan buta tanpa penjelasan hikmah — melahirkan perlawanan tersembunyi.</li>
+    <li>Menertawakan aksen, bahasa, atau tradisi daerah santri — memicu <i>separation/marginalization</i>.</li>
+    <li>Menghukum santri yang belum bisa mengikuti ritme (mis. ketiduran) tanpa memahami ini tahap <i>crisis</i>.</li>
+    <li>Memaksakan perubahan total dalam satu malam — mengabaikan prinsip <i>unfreeze–change–refreeze</i>.</li>
+    <li>Menganggap semua santri punya kecepatan adaptasi sama — padahal latar budaya berbeda.</li>
+    <li>Tidak melibatkan senior/teman sebaya sebagai "Anshar" — guru BK bekerja sendirian.</li>
+  </ul>
+</div>
+
+<div class="video">
+  <div class="ph"><span>▶️</span>Video: Merancang Habit Loop &amp; Festival Budaya Santri</div>
+  <p><small><i>Sumber: Youtube / Kanal Pendidikan — (ganti dengan embed video Anda)</i></small></p>
+</div>
+
+<h3>1.4 Kesimpulan</h3>
+<p>Pertemuan keempat menegaskan bahwa <b>adaptasi budaya adalah proses, bukan peristiwa</b>. Dengan teori <b>Culture Shock Oberg</b>, guru BK memahami naik-turunnya emosi santri sebagai kurva yang wajar; dengan <b>Model Akulturasi Berry</b>, santri diarahkan menuju <i>integration</i> — menjaga akar sekaligus tumbuh di tanah baru; dengan <b>Lewin</b> dan <b>Duhigg</b>, perubahan ritme dirancang bertahap melalui habit loop yang realistis.</p>
+<p>Landasan Al-Qur'an dan Sunnah memperkuat semuanya: kisah <b>Muhajirin–Anshar</b> (QS. Al-Hasyr: 9) adalah model agung akulturasi — saling menerima tanpa memaksakan keseragaman; <b>ta'awun</b> (QS. Al-Maidah: 2) dan <b>ukhuwah</b> (QS. Al-Hujurat: 10) menjadi perekat; serta hadits <b>"satu tubuh"</b> mengingatkan bahwa kesulitan adaptasi seorang santri adalah tanggung jawab seluruh komunitas pesantren. Santri yang berhasil beradaptasi secara budaya akan menjadi pribadi yang <b>fleksibel, toleran, dan berakhlak</b> — siap melanjutkan ke Bab 3 tentang kemandirian.</p>
+
+<h3>📚 Daftar Pustaka</h3>
+<ul class="plain">
+  <li>American School Counselor Association. (2019). <i>The ASCA National Model: A Framework for School Counseling Programs</i> (4th ed.). Alexandria, VA: ASCA.</li>
+  <li>American School Counselor Association. (2022). <i>ASCA Mindsets &amp; Behaviors for Student Success.</i> Alexandria, VA: ASCA.</li>
+  <li>Berry, J. W. (1997). Immigration, acculturation, and adaptation. <i>Applied Psychology, 46</i>(1), 5–34.</li>
+  <li>Duhigg, C. (2012). <i>The Power of Habit: Why We Do What We Do in Life and Business.</i> New York: Random House.</li>
+  <li>Hofstede, G. (2001). <i>Culture's Consequences: Comparing Values, Behaviors, Institutions, and Organizations Across Nations.</i> Thousand Oaks: Sage.</li>
+  <li>Lally, P., et al. (2010). How are habits formed: Modelling habit formation in the real world. <i>European Journal of Social Psychology, 40</i>(6), 998–1009.</li>
+  <li>Lewin, K. (1951). <i>Field Theory in Social Science.</i> New York: Harper &amp; Row.</li>
+  <li>Oberg, K. (1960). Cultural shock: Adjustment to new cultural environments. <i>Practical Anthropology, 7</i>(4), 177–182.</li>
+  <li>Prayitno &amp; Amti, E. (2004). <i>Dasar-Dasar Bimbingan dan Konseling.</i> Jakarta: Rineka Cipta.</li>
+  <li>Yusuf, S. &amp; Nurihsan, J. (2010). <i>Landasan Bimbingan dan Konseling.</i> Bandung: PT Remaja Rosdakarya.</li>
+  <li>Al-Qur'an Al-Karim (QS. Al-Hasyr: 9; Al-Maidah: 2; Al-Hujurat: 10, 13).</li>
+  <li>Imam Bukhari &amp; Muslim. <i>Shahih</i> (hadits tetangga, satu tubuh); Imam Ahmad (hadits akhlak).</li>
+  <li>Erizon, T. M. (2026). <i>Buku Bimbingan dan Konseling.</i> SMP IT ABI Center.</li>
+</ul>
+
+<div class="pager">
+  <a class="btn btn-outline" href="3.html">← Pertemuan 3</a>
+  <a class="btn btn-dark" href="#top">↑ Ke Atas</a>
+  <a class="btn btn-green" href="5.html">Pertemuan 5: Mengenal Diri Sendiri →</a>
+</div>
+
+<!-- =================== UJI FORMATIF =================== -->
+<section id="uji"><div class="wrap">
+  <div class="quiz-card">
+    <div class="quiz-head">
+      <h2>📋 Uji Formatif 4: Adaptasi Budaya Pesantren — Menyesuaikan Ritme Hidup di Asrama</h2>
+      <p>📝 Bagian A: Pilihan Ganda (10 soal, skor 10/soal) &nbsp;|&nbsp; ✍️ Bagian B: Essay (5 soal, skor 20/soal)<br>
+      📚 Materi: Culture Shock (Oberg), Akulturasi (Berry), Lewin, Habit Loop (Duhigg), dalil Muhajirin–Anshar</p>
+    </div>
+    <div class="warnline">⚠️ Mohon lengkapi semua data dan jawaban terlebih dahulu sebelum mengirim!</div>
+
+    <form id="quizForm" onsubmit="return false">
+      <fieldset>
+        <legend>👤 Data Santri / Peserta</legend>
+        <div class="grid2">
+          <div><label class="f">* Nama Lengkap</label><input class="t" id="nama" required placeholder="Nama lengkap Anda"></div>
+          <div><label class="f">* NIS / NISN</label><input class="t" id="nis" required placeholder="Nomor induk santri"></div>
+          <div><label class="f">* Kelas / Rombel</label><input class="t" id="kelas" required placeholder="Contoh: VII A"></div>
+          <div><label class="f">Asrama / Kamar</label><input class="t" id="asrama" placeholder="Contoh: Asrama Al-Fatih / Kamar 7"></div>
+          <div><label class="f">Wali Kelas / Musyrif</label><input class="t" id="wali" placeholder="Nama wali kelas / musyrif"></div>
+          <div><label class="f">📅 Tanggal Ujian</label><input class="t" type="date" id="tanggal"></div>
+          <div><label class="f">Semester</label>
+            <select class="t" id="semester">
+              <option>Semester 1 (Ganjil)</option><option>Semester 2 (Genap)</option>
+              <option>Semester 3 (Ganjil)</option><option>Semester 4 (Genap)</option>
+              <option>Semester 5 (Ganjil)</option><option>Semester 6 (Genap)</option>
+            </select>
+          </div>
+          <div><label class="f">Guru BK</label><input class="t" id="gurubk" value="Teguh Maulana Erizon"></div>
+        </div>
+      </fieldset>
+
+      <fieldset>
+        <legend>📋 Bagian A – Pilihan Ganda</legend>
+        <div id="pgArea"></div>
+      </fieldset>
+
+      <fieldset>
+        <legend>✍️ Bagian B – Essay</legend>
+        <div id="esArea"></div>
+      </fieldset>
+
+      <div class="result" id="result">
+        <div class="score-circle" id="circle"><span id="scoreNum">0</span><small>SKOR PG /100</small></div>
+        <div class="detail" id="scoreDetail">Bagian A (PG): 0/100 | Bagian B (Essay): dinilai Guru BK</div>
+        <div class="status" id="status"></div>
+      </div>
+
+      <div class="actions" id="cta-print">
+        <button class="btn btn-gold" type="button" onclick="submitAll()">✉️ KIRIM JAWABAN &amp; LIHAT HASIL</button>
+        <button class="btn btn-dark" type="button" onclick="downloadPDF()">📥 UNDUH PDF LENGKAP</button>
+        <button class="btn btn-outline" type="button" onclick="downloadScore()">📊 UNDUH SKOR SAJA</button>
+        <button class="btn btn-green" type="button" onclick="sendEmail()">✉️ KIRIM EMAIL GURU BK</button>
+        <button class="btn btn-red" type="button" onclick="resetAll()">🔄 MULAI ULANG</button>
+      </div>
+    </form>
+  </div>
+</div></section>
+
+</div></section>
+
+<footer>
+  © 2026 Teguh Maulana Erizon — SMP IT ABI Center |
+  <a href="mailto:teguhmaulana32@gmail.com">teguhmaulana32@gmail.com</a><br>
+  <i>"Membimbing adalah menanam adab, memanen akhlak."</i>
+</footer>
+
+<script>
+/* =====================================================================
+   KONFIGURASI EMAIL — formSubmit.co
+   ⚠️ CATATAN: Pengiriman PERTAMA akan memicu email aktivasi dari
+   formSubmit ke teguhmaulana32@gmail.com. Klik tombol aktivasi
+   satu kali, setelah itu semua hasil ujian masuk sebagai email baru
+   berformat tabel rapi.
+   ===================================================================== */
+const EMAIL = "teguhmaulana32@gmail.com";
+const SUBJECT = "📩 Hasil Uji Formatif Pertemuan 4 — Buku BK Pesantren (ABI Center)";
+
+/* ---------- BANK SOAL ---------- */
+const PG = [
+ {q:"Istilah 'culture shock' pertama kali diperkenalkan oleh...", o:["John Berry","Kalervo Oberg","Kurt Lewin","Charles Duhigg"], a:1},
+ {q:"Menurut Oberg (1960), tahap PERTAMA culture shock adalah...", o:["Crisis/Frustration","Adjustment","Honeymoon","Mastery"], a:2},
+ {q:"Strategi akulturasi Berry (1997) yang paling SEHAT bagi santri adalah...", o:["Assimilation","Separation","Marginalization","Integration"], a:3},
+ {q:"Kisah adaptasi budaya teladan dalam Al-Qur'an, ketika kaum Muhajirin diterima kaum Anshar, terdapat dalam...", o:["QS. Al-Maidah: 2","QS. Al-Hasyr: 9","QS. Ar-Ra'd: 28","QS. Al-Insyirah: 5"], a:1},
+ {q:"Siklus kebiasaan (habit loop) menurut Duhigg (2012) terdiri dari...", o:["Pemicu–Perilaku–Hadiah","Rencana–Kerja–Nilai","Cue–Routine–Reward","a dan c benar"], a:3},
+ {q:"Model perubahan Lewin (1951) yang benar urutannya adalah...", o:["Change–Unfreeze–Refreeze","Refreeze–Change–Unfreeze","Unfreeze–Change–Refreeze","Unfreeze–Refreeze–Change"], a:2},
+ {q:"Perumpamaan 'orang mukmin bagaikan satu tubuh' (HR. Bukhari–Muslim) dalam konteks adaptasi budaya bermakna...", o:["Semua santri harus sama","Kesulitan satu santri adalah tanggung jawab bersama","Santri harus meniru senior","Budaya daerah dilarang"], a:1},
+ {q:"Dalam konteks pesantren, senior yang membantu santri baru beradaptasi paling tepat disebut sebagai...", o:["Muhajirin","Anshar","Pengasuh","Wali"], a:1},
+ {q:"QS. Al-Maidah: 2 memerintahkan ta'awun (tolong-menolong) dalam hal...", o:["Kebaikan dan takwa","Perdagangan","Persaingan","Kepentingan pribadi"], a:0},
+ {q:"Kesalahan yang HARUS DIHINDARI guru BK dalam menangani culture shock santri adalah...", o:["Normalisasi perasaan","Perubahan bertahap","Menghukum santri yang belum bisa mengikuti ritme","Sistem buddy"], a:2}
+];
+const ES = [
+ "Jelaskan 4 tahap culture shock menurut Oberg dan petakan pada pengalaman santri selama 3 bulan pertama di pesantren!",
+ "Terapkan model akulturasi Berry (integration, assimilation, separation, marginalization) pada santri dari daerah berbeda! Mengapa integration paling sehat?",
+ "Rancang 'Rencana Ritme Pribadi' untuk santri yang kesulitan bangun subuh menggunakan siklus habit loop Duhigg (cue–routine–reward)!",
+ "Analisis kisah Muhajirin–Anshar (QS. Al-Hasyr: 9) sebagai model akulturasi! Bagaimana mengimplementasikannya dalam sistem buddy di pesantren?",
+ "Bandingkan ritme hidup di rumah dan di pesantren! Jelaskan tantangan psikologis adaptasi budaya dan peran guru BK dalam mendukung santri!"
+];
+
+/* ---------- RENDER SOAL ---------- */
+const pgArea=document.getElementById('pgArea'), esArea=document.getElementById('esArea');
+PG.forEach((p,i)=>{
+  let h=`<div class="q" id="q${i}"><div class="qt">${i+1}. ${p.q}</div>`;
+  p.o.forEach((op,j)=>{h+=`<label class="opt"><input type="radio" name="pg${i}" value="${j}"> ${String.fromCharCode(97+j)}. ${op}</label>`});
+  h+=`<div class="fb" id="fb${i}"></div></div>`; pgArea.innerHTML+=h;
+});
+ES.forEach((q,i)=>{esArea.innerHTML+=`<div class="q"><div class="qt">${i+1}. ${q}</div><textarea class="t" id="es${i}" placeholder="Tuliskan jawaban Anda (min. 10 karakter)..."></textarea></div>`});
+document.getElementById('tanggal').valueAsDate=new Date();
+
+/* ---------- VALIDASI ---------- */
+function validate(show){
+  let miss=[];
+  if(!nama.value.trim())miss.push("Nama"); if(!nis.value.trim())miss.push("NIS"); if(!kelas.value.trim())miss.push("Kelas");
+  let pgUn=0; PG.forEach((_,i)=>{if(!document.querySelector(`input[name="pg${i}"]:checked`))pgUn++;});
+  if(pgUn)miss.push(`${pgUn} soal PG belum dijawab`);
+  let esUn=0; ES.forEach((_,i)=>{if(document.getElementById('es'+i).value.trim().length<10)esUn++;});
+  if(esUn)miss.push(`${esUn} essay belum diisi lengkap`);
+  if(miss.length&&show)alert("⚠️ Mohon lengkapi:\n• "+miss.join("\n• "));
+  return miss.length===0;
+}
+
+/* ---------- SKOR ---------- */
+let skorPG=null;
+function score(){
+  let c=0;
+  PG.forEach((p,i)=>{
+    const sel=document.querySelector(`input[name="pg${i}"]:checked`);
+    const box=document.getElementById('q'+i);
+    box.classList.add('done');
+    box.querySelectorAll('.opt').forEach((lb,j)=>{
+      lb.classList.remove('correct','wrong');
+      if(j===p.a)lb.classList.add('correct');
+      if(sel&&+sel.value===j&&j!==p.a)lb.classList.add('wrong');
+    });
+    const fb=document.getElementById('fb'+i);
+    if(sel&&+sel.value===p.a){c++;fb.textContent="✅ Benar (+10)";fb.style.color="var(--green)";}
+    else{fb.textContent="❌ Kurang tepat — jawaban: "+String.fromCharCode(97+p.a)+". "+p.o[p.a];fb.style.color="var(--red)";}
+  });
+  skorPG=c*10;
+  document.getElementById('result').style.display='block';
+  document.getElementById('scoreNum').textContent=skorPG;
+  document.getElementById('scoreDetail').textContent=`Bagian A (PG): ${skorPG}/100 | Bagian B (Essay): dinilai Guru BK | Benar ${c} dari 10 soal`;
+  document.getElementById('circle').style.background=`conic-gradient(var(--gold) ${skorPG*3.6}deg, #e5ded2 0)`;
+  document.getElementById('result').scrollIntoView({behavior:'smooth',block:'center'});
+}
+
+/* ---------- DATA ---------- */
+function collect(){
+  const d={_subject:SUBJECT,_template:"table",_captcha:"false",
+    "Nama":nama.value,"NIS":nis.value,"Kelas":kelas.value,"Asrama/Kamar":asrama.value,
+    "Wali/Musyrif":wali.value,"Tanggal":tanggal.value,"Semester":semester.value,"Guru BK":gurubk.value,
+    "Skor PG (dari 100)":skorPG??""};
+  PG.forEach((p,i)=>{const s=document.querySelector(`input[name="pg${i}"]:checked`);
+    d[`PG-${i+1}`]=s?`${p.o[s.value]} ${+s.value===p.a?'✔':'✘ (jwb: '+p.o[p.a]+')'}`:'(kosong)';});
+  ES.forEach((q,i)=>{d[`Essay-${i+1}`]=document.getElementById('es'+i).value;});
+  return d;
+}
+
+/* ---------- KIRIM EMAIL (formSubmit.co AJAX) ---------- */
+function sendEmail(force){
+  if(skorPG===null){score();}
+  if(!validate(true))return;
+  const st=document.getElementById('status');
+  st.className='status'; st.style.display='none';
+  const fd=new FormData();
+  Object.entries(collect()).forEach(([k,v])=>fd.append(k,v));
+  st.className='status'; st.textContent='⏳ Mengirim ke email guru BK...'; st.style.display='block';
+  fetch(`https://formsubmit.co/ajax/${EMAIL}`,{method:'POST',body:fd})
+   .then(r=>r.json()).then(()=>{
+     st.className='status ok'; st.textContent='✅ Jawaban terkirim sebagai email baru ke '+EMAIL;
+   }).catch(()=>{
+     st.className='status err'; st.textContent='❌ Gagal mengirim. Pastikan koneksi internet / aktivasi formSubmit sudah dilakukan.';
+   });
+}
+function submitAll(){ if(!validate(true))return; score(); sendEmail(); }
+
+/* ---------- UNDUH PDF (jendela cetak → Save as PDF) ---------- */
+function downloadPDF(){
+  if(!validate(true))return; if(skorPG===null)score();
+  const d=collect();
+  let rows=''; Object.entries(d).forEach(([k,v])=>{if(!k.startsWith('_'))rows+=`<tr><td><b>${k}</b></td><td>${String(v).replace(/\n/g,'<br>')||'-'}</td></tr>`;});
+  const w=window.open('','_blank');
+  w.document.write(`<html><head><title>Uji Formatif 4 - ${d['Nama']}</title><style>
+    body{font-family:Arial;padding:30px;color:#222}h1{color:#0b6e4f}table{width:100%;border-collapse:collapse;font-size:13px}
+    td,th{border:1px solid #999;padding:8px}th{background:#06342a;color:#e0a82e}</style></head><body>
+    <h1>Uji Formatif 4 — Buku Bimbingan &amp; Konseling</h1><p>SMP IT ABI Center • Pertemuan 4: Adaptasi Budaya Pesantren</p>
+    <table><tr><th colspan="2">Hasil Ujian</th></tr>${rows}</table>
+    <p style="margin-top:20px;font-size:12px">Dokumen ini dihasilkan otomatis dari e-book. Gunakan "Print → Save as PDF".</p>
+    </body></html>`);
+  w.document.close(); w.focus(); setTimeout(()=>w.print(),400);
+}
+
+/* ---------- UNDUH SKOR (TXT) ---------- */
+function downloadScore(){
+  if(skorPG===null){if(!validate(true))return; score();}
+  const d=collect();
+  const txt=`HASIL UJI FORMATIF 4 — Buku BK Pesantren\n${'='.repeat(40)}\nNama: ${d['Nama']} | NIS: ${d['NIS']} | Kelas: ${d['Kelas']}\nSkor PG: ${skorPG}/100\nEssay: dinilai Guru BK\nTanggal: ${d['Tanggal']}`;
+  const a=document.createElement('a');
+  a.href=URL.createObjectURL(new Blob([txt],{type:'text/plain'}));
+  a.download=`Skor_Uji4_${d['Nama'].replace(/\s+/g,'_')}.txt`; a.click();
+}
+
+/* ---------- RESET ---------- */
+function resetAll(){
+  if(!confirm('Mulai ulang ujian? Semua jawaban akan terhapus.'))return;
+  document.getElementById('quizForm').reset();
+  document.querySelectorAll('.q').forEach(b=>b.classList.remove('done'));
+  document.querySelectorAll('.opt').forEach(o=>o.classList.remove('correct','wrong'));
+  document.getElementById('result').style.display='none'; skorPG=null;
+  document.getElementById('tanggal').valueAsDate=new Date();
+  window.scrollTo({top:document.getElementById('uji').offsetTop-70,behavior:'smooth'});
+}
+</script>
+</body>
+</html>

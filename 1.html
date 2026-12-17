@@ -1,0 +1,549 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Pertemuan 1 — Peran BK di Pesantren: Menyapa Santri Baru & Membangun Kepercayaan | Buku BK</title>
+<style>
+  :root{
+    --green:#0b6e4f; --dark:#06342a; --gold:#e0a82e; --cream:#faf6ef;
+    --ink:#22302c; --muted:#5c6f68; --line:#e5ded2; --red:#b3402f;
+  }
+  *{margin:0;padding:0;box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{font-family:'Segoe UI',system-ui,-apple-system,sans-serif;color:var(--ink);background:var(--cream);line-height:1.75}
+  a{color:var(--green);text-decoration:none}
+  .wrap{max-width:1000px;margin:0 auto;padding:0 22px}
+
+  header{position:sticky;top:0;z-index:50;background:var(--dark);box-shadow:0 2px 14px rgba(0,0,0,.25)}
+  .nav{display:flex;justify-content:space-between;align-items:center;padding:12px 22px;max-width:1000px;margin:0 auto;flex-wrap:wrap;gap:8px}
+  .brand{color:#fff;font-weight:700}
+  .brand span{color:var(--gold)}
+  nav ul{display:flex;gap:16px;list-style:none;flex-wrap:wrap}
+  nav a{color:#dfe9e4;font-size:.9rem}
+  nav a:hover{color:var(--gold)}
+
+  .hero{background:linear-gradient(135deg,var(--dark),var(--green));color:#fff;padding:56px 0 64px;text-align:center}
+  .hero .badge{display:inline-block;background:var(--gold);color:#2b2100;font-weight:700;padding:6px 18px;border-radius:999px;letter-spacing:1.5px;font-size:.8rem;text-transform:uppercase;margin-bottom:16px}
+  .hero h1{font-size:2.1rem;line-height:1.25;margin-bottom:10px}
+  .hero p{max-width:720px;margin:0 auto 24px;color:#cfe3d8}
+  .btn{display:inline-block;padding:12px 24px;border-radius:10px;font-weight:600;margin:6px;transition:.25s;cursor:pointer;border:none;font-size:.95rem}
+  .btn-gold{background:var(--gold);color:#2b2100}
+  .btn-gold:hover{transform:translateY(-3px);box-shadow:0 8px 20px rgba(224,168,46,.4)}
+  .btn-ghost{border:2px solid rgba(255,255,255,.55);color:#fff;background:transparent}
+  .btn-ghost:hover{background:rgba(255,255,255,.12)}
+  .btn-green{background:var(--green);color:#fff}
+  .btn-green:hover{transform:translateY(-3px);box-shadow:0 8px 20px rgba(11,110,79,.35)}
+  .btn-outline{border:2px solid var(--green);color:var(--green);background:#fff}
+  .btn-outline:hover{background:var(--green);color:#fff}
+  .btn-dark{background:var(--dark);color:#fff}
+  .btn-dark:hover{transform:translateY(-3px)}
+  .btn-red{background:var(--red);color:#fff}
+  .btn-red:hover{transform:translateY(-3px)}
+
+  section.content{padding:48px 0}
+  h2.sec{color:var(--dark);font-size:1.6rem;border-left:6px solid var(--gold);padding-left:14px;margin-bottom:18px}
+  h3{color:var(--green);font-size:1.25rem;margin:28px 0 12px}
+  h4{color:var(--dark);margin:18px 0 8px}
+  p{margin-bottom:14px}
+  ul.plain{margin:0 0 14px 22px}
+  ul.plain li{margin-bottom:6px}
+
+  table{width:100%;border-collapse:collapse;margin:18px 0;background:#fff;font-size:.92rem}
+  th{background:var(--dark);color:var(--gold);padding:11px 14px;text-align:left}
+  td{padding:11px 14px;border-bottom:1px solid var(--line);vertical-align:top}
+  tr:nth-child(even) td{background:#f6f1e7}
+  .table-scroll{overflow-x:auto}
+
+  .box{border-radius:14px;padding:22px;margin:22px 0}
+  .box h4{margin-top:0}
+  .key{background:#eaf4ee;border:1px solid var(--green)}
+  .case{background:#fff8e8;border:1px solid var(--gold)}
+  .reflect{background:#f0e9f7;border:1px solid #7b5ea7}
+  .tips{background:#e8f1f5;border:1px solid #4a89a8}
+  .warn{background:#fdecea;border:1px solid var(--red)}
+  .dalil{background:#06342a;color:#fff;border-left:6px solid var(--gold)}
+  .dalil .ar{font-size:1.45rem;text-align:right;font-family:'Traditional Arabic','Amiri',serif;line-height:2;margin:10px 0;color:var(--gold)}
+  .dalil .tr{font-style:italic;color:#cfe3d8}
+  .dalil .src{font-size:.85rem;color:var(--gold);margin-top:8px}
+
+  .video{background:#fff;border:2px dashed var(--line);border-radius:14px;padding:26px;text-align:center;margin:24px 0}
+  .video .ph{background:var(--dark);color:#fff;border-radius:10px;padding:44px 20px;margin-bottom:12px;font-size:1.05rem}
+  .video .ph span{font-size:2.2rem;display:block;margin-bottom:8px}
+
+  .pager{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;margin:34px 0}
+
+  /* ===== UJI FORMATIF ===== */
+  #uji{background:#f1ead9}
+  .quiz-card{background:#fff;border-radius:18px;box-shadow:0 10px 30px rgba(6,52,42,.12);padding:30px;margin-top:26px}
+  .quiz-head{background:var(--dark);color:#fff;border-radius:14px 14px 0 0;padding:20px 26px;margin:-30px -30px 22px}
+  .quiz-head h2{color:var(--gold);font-size:1.4rem}
+  .quiz-head p{margin:4px 0 0;font-size:.9rem;color:#cfe3d8}
+  .warnline{background:#fdecea;border:1px solid var(--red);color:var(--red);padding:10px 16px;border-radius:10px;font-size:.9rem;margin:14px 0}
+  fieldset{border:1px solid var(--line);border-radius:12px;padding:18px;margin:18px 0}
+  legend{font-weight:700;color:var(--dark);padding:0 10px}
+  .grid2{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+  label.f{display:block;font-weight:600;font-size:.88rem;margin-bottom:4px;color:var(--dark)}
+  input.t,select.t,textarea.t{width:100%;padding:10px 12px;border:1px solid var(--line);border-radius:8px;font:inherit;background:#fdfbf7}
+  input.t:focus,select.t:focus,textarea.t:focus{outline:2px solid var(--green);border-color:transparent}
+  textarea.t{min-height:90px;resize:vertical}
+  .q{border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:14px 0;background:#fdfbf7}
+  .q .qt{font-weight:600;margin-bottom:10px}
+  .q .opt{display:block;padding:8px 12px;border-radius:8px;cursor:pointer;transition:.15s}
+  .q .opt:hover{background:#eaf4ee}
+  .q .opt input{margin-right:8px;accent-color:var(--green)}
+  .q .opt.correct{background:#e2f3e8;border:1px solid var(--green)}
+  .q .opt.wrong{background:#fdecea;border:1px solid var(--red)}
+  .q .fb{display:none;margin-top:8px;font-size:.85rem;font-weight:600}
+  .q.done .fb{display:block}
+  .q.done .opt{pointer-events:none;opacity:.92}
+
+  .result{display:none;text-align:center;margin-top:26px}
+  .score-circle{width:150px;height:150px;border-radius:50%;margin:0 auto 12px;display:flex;flex-direction:column;justify-content:center;align-items:center;background:conic-gradient(#ddd 0);font-size:2.2rem;font-weight:800;color:var(--dark)}
+  .score-circle small{font-size:.72rem;font-weight:600;color:var(--muted)}
+  .result .detail{font-weight:600;color:var(--muted)}
+  .status{margin:14px auto;max-width:560px;padding:12px 16px;border-radius:10px;font-weight:600;display:none}
+  .status.ok{display:block;background:#e2f3e8;color:var(--green);border:1px solid var(--green)}
+  .status.err{display:block;background:#fdecea;color:var(--red);border:1px solid var(--red)}
+  .actions{display:flex;flex-wrap:wrap;justify-content:center;gap:8px;margin-top:18px}
+
+  footer{background:var(--dark);color:#cfe3d8;text-align:center;padding:28px 22px;font-size:.9rem}
+  footer a{color:var(--gold)}
+  @media(max-width:700px){.grid2{grid-template-columns:1fr}.hero h1{font-size:1.5rem}}
+  @media print{header,.hero,.pager,#cta-print,.actions{display:none!important}}
+</style>
+</head>
+<body id="top">
+
+<header>
+  <div class="nav">
+    <div class="brand">📘 Buku BK <span>ABI Center</span></div>
+    <nav><ul>
+      <li><a href="index.html">Beranda</a></li>
+      <li><a href="index.html#about">Tentang</a></li>
+      <li><a href="index.html#toc">Daftar Bab</a></li>
+      <li><a href="index.html#author">Penulis</a></li>
+      <li><a href="mailto:teguhmaulana32@gmail.com">Penulis</a></li>
+    </ul></nav>
+  </div>
+</header>
+
+<div class="hero">
+  <div class="wrap">
+    <span class="badge">Bab 1 • Pertemuan 1</span>
+    <h1>Peran BK di Pesantren:<br>Menyapa Santri Baru &amp; Membangun Kepercayaan</h1>
+    <p>Topik: <b>Mengenal Lingkungan Pesantren — Asrama dan Sekolah.</b> Memahami peran Bimbingan dan Konseling berbasis model ASCA dalam membantu santri baru beradaptasi, berta'aruf, dan membangun rasa aman di lingkungan barunya.</p>
+    <a class="btn btn-outline" style="border-color:#fff;color:#fff" href="index.html">← Kembali ke Daftar Bab</a>
+    <a class="btn btn-gold" href="#sub1">📖 Mulai Membaca</a>
+    <a class="btn btn-ghost" href="2.html">Pertemuan 2 →</a>
+  </div>
+</div>
+
+<section class="content"><div class="wrap">
+
+<h2 class="sec">Pendahuluan</h2>
+<p>Bagi seorang santri, hari-hari pertama di pesantren adalah masa yang paling menentukan secara psikologis. Ia baru saja berpisah dari keluarga, meninggalkan kamar yang nyaman di rumah, dan melangkah ke dunia yang asing: asrama yang dihuni puluhan anak dengan karakter berbeda, jadwal yang padat, serta aturan yang ketat. Pada fase inilah layanan <b>Bimbingan dan Konseling (BK)</b> hadir — bukan sebagai "polisi sekolah", melainkan sebagai sahabat santri yang membimbing dengan hati.</p>
+<p>Pertemuan pertama ini dirancang sebagai <b>layanan dasar (foundation)</b> dalam program BK pesantren: memperkenalkan sosok guru BK, membangun <i>rapport</i> (kepercayaan awal), dan membantu santri memetakan lingkungannya — asrama dan sekolah — agar muncul rasa memiliki (<i>belonging</i>). Dalam kerangka <b>ASCA (American School Counselor Association)</b>, kegiatan ini masuk pada komponen <i>Guidance Curriculum</i> dengan kompetensi utama <i>mindset</i> "M1: Development of Mindset" — khususnya <b>M1.1: secara positif memahami diri sendiri</b> dan <b>M3.1: berpartisipasi dalam komunitas sekolah secara konstruktif</b>.</p>
+<p>Pesantren memiliki keunikan: santri tidak hanya belajar di sekolah, tetapi juga <i>hidup</i> di sekolah. Karena itu, pendekatan BK di pesantren memadukan teori konseling modern dengan nilai-nilai Al-Qur'an dan Sunnah — <b>ta'aruf</b> sebagai pintu perkenalan, <b>ukhuwah</b> sebagai perekat, <b>amanah</b> sebagai dasar kerahasiaan konseling, dan <b>adab sebelum ilmu</b> sebagai filosofi pendidikan.</p>
+
+<div class="video">
+  <div class="ph"><span>▶️</span>Video: Pentingnya Layanan BK di Hari Pertama Pesantren</div>
+  <p>Simak video orientasi santri baru untuk memahami mengapa pertemuan pertama menentukan keberhasilan adaptasi.<br><small><i>Sumber: Youtube / Kanal BK SMP IT ABI Center — (ganti dengan embed video Anda)</i></small></p>
+</div>
+
+<div class="box key">
+  <h4>🔑 Konsep Kunci</h4>
+  <p><b>BK Pesantren:</b> layanan profesional untuk membantu santri berkembang secara utuh (pribadi, sosial, belajar, dan karier) yang terintegrasi dengan nilai-nilai Islam.</p>
+  <p><b>Model ASCA:</b> kerangka program BK komprehensif dengan tiga domain (akademik, karier, sosial-emosional), berbasis <i>Mindsets &amp; Behaviors</i>, data, dan akuntabilitas.</p>
+  <p><b>Ta'aruf:</b> proses saling mengenal yang diperintahkan Islam (QS. Al-Hujurat: 13) sebagai fondasi hubungan sosial santri.</p>
+  <p><b>Kepercayaan (Trust):</b> modal utama hubungan konseling; dalam tradisi Islam diwujudkan melalui sikap <i>amanah</i> dan <i>kitman al-sirr</i> (menjaga rahasia).</p>
+</div>
+
+<div class="box case">
+  <h4>📖 Studi Kasus 1: "Air Mata di Kamar 7"</h4>
+  <p>Di sebuah pesantren, seorang santri baru kelas VII menangis setiap malam di asrama, menolak makan, dan berulang kali meminta pulang. Musyrif mengira ia "kurang semangat jihad menuntut ilmu" dan menasihatinya dengan keras. Akibatnya, ia semakin menarik diri dan prestasinya menurun drastis.</p>
+  <p><b>Penyelesaian:</b> Guru BK datang, melakukan <i>home visit</i> ke asrama, mendengarkan tanpa menghakimi, lalu memfasilitasi telepon terjadwal dengan orang tua dan membuat "Kontrak Adaptasi" bersama musyrif. Tiga minggu kemudian ia mulai ikut kegiatan.</p>
+  <p><b>Pembelajaran:</b> Homesick adalah respons wajar, bukan aib. Respons yang empatik di hari pertama menentukan apakah santri bertahan atau menyerah.</p>
+</div>
+
+<div class="box reflect">
+  <h4>💭 Refleksi untuk Guru BK &amp; Pengasuh Pesantren Indonesia</h4>
+  <p>Indonesia kaya keragaman budaya — santri datang dari desa dan kota, dari berbagai suku, dengan bahasa ibu yang berbeda. Pada pertemuan pertama, gunakan pendekatan kontekstual: perkenalan dengan bahasa daerah yang sama, permainan tradisional, dan cerita kyai pendiri pesantren. Hindari mempermalukan santri yang pemalu dengan memaksanya tampil di depan forum. Ingat: bagi sebagian anak, pesantren adalah "rumah kedua" pertama dalam hidupnya — jadilah rumah yang hangat.</p>
+</div>
+
+<h3 id="sub1">1.1 Landasan Teoretis: Model ASCA &amp; Perspektif Islam</h3>
+<p>Materi pertemuan ini dibangun di atas empat pilar teoretis yang dipadukan dengan landasan wahyu.</p>
+
+<h4>1.1.1 Model ASCA (American School Counselor Association)</h4>
+<p>ASCA National Model (ASCA, 2019; ASCA Mindsets &amp; Behaviors, 2022) menetapkan bahwa program BK yang efektif bersifat <b>komprehensif, berbasis data, dan berstandar</b>, dengan tiga domain: <b>Akademik, Karier, dan Sosial-Emosional</b>. Standar kompetensi dirumuskan dalam <i>Mindsets</i> (pola pikir) dan <i>Behaviors</i> (perilaku terukur). Untuk pertemuan pertama, kompetensi yang disasar adalah:</p>
+<div class="table-scroll"><table>
+<tr><th>ASCA Mindset</th><th>Perilaku (Behavior) Turunan</th><th>Indikator di Pesantren</th></tr>
+<tr><td><b>M1.1</b> Pemahaman positif tentang diri sendiri</td><td>M1.1.B1–B3: percaya diri, mengenali kekuatan, menerima emosi</td><td>Santri mampu memperkenalkan diri dengan bangga dan menyebutkan 3 kelebihannya</td></tr>
+<tr><td><b>M1.2</b> Menghubungkan usaha dengan hasil</td><td>M1.2.B1–B3: pantang menyerah, menetapkan tujuan</td><td>Santri menuliskan "Niat &amp; Target Santri" untuk satu bulan pertama</td></tr>
+<tr><td><b>M2.1</b> Komitmen pada belajar</td><td>M2.1.B1–B2: rasa ingin tahu, keterlibatan aktif</td><td>Santri antusias menjelajah asrama &amp; sekolah (treasure hunt)</td></tr>
+<tr><td><b>M3.1</b> Partisipasi sosial yang bertanggung jawab</td><td>M3.1.B1–B3: bekerja sama, menghormati perbedaan</td><td>Santri membuat kesepakatan kamar &amp; kelas bersama teman baru</td></tr>
+</table></div>
+
+<h4>1.1.2 Teori Ekologi Perkembangan (Bronfenbrenner, 1979)</h4>
+<p>Bronfenbrenner memandang perkembangan anak dipengaruhi sistem lingkungan berlapis: <b>mikrosistem</b> (keluarga, kamar asrama, kelas), <b>mesosistem</b> (hubungan antar-mikro: guru BK–musyrif–wali santri), <b>eksosistem</b> (aturan pesantren, komite), dan <b>makrosistem</b> (budaya "adab sebelum ilmu", nilai pesantren). Masuk pesantren = santri dipindahkan dari satu mikrosistem ke mikrosistem baru yang sangat padat. BK pesantren wajib bekerja di semua lapisan ini — tidak hanya di ruang konseling.</p>
+
+<h4>1.1.3 Teori Motivasi &amp; Kebutuhan (Maslow, 1943)</h4>
+<p>Hierarki Maslow menjelaskan mengapa santri yang <i>merasa tidak aman</i> (takut, rindu rumah, kamar berantakan) tidak mungkin fokus belajar. Kebutuhan dasar <b>fisiologis &amp; rasa aman</b> harus terpenuhi lebih dulu sebelum kebutuhan <b>rasa memiliki (belonging)</b>, <b>harga diri</b>, dan <b>aktualisasi diri</b>. Pertemuan pertama dirancang untuk memenuhi level 1–3: memastikan santri merasa aman, diterima, dan punya teman.</p>
+
+<h4>1.1.4 Pembentukan Kelompok (Tuckman, 1965)</h4>
+<p>Perkembangan kelompok santri asrama mengikuti tahap <b>forming → storming → norming → performing</b>. Pertemuan pertama adalah fase <i>forming</i>: tugas BK adalah mempercepat terbentuknya norma bersama agar fase <i>storming</i> (konflik) tidak berubah menjadi perundungan.</p>
+
+<div class="box dalil">
+  <h4>🕌 Landasan Al-Qur'an &amp; Hadits</h4>
+  <p><b>1. Perintah Berta'aruf — QS. Al-Hujurat: 13</b></p>
+  <div class="ar">يٰٓاَيُّهَا النَّاسُ اِنَّآ خَلَقْنٰكُمْ مِّنْ ذَكَرٍ وَّاُنْثٰى وَجَعَلْنَكُمْ شُعُوْبًا وَّقَبَاۤىِٕلَ لِتَعَا رَفُوْٓا</div>
+  <p class="tr">"Wahai manusia, sesungguhnya Kami telah menciptakan kamu dari laki-laki dan perempuan, kemudian Kami jadikan kamu berbangsa-bangsa dan bersuku-suku agar kamu saling mengenal (lita'arafu)."</p>
+  <p class="src">📌 Ayat ini adalah "dasar hukum" sesi ta'aruf pada pertemuan pertama — perkenalan adalah ibadah sosial.</p>
+  <p style="margin-top:14px"><b>2. Ukhuwah &amp; Persatuan — QS. Ali 'Imran: 103</b></p>
+  <div class="ar">وَاعْتَصِمُوْا بِحَبْلِ اللّٰهِ جَمِيْعًا وَّلَا تَفَرَّقُوْا</div>
+  <p class="tr">"Dan berpegangteguhlah kamu semuanya pada tali (agama) Allah, dan janganlah kamu bercerai-berai."</p>
+  <p class="src">📌 Menjadi landasan kesepakatan hidup bersama di asrama dan kelas.</p>
+  <p style="margin-top:14px"><b>3. Kewajiban Menuntut Ilmu — Hadits Riwayat Ibnu Majah</b></p>
+  <div class="ar">طَلَبُ الْعِلْمِ فَرِيضَةٌ عَلَى كُلِّ مُسْلِمٍ</div>
+  <p class="tr">"Menuntut ilmu adalah kewajiban bagi setiap Muslim."</p>
+  <p class="src">📌 Santri hadir di pesantren dengan niat ibadah — BK membantu meluruskan niat (hadits <i>innamal a'malu binniyyat</i>, HR. Bukhari–Muslim).</p>
+  <p style="margin-top:14px"><b>4. Adab Sebelum Ilmu — Nasihat Imam Malik</b></p>
+  <p class="tr">"Pelajarilah adab sebelum mempelajari suatu ilmu." (diriwayatkan dalam Madkhal ila al-Shamail, dari murid Imam Malik)</p>
+  <p class="src">📌 Filosofi inti pertemuan pertama: membangun adab, rasa aman, dan hubungan, sebelum masuk ke akademik.</p>
+</div>
+
+<div class="video">
+  <div class="ph"><span>▶️</span>Video: Landasan Teoretis BK Pesantren (ASCA + Maslow + Bronfenbrenner)</div>
+  <p><small><i>Sumber: Youtube / Kanal Pendidikan — (ganti dengan embed video Anda)</i></small></p>
+</div>
+
+<h3>1.2 Komponen Layanan Pertemuan Pertama</h3>
+<p>Merujuk struktur ASCA, pertemuan 1 dijabarkan menjadi empat komponen kegiatan yang saling terkait.</p>
+
+<h4>1.2.1 Sesi Ta'aruf &amp; Ice Breaking (Membangun Keakraban)</h4>
+<ul class="plain">
+  <li><b>Lingkaran Nama &amp; Harapan:</b> santri menyebutkan nama, hobi, dan satu harapan masuk pesantren (dilatih <i>self-disclosure</i> ringan sesuai M1.1).</li>
+  <li><b>Human Bingo:</b> kartu berisi "temukan seseorang yang bisa membaca Al-Qur'an 3 juz / suka bola / dari Lampung" — memaksa interaksi lintas asal daerah.</li>
+  <li><b>Kartu Identitas Kreatif:</b> santri membuat name tag bergambar lambang dirinya — media guru BK memetakan minat awal.</li>
+</ul>
+
+<h4>1.2.2 Orientasi Lingkungan: Asrama &amp; Sekolah (Pesantren Treasure Hunt)</h4>
+<p>Alih-alih ceramah, santri diajak "berburu harta": berkelompok memetakan fasilitas (masjid, UKS, dapur umum, kamar mandi, perpustakaan, lapangan) lalu mempresentasikannya. Pengenalan <b>tokoh kunci</b> (pengasuh, musyrif, ustadz, petugas kantin, guru BK) dilakukan dengan cara hangat: setiap tokoh menyapa dan mendoakan santri baru.</p>
+
+<div class="box case">
+  <h4>📖 Studi Kasus 2: Dari Pemalu Menjadi Bendahara Kamar</h4>
+  <p>Rafa, santri pendiam dari pesisir, menolak bicara saat sesi perkenalan. Guru BK tidak memaksanya tampil, tetapi memberinya peran <i>non-verbal</i>: menggambar peta asrama untuk Human Bingo. Karena gambarnya bagus, teman-teman memujinya. Di akhir pekan, Rafa terpilih sebagai bendahara kamar. Guru BK mencatat: <b>kepercayaan dibangun lewat peran, bukan paksaan.</b></p>
+</div>
+
+<h4>1.2.3 Sosialisasi Aturan &amp; Budaya Pesantren (Kontrak Kepercayaan)</h4>
+<p>Aturan disampaikan bukan sebagai ancaman, tetapi sebagai <b>kesepakatan bersama</b>: jadwal harian, adab berguru, kebijakan gawai, tata tertib kamar. Santri menandatangani "Kontrak Kepercayaan" dua arah — pesantren berjanji menjaga keamanan &amp; kerahasiaan, santri berjanji menjaga adab &amp; amanah.</p>
+
+<h4>1.2.4 Membangun Kepercayaan &amp; Keamanan Psikologis</h4>
+<ul class="plain">
+  <li><b>Kotak Curhat / Grup Konsultasi:</b> kanal rahasia (fisik/digital) agar santri bisa bercerita tanpa malu.</li>
+  <li><b>Edukasi Kerahasiaan:</b> jelaskan batas <i>confidentiality</i> — rahasia dijaga (<i>kitman al-sirr</i>), kecuali membahayakan diri/orang lain.</li>
+  <li><b>Golden Rule Islami:</b> "Tidak beriman salah seorangmu hingga ia mencintai saudaranya sebagaimana ia mencintai dirinya sendiri" (HR. Bukhari–Muslim) — kontrak anti-bullying sejak hari pertama.</li>
+</ul>
+
+<div class="box case">
+  <h4>📖 Studi Kasus 3: Salah Paham "HP Disita"</h4>
+  <p>Seorang santri baru menangis karena gawainya "disita" (sebenarnya dititipkan sesuai aturan). Ia merasa dirampas haknya dan ingin pulang. Guru BK tidak menghakimi, tetapi menjelaskan filosofi aturan (menjaga fokus &amp; adab), memberikan jalur titip-telepon terjadwal dengan orang tua, lalu mendokumentasikan kesepakatan. Kasus berubah menjadi <b>momen membangun kepercayaan pada sistem</b>.</p>
+</div>
+
+<h3>1.3 Tabel Perbandingan</h3>
+<h4>1.3.1 Perbandingan Dua Dunia Santri: Asrama vs Sekolah</h4>
+<div class="table-scroll"><table>
+<tr><th>Aspek</th><th>🏠 Asrama</th><th>🏫 Sekolah</th></tr>
+<tr><td>Fungsi utama</td><td>Pendidikan karakter, kemandirian, hidup bersama</td><td>Pendidikan akademik &amp; keilmuan</td></tr>
+<tr><td>Tokoh kunci</td><td>Musyrif/musrifah, pengasuh, teman sekamar</td><td>Ustadz/ustadzah, wali kelas, guru BK</td></tr>
+<tr><td>Waktu</td><td>24 jam — bangun tidur hingga tidur lagi</td><td>Belajar pagi–sore, ada kegiatan ekstrakurikuler</td></tr>
+<tr><td>Peran santri</td><td>Sebagai penghuni &amp; pemilik tanggung jawab bersama</td><td>Sebagai pembelajar aktif</td></tr>
+<tr><td>Fokus layanan BK</td><td>Adaptasi, konflik kamar, homesick, hygiene, amanah barang</td><td>Strategi belajar, motivasi, hubungan guru–murid</td></tr>
+<tr><td>Prinsip pesantren</td><td>Al-juuru qabla ad-daar — tetangga/kamar sebelum bangunan: menjaga hubungan dengan teman sekamar</td><td>Al-adabu qabla al-'ilmi — adab sebelum ilmu</td></tr>
+</table></div>
+
+<h4>1.3.2 Tahapan Adaptasi Santri Baru (Kurva U Lysgaard + Tuckman)</h4>
+<div class="table-scroll"><table>
+<tr><th>Tahap</th><th>Gejala</th><th>Dukungan BK yang Dibutuhkan</th></tr>
+<tr><td>1. Honeymoon (minggu 1)</td><td>Semangat, antusias, semua terasa indah</td><td>Manfaatkan untuk ta'aruf, kontrak, dan pemetaan lingkungan</td></tr>
+<tr><td>2. Crisis/Culture Shock (minggu 2–4)</td><td>Homesick, menangis, sakit, konflik kamar, malas</td><td>Konseling individual, home visit, komunikasi orang tua, kelompok teman sebaya</td></tr>
+<tr><td>3. Recovery (bulan 2)</td><td>Mulai menemukan teman &amp; strategi</td><td>Penguatan, target belajar, peran kepemimpinan kecil</td></tr>
+<tr><td>4. Adjustment (bulan 3+)</td><td>Merasa "ini rumahku"</td><td>Refleksi, evaluasi perkembangan, penugasan mentoring adik kelas</td></tr>
+</table></div>
+
+<h4>1.3.3 BK Konvensional vs BK Berbasis Nilai Pesantren</h4>
+<div class="table-scroll"><table>
+<tr><th>Aspek</th><th>BK Konvensional</th><th>BK Pesantren (Integratif)</th></tr>
+<tr><td>Fondasi nilai</td><td>Psikologi Barat</td><td>Psikologi + Al-Qur'an &amp; Sunnah (ta'aruf, amanah, muhasabah)</td></tr>
+<tr><td>Ruang kerja</td><td>Ruang konseling</td><td>Kelas, asrama, masjid, lapangan — BK hadir di mana santri hidup</td></tr>
+<tr><td>Tujuan</td><td>Kemandirian &amp; kesejahteraan psikologis</td><td>+ Rabbani: santri mandiri, berakhlak, dekat dengan Allah</td></tr>
+<tr><td>Evaluasi</td><td>Data perilaku &amp; akademik</td><td>+ Catatan musyrif, hafalan, observasi adab, jurnal muhasabah</td></tr>
+</table></div>
+
+<div class="box tips">
+  <h4>💡 Tips Praktis untuk Guru BK</h4>
+  <ul class="plain">
+    <li>Alokasi waktu: ta'aruf 15', orientasi lingkungan 20', kontrak kepercayaan 15', refleksi &amp; doa 10' (total 60').</li>
+    <li>Hafalkan minimal 20 nama santri baru di hari pertama — nama adalah "musik terindah" bagi pemiliknya.</li>
+    <li>Gunakan bahasa yang setara: sapa "Ananda", hindari istilah klinis yang menakutkan.</li>
+    <li>Dokumentasikan: data asal daerah, wali, riwayat kesehatan, dan kebutuhan khusus sejak hari pertama (baseline data ASCA).</li>
+    <li>Kunjungi asrama malam pertama — kehadiran fisik guru BK adalah pesan "kamu tidak sendirian".</li>
+  </ul>
+</div>
+
+<div class="box warn">
+  <h4>⚠️ Kesalahan yang Sering Terjadi</h4>
+  <ul class="plain">
+    <li>Menganggap ta'aruf sekadar "absen nama" tanpa makna.</li>
+    <li>Memaksa santri pemalu tampil di depan forum → trauma.</li>
+    <li>Menyampaikan aturan dengan nada ancaman → takut, bukan disiplin.</li>
+    <li>Mengabaikan homesick dengan label "kurang jihad/semangat".</li>
+    <li>Menjanjikan kerahasiaan tanpa menjelaskan batasnya.</li>
+    <li>Putus koordinasi guru BK ↔ musyrif ↔ orang tua (mesosistem lemah).</li>
+  </ul>
+</div>
+
+<div class="video">
+  <div class="ph"><span>▶️</span>Video: Teknik Ice Breaking &amp; Treasure Hunt Asrama</div>
+  <p><small><i>Sumber: Youtube / Kanal Pendidikan — (ganti dengan embed video Anda)</i></small></p>
+</div>
+
+<h3>1.4 Kesimpulan</h3>
+<p>Pertemuan pertama adalah <b>fondasi seluruh program BK pesantren</b>. Dengan model ASCA, guru BK merancang layanan yang terstandar (mindsets &amp; behaviors), terukur (data awal), dan berkesinambungan; dengan teori Maslow, Bronfenbrenner, dan Tuckman, guru BK memahami mengapa rasa aman, lingkungan, dan dinamika kelompok menentukan keberhasilan adaptasi; dan dengan Al-Qur'an serta Sunnah, seluruh proses dijiwai nilai: <b>ta'aruf</b> (QS. Al-Hujurat: 13), <b>ukhuwah</b> (QS. Ali 'Imran: 103), <b>amanah kerahasiaan</b>, serta <b>adab sebelum ilmu</b>.</p>
+<p>Santri yang merasa dikenal, aman, dan dipercaya di hari pertama akan tumbuh menjadi santri yang mandiri, disiplin, dan saling menghargai — tujuan akhir dari enam bab buku ini. Pembelajaran yang bermakna dimulai dari sapaan yang tulus.</p>
+
+<h3>📚 Daftar Pustaka</h3>
+<ul class="plain">
+  <li>American School Counselor Association. (2019). <i>The ASCA National Model: A Framework for School Counseling Programs</i> (4th ed.). Alexandria, VA: ASCA.</li>
+  <li>American School Counselor Association. (2022). <i>ASCA Mindsets &amp; Behaviors for Student Success.</i> Alexandria, VA: ASCA.</li>
+  <li>Bronfenbrenner, U. (1979). <i>The Ecology of Human Development.</i> Cambridge: Harvard University Press.</li>
+  <li>Maslow, A. H. (1943). A theory of human motivation. <i>Psychological Review, 50</i>(4), 370–396.</li>
+  <li>Tuckman, B. W. (1965). Developmental sequence in small groups. <i>Psychological Bulletin, 63</i>(6), 384–399.</li>
+  <li>Prayitno &amp; Amti, E. (2004). <i>Dasar-Dasar Bimbingan dan Konseling.</i> Jakarta: Rineka Cipta.</li>
+  <li>Yusuf, S. &amp; Nurihsan, J. (2010). <i>Landasan Bimbingan dan Konseling.</i> Bandung: PT Remaja Rosdakarya.</li>
+  <li>Corey, G. (2017). <i>Theory and Practice of Counseling and Psychotherapy</i> (10th ed.). Cengage.</li>
+  <li>Al-Qur'an Al-Karim (QS. Al-Hujurat 13; Ali 'Imran 103; Al-Hujurat 10).</li>
+  <li>Imam Bukhari &amp; Muslim. <i>Shahih</i> (hadits niat, ukhuwah, amanah ilmu).</li>
+  <li>Erizon, T. M. (2026). <i>Buku Bimbingan dan Konseling.</i> SMP IT ABI Center.</li>
+</ul>
+
+<div class="pager">
+  <a class="btn btn-outline" href="index.html">← Kembali ke Daftar Bab</a>
+  <a class="btn btn-dark" href="#top">↑ Ke Atas</a>
+  <a class="btn btn-green" href="2.html">Pertemuan 2: Menjelajah Lingkungan Baru →</a>
+</div>
+
+<!-- =================== UJI FORMATIF =================== -->
+<section id="uji"><div class="wrap">
+  <div class="quiz-card">
+    <div class="quiz-head">
+      <h2>📋 Uji Formatif 1: Peran BK di Pesantren — Menyapa Santri Baru &amp; Membangun Kepercayaan</h2>
+      <p>📝 Bagian A: Pilihan Ganda (10 soal, skor 10/soal) &nbsp;|&nbsp; ✍️ Bagian B: Essay (5 soal, skor 20/soal)<br>
+      📚 Materi: Model ASCA, teori adaptasi, dalil ta'aruf, komponen layanan pertemuan pertama</p>
+    </div>
+    <div class="warnline">⚠️ Mohon lengkapi semua data dan jawaban terlebih dahulu sebelum mengirim!</div>
+
+    <form id="quizForm" onsubmit="return false">
+      <fieldset>
+        <legend>👤 Data Santri / Peserta</legend>
+        <div class="grid2">
+          <div><label class="f">* Nama Lengkap</label><input class="t" id="nama" required placeholder="Nama lengkap Anda"></div>
+          <div><label class="f">* NIS / NISN</label><input class="t" id="nis" required placeholder="Nomor induk santri"></div>
+          <div><label class="f">* Kelas / Rombel</label><input class="t" id="kelas" required placeholder="Contoh: VII A"></div>
+          <div><label class="f">Asrama / Kamar</label><input class="t" id="asrama" placeholder="Contoh: Asrama Al-Fatih / Kamar 7"></div>
+          <div><label class="f">Wali Kelas / Musyrif</label><input class="t" id="wali" placeholder="Nama wali kelas / musyrif"></div>
+          <div><label class="f">📅 Tanggal Ujian</label><input class="t" type="date" id="tanggal"></div>
+          <div><label class="f">Semester</label>
+            <select class="t" id="semester">
+              <option>Semester 1 (Ganjil)</option><option>Semester 2 (Genap)</option>
+              <option>Semester 3 (Ganjil)</option><option>Semester 4 (Genap)</option>
+              <option>Semester 5 (Ganjil)</option><option>Semester 6 (Genap)</option>
+            </select>
+          </div>
+          <div><label class="f">Guru BK</label><input class="t" id="gurubk" value="Teguh Maulana Erizon"></div>
+        </div>
+      </fieldset>
+
+      <fieldset>
+        <legend>📋 Bagian A – Pilihan Ganda</legend>
+        <div id="pgArea"></div>
+      </fieldset>
+
+      <fieldset>
+        <legend>✍️ Bagian B – Essay</legend>
+        <div id="esArea"></div>
+      </fieldset>
+
+      <div class="result" id="result">
+        <div class="score-circle" id="circle"><span id="scoreNum">0</span><small>SKOR PG /100</small></div>
+        <div class="detail" id="scoreDetail">Bagian A (PG): 0/100 | Bagian B (Essay): dinilai Guru BK</div>
+        <div class="status" id="status"></div>
+      </div>
+
+      <div class="actions" id="cta-print">
+        <button class="btn btn-gold" type="button" onclick="submitAll()">✉️ KIRIM JAWABAN &amp; LIHAT HASIL</button>
+        <button class="btn btn-dark" type="button" onclick="downloadPDF()">📥 UNDUH PDF LENGKAP</button>
+        <button class="btn btn-outline" type="button" onclick="downloadScore()">📊 UNDUH SKOR SAJA</button>
+        <button class="btn btn-green" type="button" onclick="sendEmail()">✉️ KIRIM EMAIL GURU BK</button>
+        <button class="btn btn-red" type="button" onclick="resetAll()">🔄 MULAI ULANG</button>
+      </div>
+    </form>
+  </div>
+</div></section>
+
+</div></section>
+
+<footer>
+  © 2026 Teguh Maulana Erizon — SMP IT ABI Center |
+  <a href="mailto:teguhmaulana32@gmail.com">teguhmaulana32@gmail.com</a><br>
+  <i>"Membimbing adalah menanam adab, memanen akhlak."</i>
+</footer>
+
+<script>
+/* =====================================================================
+   KONFIGURASI EMAIL — formSubmit.co
+   ⚠️ CATATAN: Pengiriman PERTAMA akan memicu email aktivasi dari
+   formSubmit ke teguhmaulana32@gmail.com. Klik tombol aktivasi
+   satu kali, setelah itu semua hasil ujian masuk sebagai email baru
+   berformat tabel rapi.
+   ===================================================================== */
+const EMAIL = "teguhmaulana32@gmail.com";
+const SUBJECT = "📩 Hasil Uji Formatif Pertemuan 1 — Buku BK Pesantren (ABI Center)";
+
+/* ---------- BANK SOAL ---------- */
+const PG = [
+ {q:"Dalam QS. Al-Hujurat: 13, tujuan Allah menjadikan manusia berbangsa-bangsa dan bersuku-suku adalah...", o:["Agar saling mengenal (lita'arafu)","Agar saling membanggakan diri","Agar terjadi persaingan","Agar terpecah belah"], a:0},
+ {q:"Model program BK komprehensif berbasis Mindsets & Behaviors dikembangkan oleh...", o:["Maslow","ASCA (American School Counselor Association)","Tuckman","Imam Malik"], a:1},
+ {q:"Menurut Maslow (1943), kebutuhan yang harus terpenuhi AGAR santri siap belajar adalah...", o:["Aktualisasi diri terlebih dahulu","Rasa aman dan kebutuhan dasar","Harga diri dari prestasi","Penghargaan guru"], a:1},
+ {q:"Lingkungan kamar asrama dan kelas yang paling dekat dengan santri menurut Bronfenbrenner disebut...", o:["Makrosistem","Eksosistem","Mikrosistem","Mesosistem"], a:2},
+ {q:"Tahap pertama pembentukan kelompok menurut Tuckman (1965) adalah...", o:["Storming","Norming","Performing","Forming"], a:3},
+ {q:"Sikap guru BK menjaga rahasia santri dalam istilah Islam disebut...", o:["Kitman al-sirr","Amar ma'ruf","Tawadhu","Qana'ah"], a:0},
+ {q:"Teknik orientasi asrama & sekolah yang mengajak santri berkelompok memetakan fasilitas pesantren disebut...", o:["Ceramah satu arah","Pesantren Treasure Hunt","Ujian tulis","Hukuman disiplin"], a:1},
+ {q:"Kompetensi ASCA M1.1 (pemahaman positif tentang diri sendiri) pada pertemuan pertama diwujudkan melalui...", o:["Sesi ta'aruf & Kartu Identitas Kreatif","Menghafal tata tertib","Tes IQ","Seleksi organisasi"], a:0},
+ {q:"Pada tahap adaptasi 'Crisis/Culture Shock', gejala yang paling mungkin muncul adalah...", o:["Santri sangat berprestasi","Homesick, menangis, menarik diri","Santri langsung memimpin kelompok","Santri lupa rumah"], a:1},
+ {q:"'Kontrak Kepercayaan' pada pertemuan pertama bersifat dua arah, artinya...", o:["Pesantren berjanji menjaga amanah & santri berjanji menjaga adab","Hanya santri yang menandatangani","Hanya guru yang berjanji","Berlaku satu hari saja"], a:0}
+];
+const ES = [
+ "Jelaskan model ASCA (domain, mindsets & behaviors) dan peta terapkannya pada layanan BK di pesantren!",
+ "Analisis kasus 'Air Mata di Kamar 7' menggunakan teori Maslow dan Bronfenbrenner! Rancang intervensi BK-nya!",
+ "Rancang skenario kegiatan Pertemuan 1 selama 60 menit (ta'aruf, orientasi lingkungan, kontrak kepercayaan) beserta tujuan setiap tahap!",
+ "Bandingkan peran asrama dan sekolah dalam kehidupan santri serta implikasi koordinasi guru BK–musyrif–orang tua (mesosistem)!",
+ "Jelaskan pentingnya membangun kepercayaan & kerahasiaan dalam konseling pesantren dengan mendukung dalil Al-Qur'an/Hadits!"
+];
+
+/* ---------- RENDER SOAL ---------- */
+const pgArea=document.getElementById('pgArea'), esArea=document.getElementById('esArea');
+PG.forEach((p,i)=>{
+  let h=`<div class="q" id="q${i}"><div class="qt">${i+1}. ${p.q}</div>`;
+  p.o.forEach((op,j)=>{h+=`<label class="opt"><input type="radio" name="pg${i}" value="${j}"> ${String.fromCharCode(97+j)}. ${op}</label>`});
+  h+=`<div class="fb" id="fb${i}"></div></div>`; pgArea.innerHTML+=h;
+});
+ES.forEach((q,i)=>{esArea.innerHTML+=`<div class="q"><div class="qt">${i+1}. ${q}</div><textarea class="t" id="es${i}" placeholder="Tuliskan jawaban Anda (min. 10 karakter)..."></textarea></div>`});
+document.getElementById('tanggal').valueAsDate=new Date();
+
+/* ---------- VALIDASI ---------- */
+function validate(show){
+  let miss=[];
+  if(!nama.value.trim())miss.push("Nama"); if(!nis.value.trim())miss.push("NIS"); if(!kelas.value.trim())miss.push("Kelas");
+  let pgUn=0; PG.forEach((_,i)=>{if(!document.querySelector(`input[name="pg${i}"]:checked`))pgUn++;});
+  if(pgUn)miss.push(`${pgUn} soal PG belum dijawab`);
+  let esUn=0; ES.forEach((_,i)=>{if(document.getElementById('es'+i).value.trim().length<10)esUn++;});
+  if(esUn)miss.push(`${esUn} essay belum diisi lengkap`);
+  if(miss.length&&show)alert("⚠️ Mohon lengkapi:\n• "+miss.join("\n• "));
+  return miss.length===0;
+}
+
+/* ---------- SKOR ---------- */
+let skorPG=null;
+function score(){
+  let c=0;
+  PG.forEach((p,i)=>{
+    const sel=document.querySelector(`input[name="pg${i}"]:checked`);
+    const box=document.getElementById('q'+i);
+    box.classList.add('done');
+    box.querySelectorAll('.opt').forEach((lb,j)=>{
+      lb.classList.remove('correct','wrong');
+      if(j===p.a)lb.classList.add('correct');
+      if(sel&&+sel.value===j&&j!==p.a)lb.classList.add('wrong');
+    });
+    const fb=document.getElementById('fb'+i);
+    if(sel&&+sel.value===p.a){c++;fb.textContent="✅ Benar (+10)";fb.style.color="var(--green)";}
+    else{fb.textContent="❌ Kurang tepat — jawaban: "+String.fromCharCode(97+p.a)+". "+p.o[p.a];fb.style.color="var(--red)";}
+  });
+  skorPG=c*10;
+  document.getElementById('result').style.display='block';
+  document.getElementById('scoreNum').textContent=skorPG;
+  document.getElementById('scoreDetail').textContent=`Bagian A (PG): ${skorPG}/100 | Bagian B (Essay): dinilai Guru BK | Benar ${c} dari 10 soal`;
+  document.getElementById('circle').style.background=`conic-gradient(var(--gold) ${skorPG*3.6}deg, #e5ded2 0)`;
+  document.getElementById('result').scrollIntoView({behavior:'smooth',block:'center'});
+}
+
+/* ---------- DATA ---------- */
+function collect(){
+  const d={_subject:SUBJECT,_template:"table",_captcha:"false",
+    "Nama":nama.value,"NIS":nis.value,"Kelas":kelas.value,"Asrama/Kamar":asrama.value,
+    "Wali/Musyrif":wali.value,"Tanggal":tanggal.value,"Semester":semester.value,"Guru BK":gurubk.value,
+    "Skor PG (dari 100)":skorPG??""};
+  PG.forEach((p,i)=>{const s=document.querySelector(`input[name="pg${i}"]:checked`);
+    d[`PG-${i+1}`]=s?`${p.o[s.value]} ${+s.value===p.a?'✔':'✘ (jwb: '+p.o[p.a]+')'}`:'(kosong)';});
+  ES.forEach((q,i)=>{d[`Essay-${i+1}`]=document.getElementById('es'+i).value;});
+  return d;
+}
+
+/* ---------- KIRIM EMAIL (formSubmit.co AJAX) ---------- */
+function sendEmail(force){
+  if(skorPG===null){score();}
+  if(!validate(true))return;
+  const st=document.getElementById('status');
+  st.className='status'; st.style.display='none';
+  const fd=new FormData();
+  Object.entries(collect()).forEach(([k,v])=>fd.append(k,v));
+  st.className='status'; st.textContent='⏳ Mengirim ke email guru BK...'; st.style.display='block';
+  fetch(`https://formsubmit.co/ajax/${EMAIL}`,{method:'POST',body:fd})
+   .then(r=>r.json()).then(()=>{
+     st.className='status ok'; st.textContent='✅ Jawaban terkirim sebagai email baru ke '+EMAIL;
+   }).catch(()=>{
+     st.className='status err'; st.textContent='❌ Gagal mengirim. Pastikan koneksi internet / aktivasi formSubmit sudah dilakukan.';
+   });
+}
+function submitAll(){ if(!validate(true))return; score(); sendEmail(); }
+
+/* ---------- UNDUH PDF (jendela cetak → Save as PDF) ---------- */
+function downloadPDF(){
+  if(!validate(true))return; if(skorPG===null)score();
+  const d=collect();
+  let rows=''; Object.entries(d).forEach(([k,v])=>{if(!k.startsWith('_'))rows+=`<tr><td><b>${k}</b></td><td>${String(v).replace(/\n/g,'<br>')||'-'}</td></tr>`;});
+  const w=window.open('','_blank');
+  w.document.write(`<html><head><title>Uji Formatif 1 - ${d['Nama']}</title><style>
+    body{font-family:Arial;padding:30px;color:#222}h1{color:#0b6e4f}table{width:100%;border-collapse:collapse;font-size:13px}
+    td,th{border:1px solid #999;padding:8px}th{background:#06342a;color:#e0a82e}</style></head><body>
+    <h1>Uji Formatif 1 — Buku Bimbingan &amp; Konseling</h1><p>SMP IT ABI Center • Pertemuan 1: Peran BK di Pesantren</p>
+    <table><tr><th colspan="2">Hasil Ujian</th></tr>${rows}</table>
+    <p style="margin-top:20px;font-size:12px">Dokumen ini dihasilkan otomatis dari e-book. Gunakan "Print → Save as PDF".</p>
+    </body></html>`);
+  w.document.close(); w.focus(); setTimeout(()=>w.print(),400);
+}
+
+/* ---------- UNDUH SKOR (TXT) ---------- */
+function downloadScore(){
+  if(skorPG===null){if(!validate(true))return; score();}
+  const d=collect();
+  const txt=`HASIL UJI FORMATIF 1 — Buku BK Pesantren\n${'='.repeat(40)}\nNama: ${d['Nama']} | NIS: ${d['NIS']} | Kelas: ${d['Kelas']}\nSkor PG: ${skorPG}/100\nEssay: dinilai Guru BK\nTanggal: ${d['Tanggal']}`;
+  const a=document.createElement('a');
+  a.href=URL.createObjectURL(new Blob([txt],{type:'text/plain'}));
+  a.download=`Skor_Uji1_${d['Nama'].replace(/\s+/g,'_')}.txt`; a.click();
+}
+
+/* ---------- RESET ---------- */
+function resetAll(){
+  if(!confirm('Mulai ulang ujian? Semua jawaban akan terhapus.'))return;
+  document.getElementById('quizForm').reset();
+  document.querySelectorAll('.q').forEach(b=>b.classList.remove('done'));
+  document.querySelectorAll('.opt').forEach(o=>o.classList.remove('correct','wrong'));
+  document.getElementById('result').style.display='none'; skorPG=null;
+  document.getElementById('tanggal').valueAsDate=new Date();
+  window.scrollTo({top:document.getElementById('uji').offsetTop-70,behavior:'smooth'});
+}
+</script>
+</body>
+</html>

@@ -1,0 +1,575 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Pertemuan 3 — Mengelola Homesick: Memahami dan Mengatasi Rindu Rumah | Buku BK</title>
+<style>
+  :root{
+    --green:#0b6e4f; --dark:#06342a; --gold:#e0a82e; --cream:#faf6ef;
+    --ink:#22302c; --muted:#5c6f68; --line:#e5ded2; --red:#b3402f;
+  }
+  *{margin:0;padding:0;box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{font-family:'Segoe UI',system-ui,-apple-system,sans-serif;color:var(--ink);background:var(--cream);line-height:1.75}
+  a{color:var(--green);text-decoration:none}
+  .wrap{max-width:1000px;margin:0 auto;padding:0 22px}
+
+  header{position:sticky;top:0;z-index:50;background:var(--dark);box-shadow:0 2px 14px rgba(0,0,0,.25)}
+  .nav{display:flex;justify-content:space-between;align-items:center;padding:12px 22px;max-width:1000px;margin:0 auto;flex-wrap:wrap;gap:8px}
+  .brand{color:#fff;font-weight:700}
+  .brand span{color:var(--gold)}
+  nav ul{display:flex;gap:16px;list-style:none;flex-wrap:wrap}
+  nav a{color:#dfe9e4;font-size:.9rem}
+  nav a:hover{color:var(--gold)}
+
+  .hero{background:linear-gradient(135deg,var(--dark),var(--green));color:#fff;padding:56px 0 64px;text-align:center}
+  .hero .badge{display:inline-block;background:var(--gold);color:#2b2100;font-weight:700;padding:6px 18px;border-radius:999px;letter-spacing:1.5px;font-size:.8rem;text-transform:uppercase;margin-bottom:16px}
+  .hero h1{font-size:2.1rem;line-height:1.25;margin-bottom:10px}
+  .hero p{max-width:720px;margin:0 auto 24px;color:#cfe3d8}
+  .btn{display:inline-block;padding:12px 24px;border-radius:10px;font-weight:600;margin:6px;transition:.25s;cursor:pointer;border:none;font-size:.95rem}
+  .btn-gold{background:var(--gold);color:#2b2100}
+  .btn-gold:hover{transform:translateY(-3px);box-shadow:0 8px 20px rgba(224,168,46,.4)}
+  .btn-ghost{border:2px solid rgba(255,255,255,.55);color:#fff;background:transparent}
+  .btn-ghost:hover{background:rgba(255,255,255,.12)}
+  .btn-green{background:var(--green);color:#fff}
+  .btn-green:hover{transform:translateY(-3px);box-shadow:0 8px 20px rgba(11,110,79,.35)}
+  .btn-outline{border:2px solid var(--green);color:var(--green);background:#fff}
+  .btn-outline:hover{background:var(--green);color:#fff}
+  .btn-dark{background:var(--dark);color:#fff}
+  .btn-dark:hover{transform:translateY(-3px)}
+  .btn-red{background:var(--red);color:#fff}
+  .btn-red:hover{transform:translateY(-3px)}
+
+  section.content{padding:48px 0}
+  h2.sec{color:var(--dark);font-size:1.6rem;border-left:6px solid var(--gold);padding-left:14px;margin-bottom:18px}
+  h3{color:var(--green);font-size:1.25rem;margin:28px 0 12px}
+  h4{color:var(--dark);margin:18px 0 8px}
+  p{margin-bottom:14px}
+  ul.plain{margin:0 0 14px 22px}
+  ul.plain li{margin-bottom:6px}
+
+  table{width:100%;border-collapse:collapse;margin:18px 0;background:#fff;font-size:.92rem}
+  th{background:var(--dark);color:var(--gold);padding:11px 14px;text-align:left}
+  td{padding:11px 14px;border-bottom:1px solid var(--line);vertical-align:top}
+  tr:nth-child(even) td{background:#f6f1e7}
+  .table-scroll{overflow-x:auto}
+
+  .box{border-radius:14px;padding:22px;margin:22px 0}
+  .box h4{margin-top:0}
+  .key{background:#eaf4ee;border:1px solid var(--green)}
+  .case{background:#fff8e8;border:1px solid var(--gold)}
+  .reflect{background:#f0e9f7;border:1px solid #7b5ea7}
+  .tips{background:#e8f1f5;border:1px solid #4a89a8}
+  .warn{background:#fdecea;border:1px solid var(--red)}
+  .dalil{background:#06342a;color:#fff;border-left:6px solid var(--gold)}
+  .dalil .ar{font-size:1.45rem;text-align:right;font-family:'Traditional Arabic','Amiri',serif;line-height:2;margin:10px 0;color:var(--gold)}
+  .dalil .tr{font-style:italic;color:#cfe3d8}
+  .dalil .src{font-size:.85rem;color:var(--gold);margin-top:8px}
+
+  .video{background:#fff;border:2px dashed var(--line);border-radius:14px;padding:26px;text-align:center;margin:24px 0}
+  .video .ph{background:var(--dark);color:#fff;border-radius:10px;padding:44px 20px;margin-bottom:12px;font-size:1.05rem}
+  .video .ph span{font-size:2.2rem;display:block;margin-bottom:8px}
+
+  .pager{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;margin:34px 0}
+
+  #uji{background:#f1ead9}
+  .quiz-card{background:#fff;border-radius:18px;box-shadow:0 10px 30px rgba(6,52,42,.12);padding:30px;margin-top:26px}
+  .quiz-head{background:var(--dark);color:#fff;border-radius:14px 14px 0 0;padding:20px 26px;margin:-30px -30px 22px}
+  .quiz-head h2{color:var(--gold);font-size:1.4rem}
+  .quiz-head p{margin:4px 0 0;font-size:.9rem;color:#cfe3d8}
+  .warnline{background:#fdecea;border:1px solid var(--red);color:var(--red);padding:10px 16px;border-radius:10px;font-size:.9rem;margin:14px 0}
+  fieldset{border:1px solid var(--line);border-radius:12px;padding:18px;margin:18px 0}
+  legend{font-weight:700;color:var(--dark);padding:0 10px}
+  .grid2{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+  label.f{display:block;font-weight:600;font-size:.88rem;margin-bottom:4px;color:var(--dark)}
+  input.t,select.t,textarea.t{width:100%;padding:10px 12px;border:1px solid var(--line);border-radius:8px;font:inherit;background:#fdfbf7}
+  input.t:focus,select.t:focus,textarea.t:focus{outline:2px solid var(--green);border-color:transparent}
+  textarea.t{min-height:90px;resize:vertical}
+  .q{border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:14px 0;background:#fdfbf7}
+  .q .qt{font-weight:600;margin-bottom:10px}
+  .q .opt{display:block;padding:8px 12px;border-radius:8px;cursor:pointer;transition:.15s}
+  .q .opt:hover{background:#eaf4ee}
+  .q .opt input{margin-right:8px;accent-color:var(--green)}
+  .q .opt.correct{background:#e2f3e8;border:1px solid var(--green)}
+  .q .opt.wrong{background:#fdecea;border:1px solid var(--red)}
+  .q .fb{display:none;margin-top:8px;font-size:.85rem;font-weight:600}
+  .q.done .fb{display:block}
+  .q.done .opt{pointer-events:none;opacity:.92}
+
+  .result{display:none;text-align:center;margin-top:26px}
+  .score-circle{width:150px;height:150px;border-radius:50%;margin:0 auto 12px;display:flex;flex-direction:column;justify-content:center;align-items:center;background:conic-gradient(#ddd 0);font-size:2.2rem;font-weight:800;color:var(--dark)}
+  .score-circle small{font-size:.72rem;font-weight:600;color:var(--muted)}
+  .result .detail{font-weight:600;color:var(--muted)}
+  .status{margin:14px auto;max-width:560px;padding:12px 16px;border-radius:10px;font-weight:600;display:none}
+  .status.ok{display:block;background:#e2f3e8;color:var(--green);border:1px solid var(--green)}
+  .status.err{display:block;background:#fdecea;color:var(--red);border:1px solid var(--red)}
+  .actions{display:flex;flex-wrap:wrap;justify-content:center;gap:8px;margin-top:18px}
+
+  footer{background:var(--dark);color:#cfe3d8;text-align:center;padding:28px 22px;font-size:.9rem}
+  footer a{color:var(--gold)}
+  @media(max-width:700px){.grid2{grid-template-columns:1fr}.hero h1{font-size:1.5rem}}
+  @media print{header,.hero,.pager,#cta-print,.actions{display:none!important}}
+</style>
+</head>
+<body id="top">
+
+<header>
+  <div class="nav">
+    <div class="brand">📘 Buku BK <span>ABI Center</span></div>
+    <nav><ul>
+      <li><a href="index.html">Beranda</a></li>
+      <li><a href="index.html#about">Tentang</a></li>
+      <li><a href="index.html#toc">Daftar Bab</a></li>
+      <li><a href="index.html#author">Penulis</a></li>
+      <li><a href="mailto:teguhmaulana32@gmail.com">Penulis</a></li>
+    </ul></nav>
+  </div>
+</header>
+
+<div class="hero">
+  <div class="wrap">
+    <span class="badge">Bab 2 • Pertemuan 3</span>
+    <h1>Mengelola Homesick:<br>Memahami dan Mengatasi Rindu Rumah</h1>
+    <p>Topik: <b>Adaptasi Kehidupan di Pesantren.</b> Memahami homesickness sebagai respons wajar, mengenali gejala fisik-emosional-kognitif, dan membangun strategi coping sehat berbasis model ASCA, teori Attachment Bowlby, serta nilai-nilai Islam tentang kesabaran dan ketenangan hati.</p>
+    <a class="btn btn-outline" style="border-color:#fff;color:#fff" href="index.html">← Kembali ke Daftar Bab</a>
+    <a class="btn btn-gold" href="#sub1">📖 Mulai Membaca</a>
+    <a class="btn btn-ghost" href="4.html">Pertemuan 4 →</a>
+  </div>
+</div>
+
+<section class="content"><div class="wrap">
+
+<h2 class="sec">Pendahuluan</h2>
+<p>Homesick — atau dalam bahasa Indonesia sering disebut <b>"rindu rumah"</b> — adalah pengalaman emosional yang hampir universal dialami santri baru. Rasa rindu ini bukan tanda kelemahan, bukan kurang iman, dan bukan "kurang semangat jihad menuntut ilmu". Homesick adalah <b>respons psikologis yang wajar</b> terhadap perubahan besar dalam kehidupan: berpisah dari figur lekat (orang tua, saudara), meninggalkan lingkungan familiar, dan memasuki dunia baru yang penuh tuntutan.</p>
+<p>Penelitian <b>Thurber &amp; Walton (2007)</b> menunjukkan bahwa <b>70–95% anak usia 9–18 tahun</b> yang tinggal di asrama, kamp musim panas, atau program boarding mengalami homesick pada tingkat tertentu. Di Indonesia, angka ini bahkan lebih tinggi karena budaya keluarga yang sangat erat (<i>collectivist culture</i>) dan jarak geografis yang jauh antara rumah santri dan pesantren.</p>
+<p>Dalam kerangka <b>ASCA (American School Counselor Association)</b>, pengelolaan homesick masuk pada domain <i>Social-Emotional</i> dengan kompetensi utama <b>M1.3: memahami bahwa perasaan dan keyakinan memengaruhi perilaku</b> dan <b>M3.2: menggunakan keterampilan coping yang sehat</b>. Pertemuan ketiga ini dirancang untuk membantu santri: (1) <b>mengenali</b> homesick sebagai respons normal, (2) <b>memetakan</b> gejala yang dialami, (3) <b>memilih</b> strategi coping yang sehat, dan (4) <b>menghubungkan</b> rasa rindu dengan makna spiritual — bahwa rindu adalah bagian dari fitrah manusia yang diajarkan oleh para nabi.</p>
+
+<div class="video">
+  <div class="ph"><span>▶️</span>Video: Homesick itu Wajar — Kisah Santri yang Berhasil Beradaptasi</div>
+  <p>Simak testimoni santri senior tentang bagaimana mereka melewati masa-masa sulit rindu rumah di tahun pertama.<br><small><i>Sumber: Youtube / Kanal BK SMP IT ABI Center — (ganti dengan embed video Anda)</i></small></p>
+</div>
+
+<div class="box key">
+  <h4>🔑 Konsep Kunci</h4>
+  <p><b>Homesickness:</b> distress psikologis akibat perpisahan dari rumah dan figur lekat, ditandai gejala emosional, fisik, kognitif, dan perilaku (Thurber &amp; Walton, 2007).</p>
+  <p><b>Attachment (Kelekatan):</b> ikatan emosional mendalam antara anak dengan figur pengasuh utama (Bowlby, 1969). Homesick adalah "sinyal" bahwa sistem kelekatan aktif.</p>
+  <p><b>Coping Strategy:</b> cara individu mengelola stresor. Dibedakan menjadi <i>problem-focused</i> (mengatasi masalah) dan <i>emotion-focused</i> (mengelola emosi) (Lazarus &amp; Folkman, 1984).</p>
+  <p><b>Grounding Technique:</b> teknik menenangkan diri dengan menghubungkan kembali ke "saat ini" melalui panca indera (5-4-3-2-1 technique).</p>
+  <p><b>Sabar (Ash-Shabr):</b> dalam Islam, sabar bukan pasrah pasif, melainkan <i>habshun nafs</i> — menahan diri untuk tetap taat di tengah ujian (QS. Al-Baqarah: 153).</p>
+</div>
+
+<div class="box case">
+  <h4>📖 Studi Kasus 1: "Air Mata di Balik Bantal"</h4>
+  <p>Aisyah, santri baru kelas VII, menangis setiap malam di balik bantal agar tidak terdengar teman sekamar. Siang hari ia terlihat ceria, tapi malam hari ia memeluk bantal yang berbau seperti bantal di rumah. Ia mulai sakit perut, tidak nafsu makan, dan nilainya turun. Musyrif mengira ia "manja" dan menasihatinya agar "lebih kuat". Aisyah semakin menutup diri.</p>
+  <p><b>Penyelesaian:</b> Guru BK melakukan pendekatan personal, menormalisasi perasaannya ("Rindu itu tanda kamu sayang keluarga, itu bagus"), mengajarkannya teknik <i>grounding 5-4-3-2-1</i>, memfasilitasi jadwal telepon terjadwal dengan ibu, dan mengajaknya menulis "Jurnal Rindu" yang dikirim ke orang tua setiap Jumat. Dalam 3 minggu, Aisyah mulai tidur nyenyak dan bergabung dengan ekstrakurikuler kaligrafi.</p>
+  <p><b>Pembelajaran:</b> Homesick yang <i>tidak dinormalisasi</i> dan <i>tidak ditangani</i> dapat berkembang menjadi depresi ringan, somatisasi (sakit fisik tanpa sebab medis), dan penurunan prestasi. Intervensi dini yang empatik adalah kunci.</p>
+</div>
+
+<div class="box reflect">
+  <h4>💭 Refleksi untuk Guru BK &amp; Pengasuh Pesantren Indonesia</h4>
+  <p>Di Indonesia, homesick sering distigma sebagai "cengeng", "manja", atau "kurang iman". Stigma ini membuat santri menyembunyikan perasaannya, yang justru memperburuk kondisi. Guru BK perlu mengubah narasi: <b>"Rindu rumah adalah tanda hati yang lembut, dan hati yang lembut adalah milik orang-orang yang dicintai Allah."</b> Ciptakan budaya asrama di mana santri boleh berkata "aku rindu rumah" tanpa dihakimi. Normalisasi adalah langkah pertama penyembuhan.</p>
+</div>
+
+<h3 id="sub1">1.1 Landasan Teoretis: Mengapa Homesick Terjadi?</h3>
+<p>Pemahaman teoretis membantu guru BK membedakan homesick <i>normal</i> dari homesick <i>patologis</i>, serta memilih intervensi yang tepat.</p>
+
+<h4>1.1.1 Teori Kelekatan (Attachment Theory — Bowlby, 1969)</h4>
+<p>John Bowlby menjelaskan bahwa manusia terlahir dengan <b>sistem kelekatan</b> (<i>attachment system</i>) yang aktif ketika merasa terancam, lelah, atau terpisah dari figur lekat (<i>attachment figure</i>). Sistem ini menghasilkan perilaku <i>proximity-seeking</i> — upaya mendekati figur lekat untuk merasa aman. Ketika santri baru masuk pesantren, figur lekat (ibu, ayah, kakak) secara fisik tidak tersedia. Sistem kelekatan tetap aktif, menghasilkan <b>protes (menangis, marah), keputusasaan (menarik diri), dan detasemen (mati rasa)</b>. Homesick adalah manifestasi dari fase "protes" ini. Seiring waktu, santri membentuk <i>secure base</i> baru (musyrif, teman dekat, guru BK) dan sistem kelekatan beradaptasi.</p>
+
+<h4>1.1.2 Model Transaksional Stres &amp; Coping (Lazarus &amp; Folkman, 1984)</h4>
+<p>Lazarus &amp; Folkman menjelaskan bahwa stres (termasuk homesick) muncul dari <b>proses appraisal</b>: santri menilai situasi ("Aku jauh dari rumah, ini berbahaya") dan menilai sumber daya ("Aku tidak punya teman, aku tidak bisa bertahan"). Homesick berat terjadi ketika santri menilai <i>tuntutan &gt; sumber daya</i>. Tugas guru BK: membantu santri <b>re-appraisal</b> ("Ini tantangan yang bisa aku lewati") dan <b>memperluas sumber daya</b> (teman, musyrif, keterampilan coping).</p>
+
+<h4>1.1.3 Hierarki Kebutuhan Maslow (lanjutan dari Pertemuan 1)</h4>
+<p>Homesick mengancam dua kebutuhan dasar Maslow secara bersamaan: <b>rasa aman</b> (security) dan <b>cinta/kasih sayang</b> (belongingness). Santri yang homesick sulit mencapai kebutuhan tingkat tinggi (harga diri, aktualisasi diri) sebelum kedua kebutuhan ini terpenuhi. Intervensi BK harus fokus pada pemenuhan level 2–3: menciptakan rasa aman di asrama dan membangun ikatan sosial baru.</p>
+
+<h4>1.1.4 Penelitian Homesick Kontemporer (Thurber &amp; Walton, 2007)</h4>
+<p>Christopher Thurber, peneliti homesick terkemuka, menemukan bahwa homesick dipengaruhi oleh: (1) <b>faktor disposisional</b> (usia muda, pengalaman pertama jauh dari rumah, kecemasan tinggi), (2) <b>faktor keluarga</b> (kelekatan tidak aman, orang tua cemas), (3) <b>faktor lingkungan</b> (budaya asrama yang tidak mendukung, bullying), dan (4) <b>faktor pengalaman</b> (kurang pengalaman mandiri sebelumnya). Pengetahuan ini membantu guru BK melakukan <b>screening dini</b> terhadap santri berisiko.</p>
+
+<div class="box dalil">
+  <h4>🕌 Landasan Al-Qur'an &amp; Hadits</h4>
+  <p><b>1. Kesabaran atas Ujian Perpisahan — QS. Al-Baqarah: 156</b></p>
+  <div class="ar">الَّذِينَ إِذَا أَصَابَتْهُم مُّصِيبَةٌ قَالُوا إِنَّا لِلَّهِ وَإِنَّا إِلَيْهِ رَاجِعُونَ</div>
+  <p class="tr">"Yaitu orang-orang yang apabila ditimpa musibah, mereka mengucapkan: 'Inna lillahi wa inna ilaihi raji'un' (sesungguhnya kami milik Allah dan kepada-Nya-lah kami kembali)."</p>
+  <p class="src">📌 Perpisahan dengan keluarga adalah "musibah kecil" yang mengajarkan santri tentang hakikat kepemilikan — semua titipan Allah, termasuk orang tua.</p>
+  <p style="margin-top:14px"><b>2. Ketenangan Hati dengan Dzikir — QS. Ar-Ra'd: 28</b></p>
+  <div class="ar">أَلَا بِذِكْرِ اللَّهِ تَطْمَئِنُّ الْقُلُوبُ</div>
+  <p class="tr">"Ingatlah, hanya dengan mengingati Allah-lah hati menjadi tenteram."</p>
+  <p class="src">📌 Homesick adalah keresahan hati. Obatnya bukan hanya telepon ibu, tetapi juga dzikir — menghadirkan Allah sebagai "figur lekat" yang selalu dekat.</p>
+  <p style="margin-top:14px"><b>3. Janji Kemudahan — QS. Al-Insyirah: 5–6</b></p>
+  <div class="ar">فَإِنَّ مَعَ الْعُسْرِ يُسْرًا ۝ إِنَّ مَعَ الْعُسْرِ يُسْرًا</div>
+  <p class="tr">"Karena sesungguhnya sesudah kesulitan itu ada kemudahan. Sesungguhnya sesudah kesulitan itu ada kemudahan."</p>
+  <p class="src">📌 Ayat ini diulang dua kali untuk penekanan — homesick pasti berlalu, kemudahan pasti datang. Santri perlu diingatkan bahwa fase ini <i>sementara</i>.</p>
+  <p style="margin-top:14px"><b>4. Kesabaran Sebagian dari Iman — Hadits Riwayat Muslim</b></p>
+  <div class="ar">وَالصَّبْرُ ضِيَاءٌ</div>
+  <p class="tr">"Dan kesabaran itu adalah cahaya."</p>
+  <p class="src">📌 Sabar menghadapi homesick bukan kepasrahan, melainkan cahaya yang menerangi jalan adaptasi.</p>
+  <p style="margin-top:14px"><b>5. Kisah Nabi Ya'qub AS yang Rindu Yusuf — QS. Yusuf: 84–86</b></p>
+  <div class="ar">قَالَ إِنَّمَا أَشْكُو بَثِّي وَحُزْنِي إِلَى اللَّهِ</div>
+  <p class="tr">"Ya'qub berkata: 'Sesungguhnya hanyalah kepada Allah aku mengadukan kesusahan dan kesedihanku.'" (QS. Yusuf: 86)</p>
+  <p class="src">📌 Nabi Ya'qub menangis merindukan Yusuf hingga matanya putih (QS. Yusuf: 84). Menangis karena rindu <b>bukan aib</b> — yang penting adalah mengadukannya kepada Allah, bukan kepada keputusasaan.</p>
+</div>
+
+<div class="video">
+  <div class="ph"><span>▶️</span>Video: Kisah Nabi Ya'qub &amp; Yusuf — Rindu yang Mengajarkan Kesabaran</div>
+  <p><small><i>Sumber: Youtube / Kanal Pendidikan — (ganti dengan embed video Anda)</i></small></p>
+</div>
+
+<h3>1.2 Komponen Layanan Pertemuan Ketiga</h3>
+<p>Merujuk struktur ASCA, pertemuan 3 dijabarkan menjadi empat komponen kegiatan yang saling terkait.</p>
+
+<h4>1.2.1 Psikoedukasi: Mengenali Homesick (Normalisasi &amp; Pemetaan Gejala)</h4>
+<p>Guru BK membuka sesi dengan <b>normalisasi</b>: "Siapa di sini yang pernah rindu rumah? Angkat tangan." Biasanya 80–90% santri mengangkat tangan. Ini langsung mengurangi stigma. Selanjutnya, santri diajak memetakan gejala homesick dalam <b>empat dimensi</b>:</p>
+<div class="table-scroll"><table>
+<tr><th>Dimensi</th><th>Gejala Ringan (Normal)</th><th>Gejala Berat (Perlu Intervensi)</th></tr>
+<tr><td><b>Emosional</b></td><td>Sedih sesekali, rindu keluarga, terharu saat mendengar lagu daerah</td><td>Menangis terus-menerus, merasa hampa, mudah marah, putus asa</td></tr>
+<tr><td><b>Fisik</b></td><td>Susah tidur 1–2 malam, nafsu makan sedikit berkurang</td><td>Insomnia berkepanjangan, sakit perut/mual tanpa sebab medis, sakit kepala berulang</td></tr>
+<tr><td><b>Kognitif</b></td><td>Sering teringat rumah, sulit konsentrasi sesaat</td><td>Pikiran negatif menetap ("Aku tidak akan betah", "Semua membenciku"), sulit belajar</td></tr>
+<tr><td><b>Perilaku</b></td><td>Menelpon orang tua lebih sering, mencari teman sekampung</td><td>Menarik diri dari pergaulan, bolos kegiatan, ingin pulang paksa, self-harm</td></tr>
+</table></div>
+<p>Santri diajak mengisi <b>"Peta Homesick Pribadi"</b> — checklist gejala yang dialami dalam 1 minggu terakhir. Ini membantu guru BK melakukan <i>screening dini</i>.</p>
+
+<h4>1.2.2 Strategi Coping Sehat (Coping Toolkit)</h4>
+<p>Santri diajarkan <b>"Kotak Peralatan Coping"</b> (<i>Coping Toolkit</i>) yang terdiri dari strategi <i>problem-focused</i> dan <i>emotion-focused</i>:</p>
+<ul class="plain">
+  <li><b>🗣️ Bicara (Talk):</b> curhat ke teman dekat, musyrif, atau guru BK. Ingat: <i>"Al-mu'minu mir'atul mu'min"</i> — seorang mukmin adalah cermin bagi mukmin lainnya (HR. Abu Dawud).</li>
+  <li><b>✍️ Tulis (Write):</b> "Jurnal Rindu" — menulis surat untuk orang tua (tidak harus dikirim), menulis 3 hal yang disyukuri hari ini.</li>
+  <li><b>🕌 Dzikir &amp; Shalat (Pray):</b> shalat sunnah, dzikir pagi-petang, membaca QS. Ar-Ra'd: 28 sebagai afirmasi.</li>
+  <li><b>🏃 Gerak (Move):</b> olahraga ringan, jalan pagi, senam — melepaskan endorfin.</li>
+  <li><b>🎨 Ekspresikan (Create):</b> menggambar, menulis puisi, bermain musik — sublimasi emosi.</li>
+  <li><b>🤝 Terhubung (Connect):</b> bergabung dengan ekstrakurikuler, menjadi relawan, membantu teman yang juga homesick.</li>
+  <li><b>🧘 Grounding 5-4-3-2-1:</b> sebutkan 5 benda yang dilihat, 4 yang diraba, 3 yang didengar, 2 yang dicium, 1 yang dirasakan — menarik pikiran kembali ke "saat ini".</li>
+</ul>
+
+<div class="box case">
+  <h4>📖 Studi Kasus 2: "Jurnal Rindu yang Menyembuhkan"</h4>
+  <p>Bilal, santri kelas VIII, tidak pernah menangis tapi menarik diri. Ia tidak ikut kegiatan, makan sedikit, dan tidur larut malam. Guru BK tidak memaksanya bicara, tetapi memberinya "Jurnal Rindu" — buku kecil dengan prompt harian: "Hari ini aku rindu...", "Hari ini aku bersyukur untuk...", "Besok aku akan mencoba...". Setelah 2 minggu, Bilal mulai menulis lebih panjang. Di halaman ke-14, ia menulis: "Aku rindu masakan ibu, tapi aku mulai suka nasi goreng kantin." Guru BK tahu: Bilal sedang beradaptasi.</p>
+  <p><b>Pembelajaran:</b> Tidak semua santri menangis. <i>Withdrawal</i> (menarik diri) adalah tanda homesick yang sering terlewatkan. Jurnal adalah alat non-verbal yang aman.</p>
+</div>
+
+<h4>1.2.3 Peran Lingkungan: Musyrif, Teman Sebaya, dan Orang Tua</h4>
+<p>Homesick tidak bisa ditangani santri sendirian. Dibutuhkan <b>jejaring dukungan</b>:</p>
+<div class="table-scroll"><table>
+<tr><th>Pihak</th><th>Peran</th><th>Aksi Konkret</th></tr>
+<tr><td><b>Santri sendiri</b></td><td>Mengenal gejala, memilih coping sehat, berani minta bantuan</td><td>Mengisi Peta Homesick, menggunakan Coping Toolkit, lapor musyrif jika gejala berat</td></tr>
+<tr><td><b>Teman sebaya</b></td><td>Peer support, mengurangi kesepian</td><td>Mengajak makan bersama, tidur bersebelahan, menjadi "buddy system"</td></tr>
+<tr><td><b>Musyrif/Musrifah</b></td><td>Deteksi dini, dukungan harian</td><td>Observasi perubahan perilaku, dengarkan tanpa menghakimi, lapor guru BK jika perlu</td></tr>
+<tr><td><b>Guru BK</b></td><td>Intervensi profesional, psikoedukasi, rujukan</td><td>Sesi individual/kelompok, screening, koordinasi dengan orang tua &amp; psikolog jika perlu</td></tr>
+<tr><td><b>Orang Tua</b></td><td>Dukungan emosional, tidak "menarik" santri</td><td>Telepon terjadwal (tidak setiap hari), kata-kata positif ("Kamu pasti bisa"), tidak menjanjikan "pulang cepat"</td></tr>
+<tr><td><b>Pesantren</b></td><td>Budaya asrama yang suportif</td><td>Kegiatan bonding, kebijakan telepon yang seimbang, larangan bullying terkait homesick</td></tr>
+</table></div>
+
+<h4>1.2.4 Membuat "Kontrak Adaptasi" &amp; Rencana Tindak Lanjut</h4>
+<p>Setiap santri membuat <b>"Kontrak Adaptasi 30 Hari"</b> — komitmen pribadi yang berisi: (1) 3 strategi coping yang akan dicoba, (2) 1 orang yang akan diajak bicara jika sedih, (3) 1 kegiatan baru yang akan diikuti, (4) jadwal telepon dengan orang tua. Kontrak ini ditandatangani santri dan musyrif sebagai "saksi". Setelah 30 hari, dilakukan evaluasi bersama: apa yang berhasil, apa yang perlu diubah.</p>
+
+<div class="box case">
+  <h4>📖 Studi Kasus 3: "Orang Tua yang Justru Memperparah Homesick"</h4>
+  <p>Ibu dari Zidan menelepon setiap hari, menangis di telepon, dan berkata "Kamu kangen ya? Ibu juga. Mau pulang saja kalau tidak betah." Zidan yang awalnya mulai beradaptasi, kembali menangis dan meminta pulang. Guru BK melakukan <b>psikoedukasi orang tua</b>: menjelaskan bahwa homesick adalah fase normal, menelepon setiap hari justru menghambat adaptasi, dan kata-kata "pulang saja" mengirim pesan "kamu tidak mampu". Disepakati: telepon 2x seminggu (Rabu &amp; Minggu), durasi 15 menit, topik positif.</p>
+  <p><b>Pembelajaran:</b> Homesick bukan hanya masalah santri — <b>orang tua juga bisa "homesick" terhadap anak</b>. Psikoedukasi orang tua adalah bagian penting dari intervensi.</p>
+</div>
+
+<h3>1.3 Tabel Perbandingan</h3>
+<h4>1.3.1 Homesick Normal vs Homesick Patologis (Kapan Perlu Rujukan?)</h4>
+<div class="table-scroll"><table>
+<tr><th>Aspek</th><th>✅ Homesick Normal (Adaptif)</th><th>⚠️ Homesick Patologis (Perlu Intervensi)</th></tr>
+<tr><td>Durasi</td><td>1–4 minggu pertama, berkurang bertahap</td><td>&gt; 1 bulan, tidak membaik atau memburuk</td></tr>
+<tr><td>Intensitas</td><td>Sesekali sedih, masih bisa tertawa</td><td>Sedih menetap, sulit merasakan senang</td></tr>
+<tr><td>Fungsi sosial</td><td>Masih berteman, ikut kegiatan</td><td>Menarik diri, menolak bergaul</td></tr>
+<tr><td>Fungsi akademik</td><td>Konsentrasi sedikit terganggu, masih bisa belajar</td><td>Tidak bisa konsentrasi, nilai anjlok drastis</td></tr>
+<tr><td>Fungsi fisik</td><td>Tidur &amp; makan sedikit terganggu</td><td>Insomnia berat, berat badan turun, sakit berulang</td></tr>
+<tr><td>Pikiran</td><td>"Aku rindu rumah, tapi aku pasti bisa"</td><td>"Aku tidak akan pernah betah, lebih baik mati saja"</td></tr>
+<tr><td>Tindakan</td><td>Curhat, dzikir, telepon orang tua</td><td>Bolos, self-harm, bicara tentang bunuh diri</td></tr>
+<tr><td>Respons terhadap dukungan</td><td>Membaik dengan dukungan teman/musyrif</td><td>Tidak membaik, perlu rujukan ke psikolog/psikiater</td></tr>
+</table></div>
+
+<h4>1.3.2 Coping Adaptif vs Coping Maladaptif</h4>
+<div class="table-scroll"><table>
+<tr><th>Coping Adaptif (Sehat)</th><th>Coping Maladaptif (Tidak Sehat)</th><th>Dampak Jangka Panjang</th></tr>
+<tr><td>Bicara dengan teman/musyrif/BK</td><td>Menyimpan sendiri, isolasi diri</td><td>Adaptif: rasa memiliki meningkat. Maladaptif: depresi</td></tr>
+<tr><td>Dzikir, shalat, membaca Al-Qur'an</td><td>Meninggalkan ibadah, marah pada Allah</td><td>Adaptif: ketenangan spiritual. Maladaptif: krisis iman</td></tr>
+<tr><td>Ikut kegiatan, olahraga</td><td>Bolos, tidur sepanjang hari</td><td>Adaptif: keterampilan baru. Maladaptif: keterbelakangan sosial</td></tr>
+<tr><td>Menulis jurnal, ekspresi seni</td><td>Merusak barang, melukai diri</td><td>Adaptif: regulasi emosi. Maladaptif: trauma</td></tr>
+<tr><td>Telepon terjadwal dengan orang tua</td><td>Telepon setiap hari, menangis di telepon</td><td>Adaptif: otonomi tumbuh. Maladaptif: ketergantungan</td></tr>
+<tr><td>Menerima bantuan</td><td>Menolak bantuan, "aku kuat sendiri"</td><td>Adaptif: resiliensi. Maladaptif: burnout</td></tr>
+</table></div>
+
+<h4>1.3.3 Peran Tiga Pilar dalam Penanganan Homesick</h4>
+<div class="table-scroll"><table>
+<tr><th>Situasi</th><th>🧑‍🎓 Santri</th><th>👨‍🏫 Musyrif / Guru BK</th><th>👨‍👩‍👦 Orang Tua</th></tr>
+<tr><td>Santri menangis malam pertama</td><td>Boleh menangis, cari musyrif</td><td>Dampingi, normalisasi, jangan dihakimi</td><td>Jangan langsung datang, telepon besok pagi</td></tr>
+<tr><td>Santri tidak nafsu makan 2 hari</td><td>Lapor musyrif, coba makan sedikit-sedikit</td><td>Observasi, ajak makan bersama, lapor BK jika berlanjut</td><td>Kirim makanan favorit (sekali saja, bukan setiap hari)</td></tr>
+<tr><td>Santri ingin pulang paksa</td><td>Bicara dulu dengan BK sebelum memutuskan</td><td>Dengarkan, jelaskan fase adaptasi, libatkan orang tua</td><td>Jangan langsung jemput, dengarkan anak, konsultasi BK</td></tr>
+<tr><td>Santri sakit fisik berulang</td><td>Lapor UKS, jujur tentang keluhan</td><td>Periksa ke dokter, pertimbangkan faktor psikosomatis</td><td>Support, jangan menuduh "cari perhatian"</td></tr>
+<tr><td>Santri mulai beradaptasi (bulan ke-2)</td><td>Syukur, bantu teman yang masih homesick</td><td>Apresiasi, beri peran kepemimpinan kecil</td><td>Puji, jangan "menguji" dengan godaan pulang</td></tr>
+</table></div>
+
+<div class="box tips">
+  <h4>💡 Tips Praktis untuk Guru BK</h4>
+  <ul class="plain">
+    <li><b>Screening minggu pertama:</b> bagikan "Peta Homesick" kepada semua santri baru, identifikasi yang berisiko tinggi (usia muda, pertama kali jauh dari rumah, riwayat kecemasan).</li>
+    <li><b>Buddy System:</b> pasangkan santri baru dengan senior yang pernah mengalami homesick dan berhasil beradaptasi — <i>peer modeling</i> lebih efektif daripada nasihat guru.</li>
+    <li><b>Jadwal Telepon Terstruktur:</b> sepakati dengan orang tua: telepon 2x seminggu, durasi 15–20 menit, topik positif. Hindari telepon setiap hari.</li>
+    <li><b>Psikoedukasi Orang Tua:</b> kirim surat/pesan grup WhatsApp ke orang tua: "Homesick itu normal. Jangan menjanjikan 'pulang cepat'. Katakan: 'Kami bangga padamu, kamu pasti bisa.'"</li>
+    <li><b>Kegiatan Bonding:</b> malam Jumat: <i>halaqah</i> ringan, makan bersama, permainan kelompok — membangun <i>belongingness</i>.</li>
+    <li><b>Rujukan Tepat Waktu:</b> jika gejala &gt; 1 bulan, ada pikiran self-harm, atau fungsi harian terganggu berat — rujuk ke psikolog/psikiater. Jangan ditangani sendiri.</li>
+  </ul>
+</div>
+
+<div class="box warn">
+  <h4>⚠️ Kesalahan yang Sering Terjadi</h4>
+  <ul class="plain">
+    <li>Menstigma homesick sebagai "cengeng", "manja", atau "kurang iman" — membuat santri menyembunyikan perasaan.</li>
+    <li>Memaksa santri "kuat sendiri" tanpa mengajarkan strategi coping.</li>
+    <li>Membiarkan orang tua menelepon setiap hari — menghambat adaptasi.</li>
+    <li>Mengabaikan tanda-tanda homesick patologis (withdrawal, self-harm) dengan alasan "nanti juga sembuh sendiri".</li>
+    <li>Menjanjikan "pulang cepat" untuk menenangkan santri — ini kebohongan yang merusak kepercayaan.</li>
+    <li>Tidak melibatkan musyrif dalam deteksi dini — musyrif adalah "mata dan telinga" pertama di asrama.</li>
+    <li>Menyamakan semua santri — padahal setiap anak punya kecepatan adaptasi berbeda.</li>
+  </ul>
+</div>
+
+<div class="video">
+  <div class="ph"><span>▶️</span>Video: Teknik Grounding 5-4-3-2-1 &amp; Cara Membuat Jurnal Rindu</div>
+  <p><small><i>Sumber: Youtube / Kanal Pendidikan — (ganti dengan embed video Anda)</i></small></p>
+</div>
+
+<h3>1.4 Kesimpulan</h3>
+<p>Pertemuan ketiga mengajarkan bahwa <b>homesick adalah respons manusiawi yang wajar</b>, bukan aib atau tanda kelemahan. Dengan landasan teori <b>Attachment Bowlby</b>, santri memahami bahwa rindu adalah sinyal sistem kelekatan yang sehat; dengan <b>Model Lazarus &amp; Folkman</b>, santri belajar bahwa coping yang dipilih menentukan apakah homesick menjadi batu loncatan atau batu sandungan; dengan <b>hierarki Maslow</b>, guru BK tahu bahwa rasa aman dan cinta harus dipenuhi dulu sebelum santri bisa berkembang.</p>
+<p>Dalil Al-Qur'an (QS. Al-Baqarah: 156, QS. Ar-Ra'd: 28, QS. Al-Insyirah: 5–6) dan kisah <b>Nabi Ya'qub AS</b> yang rindu Yusuf mengajarkan bahwa menangis karena rindu <b>bukan aib</b> — yang penting adalah mengadukannya kepada Allah, bukan kepada keputusasaan. Santri yang berhasil mengelola homesick akan tumbuh menjadi pribadi yang <b>resilien</b>, <b>mandiri</b>, dan <b>dekat dengan Allah</b> — fondasi bagi bab-bab selanjutnya: kemandirian, kedisiplinan, tanggung jawab, dan anti-bullying.</p>
+
+<h3>📚 Daftar Pustaka</h3>
+<ul class="plain">
+  <li>American School Counselor Association. (2019). <i>The ASCA National Model: A Framework for School Counseling Programs</i> (4th ed.). Alexandria, VA: ASCA.</li>
+  <li>American School Counselor Association. (2022). <i>ASCA Mindsets &amp; Behaviors for Student Success.</i> Alexandria, VA: ASCA.</li>
+  <li>Bowlby, J. (1969). <i>Attachment and Loss: Vol. 1. Attachment.</i> New York: Basic Books.</li>
+  <li>Fisher, S. (1989). <i>Homesickness, Cognition, and Health.</i> Hove: Lawrence Erlbaum Associates.</li>
+  <li>Lazarus, R. S. &amp; Folkman, S. (1984). <i>Stress, Appraisal, and Coping.</i> New York: Springer.</li>
+  <li>Maslow, A. H. (1943). A theory of human motivation. <i>Psychological Review, 50</i>(4), 370–396.</li>
+  <li>Thurber, C. A. &amp; Walton, E. A. (2007). Homesickness and adjustment in university students. <i>Journal of American College Health, 55</i>(5), 263–270.</li>
+  <li>Prayitno &amp; Amti, E. (2004). <i>Dasar-Dasar Bimbingan dan Konseling.</i> Jakarta: Rineka Cipta.</li>
+  <li>Yusuf, S. &amp; Nurihsan, J. (2010). <i>Landasan Bimbingan dan Konseling.</i> Bandung: PT Remaja Rosdakarya.</li>
+  <li>Al-Qur'an Al-Karim (QS. Al-Baqarah: 153, 156; Ar-Ra'd: 28; Al-Insyirah: 5–6; Yusuf: 84–86).</li>
+  <li>Imam Bukhari &amp; Muslim. <i>Shahih</i> (hadits kesabaran, cermin mukmin, dzikir).</li>
+  <li>Erizon, T. M. (2026). <i>Buku Bimbingan dan Konseling.</i> SMP IT ABI Center.</li>
+</ul>
+
+<div class="pager">
+  <a class="btn btn-outline" href="2.html">← Pertemuan 2</a>
+  <a class="btn btn-dark" href="#top">↑ Ke Atas</a>
+  <a class="btn btn-green" href="4.html">Pertemuan 4: Adaptasi Budaya Pesantren →</a>
+</div>
+
+<!-- =================== UJI FORMATIF =================== -->
+<section id="uji"><div class="wrap">
+  <div class="quiz-card">
+    <div class="quiz-head">
+      <h2>📋 Uji Formatif 3: Mengelola Homesick — Memahami dan Mengatasi Rindu Rumah</h2>
+      <p>📝 Bagian A: Pilihan Ganda (10 soal, skor 10/soal) &nbsp;|&nbsp; ✍️ Bagian B: Essay (5 soal, skor 20/soal)<br>
+      📚 Materi: Homesickness, Attachment Theory, Lazarus Coping, gejala &amp; coping sehat, dalil Al-Qur'an/Hadits</p>
+    </div>
+    <div class="warnline">⚠️ Mohon lengkapi semua data dan jawaban terlebih dahulu sebelum mengirim!</div>
+
+    <form id="quizForm" onsubmit="return false">
+      <fieldset>
+        <legend>👤 Data Santri / Peserta</legend>
+        <div class="grid2">
+          <div><label class="f">* Nama Lengkap</label><input class="t" id="nama" required placeholder="Nama lengkap Anda"></div>
+          <div><label class="f">* NIS / NISN</label><input class="t" id="nis" required placeholder="Nomor induk santri"></div>
+          <div><label class="f">* Kelas / Rombel</label><input class="t" id="kelas" required placeholder="Contoh: VII A"></div>
+          <div><label class="f">Asrama / Kamar</label><input class="t" id="asrama" placeholder="Contoh: Asrama Al-Fatih / Kamar 7"></div>
+          <div><label class="f">Wali Kelas / Musyrif</label><input class="t" id="wali" placeholder="Nama wali kelas / musyrif"></div>
+          <div><label class="f">📅 Tanggal Ujian</label><input class="t" type="date" id="tanggal"></div>
+          <div><label class="f">Semester</label>
+            <select class="t" id="semester">
+              <option>Semester 1 (Ganjil)</option><option>Semester 2 (Genap)</option>
+              <option>Semester 3 (Ganjil)</option><option>Semester 4 (Genap)</option>
+              <option>Semester 5 (Ganjil)</option><option>Semester 6 (Genap)</option>
+            </select>
+          </div>
+          <div><label class="f">Guru BK</label><input class="t" id="gurubk" value="Teguh Maulana Erizon"></div>
+        </div>
+      </fieldset>
+
+      <fieldset>
+        <legend>📋 Bagian A – Pilihan Ganda</legend>
+        <div id="pgArea"></div>
+      </fieldset>
+
+      <fieldset>
+        <legend>✍️ Bagian B – Essay</legend>
+        <div id="esArea"></div>
+      </fieldset>
+
+      <div class="result" id="result">
+        <div class="score-circle" id="circle"><span id="scoreNum">0</span><small>SKOR PG /100</small></div>
+        <div class="detail" id="scoreDetail">Bagian A (PG): 0/100 | Bagian B (Essay): dinilai Guru BK</div>
+        <div class="status" id="status"></div>
+      </div>
+
+      <div class="actions" id="cta-print">
+        <button class="btn btn-gold" type="button" onclick="submitAll()">✉️ KIRIM JAWABAN &amp; LIHAT HASIL</button>
+        <button class="btn btn-dark" type="button" onclick="downloadPDF()">📥 UNDUH PDF LENGKAP</button>
+        <button class="btn btn-outline" type="button" onclick="downloadScore()">📊 UNDUH SKOR SAJA</button>
+        <button class="btn btn-green" type="button" onclick="sendEmail()">✉️ KIRIM EMAIL GURU BK</button>
+        <button class="btn btn-red" type="button" onclick="resetAll()">🔄 MULAI ULANG</button>
+      </div>
+    </form>
+  </div>
+</div></section>
+
+</div></section>
+
+<footer>
+  © 2026 Teguh Maulana Erizon — SMP IT ABI Center |
+  <a href="mailto:teguhmaulana32@gmail.com">teguhmaulana32@gmail.com</a><br>
+  <i>"Membimbing adalah menanam adab, memanen akhlak."</i>
+</footer>
+
+<script>
+/* =====================================================================
+   KONFIGURASI EMAIL — formSubmit.co
+   ⚠️ CATATAN: Pengiriman PERTAMA akan memicu email aktivasi dari
+   formSubmit ke teguhmaulana32@gmail.com. Klik tombol aktivasi
+   satu kali, setelah itu semua hasil ujian masuk sebagai email baru
+   berformat tabel rapi.
+   ===================================================================== */
+const EMAIL = "teguhmaulana32@gmail.com";
+const SUBJECT = "📩 Hasil Uji Formatif Pertemuan 3 — Buku BK Pesantren (ABI Center)";
+
+/* ---------- BANK SOAL ---------- */
+const PG = [
+ {q:"Menurut Thurber & Walton (2007), persentase anak usia 9–18 tahun yang tinggal di asrama dan mengalami homesick adalah...", o:["10–20%","30–40%","50–60%","70–95%"], a:3},
+ {q:"Teori yang menjelaskan bahwa homesick adalah sinyal aktifnya 'sistem kelekatan' terhadap figur pengasuh dikembangkan oleh...", o:["Maslow","Bowlby (Attachment Theory)","Lazarus & Folkman","Gagné"], a:1},
+ {q:"Dalam Model Transaksional Lazarus & Folkman, homesick berat terjadi ketika santri menilai...", o:["Tuntutan < sumber daya","Tuntutan = sumber daya","Tuntutan > sumber daya","Tidak ada hubungan"], a:2},
+ {q:"Ayat Al-Qur'an yang mengajarkan bahwa 'hanya dengan mengingat Allah-lah hati menjadi tenteram' adalah...", o:["QS. Al-Baqarah: 156","QS. Ar-Ra'd: 28","QS. Al-Insyirah: 5","QS. Yusuf: 84"], a:1},
+ {q:"Nabi yang menangis merindukan anaknya hingga matanya putih, sebagai teladan bahwa rindu bukan aib, adalah...", o:["Nabi Ibrahim AS","Nabi Muhammad SAW","Nabi Ya'qub AS (merindukan Yusuf)","Nabi Musa AS"], a:2},
+ {q:"Teknik grounding 5-4-3-2-1 berfungsi untuk...", o:["Menghafal materi pelajaran","Menarik pikiran kembali ke 'saat ini' melalui panca indera","Menghitung jumlah teman","Membuat jadwal harian"], a:1},
+ {q:"Coping strategy yang termasuk MALADAPTIF (tidak sehat) dalam menghadapi homesick adalah...", o:["Curhat ke musyrif","Menulis jurnal rindu","Menarik diri dari pergaulan & isolasi","Ikut ekstrakurikuler"], a:2},
+ {q:"Durasi homesick NORMAL (adaptif) biasanya berlangsung...", o:["1–4 minggu pertama, berkurang bertahap","Lebih dari 6 bulan tanpa membaik","Hanya 1 hari","Selamanya"], a:0},
+ {q:"Peran orang tua yang PALING TEPAT saat santri homesick adalah...", o:["Menelepon setiap hari dan menangis bersama","Menjemput anak segera","Telepon terjadwal 2x seminggu dengan kata-kata positif","Membiarkan anak tanpa komunikasi"], a:2},
+ {q:"QS. Al-Insyirah: 5–6 ('sesungguhnya sesudah kesulitan ada kemudahan') diulang dua kali dalam Al-Qur'an untuk menekankan bahwa...", o:["Homesick akan bertahan selamanya","Fase homesick itu SEMENTARA dan kemudahan pasti datang","Santri harus pulang","Tidak ada solusi"], a:1}
+];
+const ES = [
+ "Jelaskan Teori Kelekatan Bowlby dan kaitkan dengan fenomena homesick pada santri baru! Mengapa menangis karena rindu adalah respons yang sehat?",
+ "Bandingkan homesick NORMAL dengan homesick PATOLOGIS berdasarkan 4 dimensi (emosional, fisik, kognitif, perilaku)! Kapan santri harus dirujuk ke psikolog?",
+ "Rancang 'Coping Toolkit' pribadi untuk santri yang mengalami homesick berat! Sertakan minimal 5 strategi (problem-focused & emotion-focused) dengan dalil pendukung!",
+ "Analisis Studi Kasus 3 (Ibu Zidan) dari perspektif Lazarus & Folkman! Mengapa perilaku orang tua justru memperparah homesick? Rancang psikoedukasi untuk orang tua!",
+ "Jelaskan makna QS. Yusuf: 84–86 dalam konteks homesick! Bagaimana kisah Nabi Ya'qub mengajarkan santri untuk mengelola rindu dengan cara yang Islami?"
+];
+
+/* ---------- RENDER SOAL ---------- */
+const pgArea=document.getElementById('pgArea'), esArea=document.getElementById('esArea');
+PG.forEach((p,i)=>{
+  let h=`<div class="q" id="q${i}"><div class="qt">${i+1}. ${p.q}</div>`;
+  p.o.forEach((op,j)=>{h+=`<label class="opt"><input type="radio" name="pg${i}" value="${j}"> ${String.fromCharCode(97+j)}. ${op}</label>`});
+  h+=`<div class="fb" id="fb${i}"></div></div>`; pgArea.innerHTML+=h;
+});
+ES.forEach((q,i)=>{esArea.innerHTML+=`<div class="q"><div class="qt">${i+1}. ${q}</div><textarea class="t" id="es${i}" placeholder="Tuliskan jawaban Anda (min. 10 karakter)..."></textarea></div>`});
+document.getElementById('tanggal').valueAsDate=new Date();
+
+/* ---------- VALIDASI ---------- */
+function validate(show){
+  let miss=[];
+  if(!nama.value.trim())miss.push("Nama"); if(!nis.value.trim())miss.push("NIS"); if(!kelas.value.trim())miss.push("Kelas");
+  let pgUn=0; PG.forEach((_,i)=>{if(!document.querySelector(`input[name="pg${i}"]:checked`))pgUn++;});
+  if(pgUn)miss.push(`${pgUn} soal PG belum dijawab`);
+  let esUn=0; ES.forEach((_,i)=>{if(document.getElementById('es'+i).value.trim().length<10)esUn++;});
+  if(esUn)miss.push(`${esUn} essay belum diisi lengkap`);
+  if(miss.length&&show)alert("⚠️ Mohon lengkapi:\n• "+miss.join("\n• "));
+  return miss.length===0;
+}
+
+/* ---------- SKOR ---------- */
+let skorPG=null;
+function score(){
+  let c=0;
+  PG.forEach((p,i)=>{
+    const sel=document.querySelector(`input[name="pg${i}"]:checked`);
+    const box=document.getElementById('q'+i);
+    box.classList.add('done');
+    box.querySelectorAll('.opt').forEach((lb,j)=>{
+      lb.classList.remove('correct','wrong');
+      if(j===p.a)lb.classList.add('correct');
+      if(sel&&+sel.value===j&&j!==p.a)lb.classList.add('wrong');
+    });
+    const fb=document.getElementById('fb'+i);
+    if(sel&&+sel.value===p.a){c++;fb.textContent="✅ Benar (+10)";fb.style.color="var(--green)";}
+    else{fb.textContent="❌ Kurang tepat — jawaban: "+String.fromCharCode(97+p.a)+". "+p.o[p.a];fb.style.color="var(--red)";}
+  });
+  skorPG=c*10;
+  document.getElementById('result').style.display='block';
+  document.getElementById('scoreNum').textContent=skorPG;
+  document.getElementById('scoreDetail').textContent=`Bagian A (PG): ${skorPG}/100 | Bagian B (Essay): dinilai Guru BK | Benar ${c} dari 10 soal`;
+  document.getElementById('circle').style.background=`conic-gradient(var(--gold) ${skorPG*3.6}deg, #e5ded2 0)`;
+  document.getElementById('result').scrollIntoView({behavior:'smooth',block:'center'});
+}
+
+/* ---------- DATA ---------- */
+function collect(){
+  const d={_subject:SUBJECT,_template:"table",_captcha:"false",
+    "Nama":nama.value,"NIS":nis.value,"Kelas":kelas.value,"Asrama/Kamar":asrama.value,
+    "Wali/Musyrif":wali.value,"Tanggal":tanggal.value,"Semester":semester.value,"Guru BK":gurubk.value,
+    "Skor PG (dari 100)":skorPG??""};
+  PG.forEach((p,i)=>{const s=document.querySelector(`input[name="pg${i}"]:checked`);
+    d[`PG-${i+1}`]=s?`${p.o[s.value]} ${+s.value===p.a?'✔':'✘ (jwb: '+p.o[p.a]+')'}`:'(kosong)';});
+  ES.forEach((q,i)=>{d[`Essay-${i+1}`]=document.getElementById('es'+i).value;});
+  return d;
+}
+
+/* ---------- KIRIM EMAIL (formSubmit.co AJAX) ---------- */
+function sendEmail(force){
+  if(skorPG===null){score();}
+  if(!validate(true))return;
+  const st=document.getElementById('status');
+  st.className='status'; st.style.display='none';
+  const fd=new FormData();
+  Object.entries(collect()).forEach(([k,v])=>fd.append(k,v));
+  st.className='status'; st.textContent='⏳ Mengirim ke email guru BK...'; st.style.display='block';
+  fetch(`https://formsubmit.co/ajax/${EMAIL}`,{method:'POST',body:fd})
+   .then(r=>r.json()).then(()=>{
+     st.className='status ok'; st.textContent='✅ Jawaban terkirim sebagai email baru ke '+EMAIL;
+   }).catch(()=>{
+     st.className='status err'; st.textContent='❌ Gagal mengirim. Pastikan koneksi internet / aktivasi formSubmit sudah dilakukan.';
+   });
+}
+function submitAll(){ if(!validate(true))return; score(); sendEmail(); }
+
+/* ---------- UNDUH PDF (jendela cetak → Save as PDF) ---------- */
+function downloadPDF(){
+  if(!validate(true))return; if(skorPG===null)score();
+  const d=collect();
+  let rows=''; Object.entries(d).forEach(([k,v])=>{if(!k.startsWith('_'))rows+=`<tr><td><b>${k}</b></td><td>${String(v).replace(/\n/g,'<br>')||'-'}</td></tr>`;});
+  const w=window.open('','_blank');
+  w.document.write(`<html><head><title>Uji Formatif 3 - ${d['Nama']}</title><style>
+    body{font-family:Arial;padding:30px;color:#222}h1{color:#0b6e4f}table{width:100%;border-collapse:collapse;font-size:13px}
+    td,th{border:1px solid #999;padding:8px}th{background:#06342a;color:#e0a82e}</style></head><body>
+    <h1>Uji Formatif 3 — Buku Bimbingan &amp; Konseling</h1><p>SMP IT ABI Center • Pertemuan 3: Mengelola Homesick</p>
+    <table><tr><th colspan="2">Hasil Ujian</th></tr>${rows}</table>
+    <p style="margin-top:20px;font-size:12px">Dokumen ini dihasilkan otomatis dari e-book. Gunakan "Print → Save as PDF".</p>
+    </body></html>`);
+  w.document.close(); w.focus(); setTimeout(()=>w.print(),400);
+}
+
+/* ---------- UNDUH SKOR (TXT) ---------- */
+function downloadScore(){
+  if(skorPG===null){if(!validate(true))return; score();}
+  const d=collect();
+  const txt=`HASIL UJI FORMATIF 3 — Buku BK Pesantren\n${'='.repeat(40)}\nNama: ${d['Nama']} | NIS: ${d['NIS']} | Kelas: ${d['Kelas']}\nSkor PG: ${skorPG}/100\nEssay: dinilai Guru BK\nTanggal: ${d['Tanggal']}`;
+  const a=document.createElement('a');
+  a.href=URL.createObjectURL(new Blob([txt],{type:'text/plain'}));
+  a.download=`Skor_Uji3_${d['Nama'].replace(/\s+/g,'_')}.txt`; a.click();
+}
+
+/* ---------- RESET ---------- */
+function resetAll(){
+  if(!confirm('Mulai ulang ujian? Semua jawaban akan terhapus.'))return;
+  document.getElementById('quizForm').reset();
+  document.querySelectorAll('.q').forEach(b=>b.classList.remove('done'));
+  document.querySelectorAll('.opt').forEach(o=>o.classList.remove('correct','wrong'));
+  document.getElementById('result').style.display='none'; skorPG=null;
+  document.getElementById('tanggal').valueAsDate=new Date();
+  window.scrollTo({top:document.getElementById('uji').offsetTop-70,behavior:'smooth'});
+}
+</script>
+</body>
+</html>
